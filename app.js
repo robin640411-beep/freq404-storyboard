@@ -111,16 +111,19 @@ function renderPanel() {
 
     const six = make('div', null, 'six-grid');
     const items = [
-      ['① 開場狀態', s.opening_shot_state_zh],
-      ['② 運鏡軌跡', s.camera_movement_zh],
-      ['③ 動作表情', s.actor_action_and_expression_zh],
-      ['④ 現場聲音', s.ambient_and_foley_sfx_zh],
-      ['⑤ 演員台詞', s.spoken_dialogue_direction_zh],
-      ['⑥ 角落泡泡', s.messages.length ? (`${s.corner}（共 ${s.messages.length} 則）`) : '無角落泡泡']
+      ['Context 情境場域', s.context_zh || s.opening_shot_state_zh],
+      ['Action 因果微動作', s.action_zh || s.actor_action_and_expression_zh],
+      ['Camera Angle 運鏡景深', s.camera_angle_zh || s.camera_movement_zh],
+      ['Lighting 動態光影', s.lighting_zh || ''],
+      ['Characters 角色姿態', s.characters_zh || ''],
+      ['Audio 環境收音', s.audio_zh || s.ambient_and_foley_sfx_zh],
+      ['Dialog 現場台詞', s.dialog_zh || ''],
+      ['Corner Bubble 角落泡泡', s.messages.length ? (`${s.corner}（共 ${s.messages.length} 則）`) : '']
     ];
     items.forEach(([k, v]) => {
       if (!v) return;
       const row = make('div', null, 'six-item');
+      row.style.whiteSpace = 'pre-line';
       row.append(make('b', k + '：'), document.createTextNode(v));
       six.append(row);
     });
