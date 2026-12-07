@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#163c32">
+  <title>頻率404《神木高中百物語》SMH-001〈第三間廁所的轉學生〉｜第一幕：發現篇（Discovery） — 頻率404 分鏡與素材室</title>
+  <link rel="stylesheet" href="style.css?v=1796606061">
+  <script defer src="data.js?v=1796606061"></script>
+  <script defer src="app.js?v=1796606061"></script>
+</head>
+<body>
+  <header>
+    <div class="header-in">
+      <a class="wordmark" href="#top"><i>▥</i> 頻率404</a>
+      <span class="hide-small">神木高中百物語・Google Flow 分鏡與全素材室</span>
+      <nav>
+        <a href="#desk">逐鏡提示詞</a>
+        <a href="#chars">角色與語音</a>
+        <a href="#scenes">全部空景 (17)</a>
+        <a href="#keyframes">首尾幀與道具</a>
+        <a href="#score">配樂</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-shotbar" aria-label="手機快速切鏡列">
+    <div class="m-nav-row">
+      <button id="mPrev" class="m-step-btn" aria-label="上一鏡">◀</button>
+      <select id="mobileShotSelect" class="m-shot-select" aria-label="選擇鏡號"></select>
+      <button id="mNext" class="m-step-btn" aria-label="下一鏡">▶</button>
+    </div>
+    <div id="mobilePills" class="m-pills"></div>
+  </div>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-body">
+        <p class="kicker"><b></b> 神木高中百物語　／　HYAKU-001</p>
+        <h1>頻率404《神木高中百物語》SMH-001〈第三間廁所的轉學生〉<span>。</span></h1>
+        <div class="hero-foot">
+          <span>第一幕：發現篇（Discovery）</span>
+          <em></em>
+          <span id="stats">直式分鏡</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="content">
+      <section id="desk">
+        <div class="heading">
+          <div>
+            <p class="eyebrow">STORYBOARD &amp; GOOGLE FLOW PROMPTS</p>
+            <h2>第一幕：發現篇（Discovery）・逐鏡檢視</h2>
+          </div>
+          <div class="top-actions">
+            <button id="copyAllPromptsBtn" class="pack secondary">複製整幕提示詞</button>
+            <a class="pack" href="prompts.txt" download="hyaku-001-discovery-prompts.txt">下載 prompts.txt ↓</a>
+          </div>
+        </div>
+
+        <div class="workspace">
+          <aside class="shotnav">
+            <div class="aside-heading"><h3>鏡頭目錄</h3><span id="count" class="mono"></span></div>
+            <div class="shotlist" id="shotlist"></div>
+          </aside>
+
+          <div class="viewer" id="viewerBox">
+            <div class="viewerbar">
+              <div class="rec-dot"></div>
+              <span>9:16 預演</span>
+              <button id="togglePreviewBtn" class="toggle-preview-btn">收合預演 ▲</button>
+              <span id="shotno" class="mono"></span>
+            </div>
+            <div class="screenwrap">
+              <div id="screen">
+                <img id="screenImage" alt="">
+                <div id="ingStrip" class="ing-strip"></div>
+                <div id="chatbox" aria-label="角落群聊"></div>
+              </div>
+            </div>
+            <div class="transport">
+              <div class="readout"><b id="at">00:00</b><span id="duration"></span><span id="framephase"></span></div>
+              <input id="seek" type="range" min="0" step="0.05" value="0" aria-label="整幕時間軸">
+              <div class="playbuttons">
+                <button id="prev" aria-label="上一鏡">▏◀</button>
+                <button id="play">▶ 播放整幕</button>
+                <button id="next" aria-label="下一鏡">▶▕</button>
+                <label><input type="checkbox" id="chatenabled" checked> 泡泡</label>
+              </div>
+            </div>
+          </div>
+
+          <article class="panel">
+            <div class="slate">
+              <span id="shotlabel"></span>
+              <span id="shotmode"></span>
+              <span id="length"></span>
+            </div>
+            <h3 id="name"></h3>
+            <div class="quick-copy-bar">
+              <button id="quickCopyPromptBtn" class="copy-btn full-mobile">📋 複製本鏡 Flow 提示詞</button>
+            </div>
+            <p class="connect" id="connection"></p>
+            <div class="tabs" role="tablist">
+              <button role="tab" data-tab="prompt" aria-selected="true">Flow 提示詞與拆解</button>
+              <button role="tab" data-tab="assets" aria-selected="false">本鏡投料圖片</button>
+            </div>
+            <div id="details" role="tabpanel"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="chars">
+        <div class="heading">
+          <div>
+            <p class="eyebrow">CHARACTERS &amp; VOICE PROFILES</p>
+            <h2>角色設定圖（肖像・身體・圓形頭像）與 Flow 語音速查</h2>
+          </div>
+        </div>
+        <div class="card-box">
+          <p class="hint" style="margin-top:0">📱 手機點開圖片後可「長按圖片儲存到相簿」或點「下載」；下方附上每位角色在 Google Flow 的角色資訊與語音風格一鍵複製。</p>
+          <div id="masterChars" class="master-grid"></div>
+          <div id="charGuides" class="char-guide-grid"></div>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="scenes">
+        <div class="heading">
+          <div>
+            <p class="eyebrow">ALL 9:16 EMPTY SCENES</p>
+            <h2>本集全部 9:16 無人純空景圖庫（共 17 張）</h2>
+          </div>
+        </div>
+        <div class="card-box">
+          <p class="hint" style="margin-top:0">點擊綠底 <code>@標籤</code> 可直接複製場景名稱，用於 Google Flow 媒體庫命名與提示詞呼叫。</p>
+          <div id="masterScenes" class="master-grid"></div>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="keyframes">
+        <div class="heading">
+          <div>
+            <p class="eyebrow">KEYFRAMES &amp; ORIGINAL PROPS</p>
+            <h2>Frames 模式關鍵首尾幀 ＆ 道具與群聊原圖庫</h2>
+          </div>
+        </div>
+        <div class="card-box" style="margin-bottom:14px">
+          <h3 style="margin-top:0">本幕關鍵首尾幀（Frames 模式專用）</h3>
+          <div id="masterFrames" class="master-grid"></div>
+        </div>
+        <div class="card-box">
+          <h3 style="margin-top:0">道具與百物語 001 全三幕原版照片參考</h3>
+          <div id="masterProps" class="master-grid"></div>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="score">
+        <div class="heading">
+          <div>
+            <p class="eyebrow">SUNO INSTRUMENTAL SCORE</p>
+            <h2>配樂構想與 Suno 純器樂提示詞</h2>
+          </div>
+        </div>
+        <div class="card-box">
+          <p style="margin-top:0">以 76 BPM 台灣獨立電影原聲帶質感鋪陳「同一正午、兩個年代」的雙重空氣感：高中部午休段落（鏡 01–02、05、09、12–13）以溫暖木吉他泛音與柔和羊毛氈鋼琴（Felt Piano）襯托真實校園日常；切入荒廢舊國小部走廊與第三間廁所時（鏡 03–04、06–08、10–11、14–15、17–19），抽離低頻、轉為透明清冷的玻璃馬林巴（Glass Marimba）與極簡音樂盒殘響，點出懸空黃書包與枯葉課桌影的詩意微寒；最後在鏡 20 安全連廊轉角回望時，以單顆未解決的羊毛氈鋼琴泛音漸弱收束，留白給永遠未響的「第三間下課鐘」。</p>
+          <div class="prompt-box">Indie cinematic Taiwanese campus mystery soundtrack, warm midday acoustic guitar harmonics and soft felt piano opening, transitioning into delicate glass marimba, sparse music box overtones, and airy wooden room ambience, subtle bittersweet nostalgia and gentle supernatural curiosity, 76 BPM, organic 35mm film score, purely instrumental, no vocals, no drums</div>
+          <button id="copySunoBtn" class="copy-btn">複製 Suno 配樂提示詞</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <span>頻率404 ／ 神木高中百物語 Google Flow 製作系統</span>
+    <span>HYAKU-001 · DISCOVERY</span>
+  </footer>
+
+  <dialog id="lightbox">
+    <div class="dlg-bar">
+      <span id="dlgCaption"></span>
+      <button id="dlgClose">關閉 ✕</button>
+    </div>
+    <img id="dlgImg" alt="">
+    <div class="dlg-actions">
+      <a id="dlgDownload" class="dlg-btn primary" href="#" download>⬇ 下載原圖</a>
+      <a id="dlgOpenRaw" class="dlg-btn" href="#" target="_blank" rel="noopener">開啟原圖（手機長按儲存）</a>
+    </div>
+  </dialog>
+</body>
+</html>
