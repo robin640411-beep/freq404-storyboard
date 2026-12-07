@@ -1,6 +1,15 @@
 'use strict';
 const DATA = window.REVIEW_DATA;
-const shots = DATA.shots;
+const EPISODES = DATA.episodes || [DATA];
+let currentEpIdx = DATA.default_episode_index || 0;
+const urlParams = new URLSearchParams(window.location.search);
+if (urlParams.get('ep')) {
+  const foundIdx = EPISODES.findIndex(e => e.act === urlParams.get('ep'));
+  if (foundIdx >= 0) currentEpIdx = foundIdx;
+}
+let CUR_EP = EPISODES[currentEpIdx];
+let shots = CUR_EP.shots;
+
 const el = id => document.getElementById(id);
 const make = (tag, text, cls) => {
   const n = document.createElement(tag);
@@ -222,31 +231,30 @@ function drawViewer() {
 function pause() {
   playing = false;
   cancelAnimationFrame(raf);
-  el('play').textContent = position >= DATA.duration ? '↻ 重播' : '▶ 播放整幕';
+  el('play').textContent = position >= CUR_EP.duration ? '↻ 重播' : '▶ 播放整幕';
 }
 function tick(now) {
   if (!playing) return;
-  position = Math.min(DATA.duration, position + (now - prevTick) / 1000);
+  position = Math.min(CUR_EP.duration, position + (now - prevTick) / 1000);
   prevTick = now;
   drawViewer();
-  if (position >= DATA.duration) { pause(); return; }
+  if (position >= CUR_EP.duration) { pause(); return; }
   raf = requestAnimationFrame(tick);
 }
 function seekTo(val) {
-  position = Math.max(0, Math.min(DATA.duration, val));
+  position = Math.max(0, Math.min(CUR_EP.duration, val));
   prevTick = performance.now();
   drawViewer();
 }
 
 el('play').onclick = () => {
   if (playing) { pause(); return; }
-  if (position >= DATA.duration) seekTo(0);
+  if (position >= CUR_EP.duration) seekTo(0);
   playing = true;
   prevTick = performance.now();
   el('play').textContent = 'Ⅱ 暫停';
   raf = requestAnimationFrame(tick);
 };
-el('seek').max = DATA.duration;
 el('seek').oninput = e => seekTo(parseFloat(e.target.value));
 el('prev').onclick = () => seekTo(shots[Math.max(0, selected - 1)].start);
 el('next').onclick = () => seekTo(shots[Math.min(shots.length - 1, selected + 1)].start);
@@ -265,35 +273,91 @@ el('chatenabled').onchange = drawViewer;
 document.querySelectorAll('[data-tab]').forEach(b => {
   b.onclick = () => { activeTab = b.dataset.tab; renderPanel(); };
 });
-el('copyAllPromptsBtn').onclick = () => copyText(DATA.all_prompts_text, el('copyAllPromptsBtn'), '複製整幕提示詞');
+el('copyAllPromptsBtn').onclick = () => copyText(CUR_EP.all_prompts_text, el('copyAllPromptsBtn'), '複製整幕提示詞');
 if (el('copySunoBtn')) {
-  el('copySunoBtn').onclick = () => copyText(DATA.suno_bgm_prompt_en, el('copySunoBtn'), '複製 Suno 配樂提示詞');
+  el('copySunoBtn').onclick = () => copyText(CUR_EP.suno_bgm_prompt_en, el('copySunoBtn'), '複製 Suno 配樂提示詞');
 }
 
-// 初始化桌機與手機鏡頭導覽
-el('stats').textContent = `${shots.length} 鏡 · ${fmtTime(DATA.duration)} · 直式 ${DATA.aspect_ratio}`;
-el('count').textContent = `${shots.length} 鏡`;
-el('duration').textContent = ` / ${fmtTime(DATA.duration)}`;
+function loadEpisode(epIdx) {
+  pause();
+  currentEpIdx = epIdx;
+  CUR_EP = EPISODES[currentEpIdx];
+  shots = CUR_EP.shots;
+  position = 0;
+  selected = 0;
+  currentFrameSrc = '';
 
-const mSelect = el('mobileShotSelect');
-const mPills = el('mobilePills');
-shots.forEach((s, i) => {
-  const b = make('button', null, 'shotbtn');
-  const info = make('span');
-  info.append(make('strong', s.title), make('small', `${fmtTime(s.start)} · ${s.sec}s`));
-  const badge = make('span', s.flow_mode === 'ingredients' ? 'ING' : 'FRM', 'mode-pill');
-  b.append(make('span', s.id, 'num'), info, badge);
-  b.onclick = () => { pause(); seekTo(s.start); };
-  el('shotlist').append(b);
+  document.querySelectorAll('.ep-tab').forEach((btn, idx) => {
+    btn.setAttribute('aria-selected', String(idx === currentEpIdx));
+  });
 
-  const opt = make('option', `鏡 ${s.id} (${s.sec}s)｜${s.title}`);
-  opt.value = String(i);
-  mSelect.append(opt);
+  if (el('heroKicker')) el('heroKicker').textContent = `神木高中百物語　／　${CUR_EP.project_id.toUpperCase()}`;
+  if (el('heroTitle')) {
+    el('heroTitle').replaceChildren(document.createTextNode(CUR_EP.film_title_zh), make('span', '。'));
+  }
+  if (el('heroActLabel')) el('heroActLabel').textContent = CUR_EP.act_label_zh;
+  if (el('deskHeading')) el('deskHeading').textContent = `${CUR_EP.act_label_zh}・逐鏡檢視`;
+  if (el('downloadPromptsLink')) {
+    el('downloadPromptsLink').href = CUR_EP.prompts_file || 'prompts.txt';
+    el('downloadPromptsLink').download = `${CUR_EP.project_id}-${CUR_EP.act}-prompts.txt`;
+  }
+  if (el('musicDirText')) el('musicDirText').textContent = CUR_EP.music_direction_zh || '';
+  if (el('sunoPromptBox')) el('sunoPromptBox').textContent = CUR_EP.suno_bgm_prompt_en || '';
 
-  const pill = make('button', `鏡 ${s.id}`, 'm-pill');
-  pill.onclick = () => { pause(); seekTo(s.start); };
-  mPills.append(pill);
-});
+  el('seek').max = CUR_EP.duration;
+  el('stats').textContent = `${shots.length} 鏡 · ${fmtTime(CUR_EP.duration)} · 直式 ${CUR_EP.aspect_ratio || '9:16'}`;
+  el('count').textContent = `${shots.length} 鏡`;
+  el('duration').textContent = ` / ${fmtTime(CUR_EP.duration)}`;
+
+  const shotListEl = el('shotlist');
+  const mSelect = el('mobileShotSelect');
+  const mPills = el('mobilePills');
+  shotListEl.replaceChildren();
+  mSelect.replaceChildren();
+  mPills.replaceChildren();
+
+  shots.forEach((s, i) => {
+    const b = make('button', null, 'shotbtn');
+    const info = make('span');
+    info.append(make('strong', s.title), make('small', `${fmtTime(s.start)} · ${s.sec}s`));
+    const badge = make('span', s.flow_mode === 'ingredients' ? 'ING' : 'FRM', 'mode-pill');
+    b.append(make('span', s.id, 'num'), info, badge);
+    b.onclick = () => { pause(); seekTo(s.start); };
+    shotListEl.append(b);
+
+    const opt = make('option', `鏡 ${s.id} (${s.sec}s)｜${s.title}`);
+    opt.value = String(i);
+    mSelect.append(opt);
+
+    const pill = make('button', `鏡 ${s.id}`, 'm-pill');
+    pill.onclick = () => { pause(); seekTo(s.start); };
+    mPills.append(pill);
+  });
+
+  const masterFrames = el('masterFrames');
+  if (masterFrames) {
+    masterFrames.replaceChildren();
+    (CUR_EP.master_frames || []).forEach(item => masterFrames.append(makeAssetCard(item)));
+  }
+
+  selectShot(0);
+  drawViewer();
+}
+
+const epSwitcher = el('epSwitcher');
+if (epSwitcher && EPISODES.length > 1) {
+  EPISODES.forEach((ep, idx) => {
+    const btn = make('button', ep.switcher_label || `${ep.film_title_zh} (${ep.shots.length}鏡)`, 'ep-tab');
+    btn.setAttribute('aria-selected', String(idx === currentEpIdx));
+    btn.onclick = () => {
+      const u = new URL(window.location.href);
+      u.searchParams.set('ep', ep.act);
+      window.history.replaceState({}, '', u);
+      loadEpisode(idx);
+    };
+    epSwitcher.append(btn);
+  });
+}
 
 // 角色母版圖與 Google Flow 角色資訊／語音速查卡
 const masterChars = el('masterChars');
@@ -330,19 +394,13 @@ const charGuides = el('charGuides');
   charGuides.append(card);
 });
 
-// 全部 9:16 無人空景、分鏡首尾幀、道具原圖總覽
+// 全部 9:16 無人空景與道具原圖總覽
 const masterScenes = el('masterScenes');
 DATA.master_scenes.forEach(item => masterScenes.append(makeAssetCard(item)));
-
-const masterFrames = el('masterFrames');
-if (DATA.master_frames && DATA.master_frames.length) {
-  DATA.master_frames.forEach(item => masterFrames.append(makeAssetCard(item)));
-}
 
 const masterProps = el('masterProps');
 if (DATA.master_props && DATA.master_props.length) {
   DATA.master_props.forEach(item => masterProps.append(makeAssetCard(item)));
 }
 
-selectShot(0);
-drawViewer();
+loadEpisode(currentEpIdx);

@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#163c32">
-  <title>頻率404《神木高中百物語》SMH-001〈第三間廁所的轉學生〉｜第一幕：發現篇（Discovery） — 頻率404 分鏡與素材室</title>
-  <link rel="stylesheet" href="style.css?v=1796648604">
-  <script defer src="data.js?v=1796648604"></script>
-  <script defer src="app.js?v=1796648604"></script>
+  <title>神木高中百物語・序章：樹下附一本書｜頻率404 分鏡與全素材室</title>
+  <link rel="stylesheet" href="style.css?v=1796683528">
+  <script defer src="data.js?v=1796683528"></script>
+  <script defer src="app.js?v=1796683528"></script>
 </head>
 <body>
   <header>
@@ -36,13 +36,14 @@
   <main id="top">
     <section class="hero">
       <div class="hero-body">
-        <p class="kicker"><b></b> 神木高中百物語　／　HYAKU-001</p>
-        <h1>頻率404《神木高中百物語》SMH-001〈第三間廁所的轉學生〉<span>。</span></h1>
+        <p class="kicker"><b></b> <span id="heroKicker">神木高中百物語　／　HYAKU-000</span></p>
+        <h1 id="heroTitle">神木高中百物語・序章：樹下附一本書<span>。</span></h1>
         <div class="hero-foot">
-          <span>第一幕：發現篇（Discovery）</span>
+          <span id="heroActLabel">序章・樹下拾書篇（100% 鎖定首尾幀防翻車版）</span>
           <em></em>
           <span id="stats">直式分鏡</span>
         </div>
+        <div id="epSwitcher" class="ep-switcher" role="tablist" aria-label="篇章切換"></div>
       </div>
     </section>
 
@@ -51,11 +52,11 @@
         <div class="heading">
           <div>
             <p class="eyebrow">STORYBOARD &amp; GOOGLE FLOW PROMPTS</p>
-            <h2>第一幕：發現篇（Discovery）・逐鏡檢視</h2>
+            <h2 id="deskHeading">序章・樹下拾書篇（100% 鎖定首尾幀防翻車版）・逐鏡檢視</h2>
           </div>
           <div class="top-actions">
             <button id="copyAllPromptsBtn" class="pack secondary">複製整幕提示詞</button>
-            <a class="pack" href="prompts.txt" download="hyaku-001-discovery-prompts.txt">下載 prompts.txt ↓</a>
+            <a id="downloadPromptsLink" class="pack" href="prompts-prologue.txt" download="hyaku-000-prologue-prompts.txt">下載 prompts.txt ↓</a>
           </div>
         </div>
 
@@ -142,15 +143,15 @@
         <div class="heading">
           <div>
             <p class="eyebrow">KEYFRAMES &amp; ORIGINAL PROPS</p>
-            <h2>Frames 模式關鍵首尾幀 ＆ 道具與群聊原圖庫</h2>
+            <h2>本幕關鍵首尾幀（Frames 模式專用）＆ 道具原圖庫</h2>
           </div>
         </div>
         <div class="card-box" style="margin-bottom:14px">
-          <h3 style="margin-top:0">本幕關鍵首尾幀（Frames 模式專用）</h3>
+          <h3 style="margin-top:0">當前篇章關鍵首尾幀（點擊或長按下載後放入 Google Flow 起始／結束幀）</h3>
           <div id="masterFrames" class="master-grid"></div>
         </div>
         <div class="card-box">
-          <h3 style="margin-top:0">道具與百物語 001 全三幕原版照片參考</h3>
+          <h3 style="margin-top:0">道具與百物語原版照片參考</h3>
           <div id="masterProps" class="master-grid"></div>
         </div>
       </section>
@@ -163,8 +164,8 @@
           </div>
         </div>
         <div class="card-box">
-          <p style="margin-top:0">以 76 BPM 台灣獨立電影原聲帶質感鋪陳「同一正午、兩個年代」的雙重空氣感：高中部午休段落（鏡 01–02、05、09、12–13）以溫暖木吉他泛音與柔和羊毛氈鋼琴（Felt Piano）襯托真實校園日常；切入荒廢舊國小部走廊與第三間廁所時（鏡 03–04、06–08、10–11、14–15、17–19），抽離低頻、轉為透明清冷的玻璃馬林巴（Glass Marimba）與極簡音樂盒殘響，點出懸空黃書包與枯葉課桌影的詩意微寒；最後在鏡 20 安全連廊轉角回望時，以單顆未解決的羊毛氈鋼琴泛音漸弱收束，留白給永遠未響的「第三間下課鐘」。</p>
-          <div class="prompt-box">Indie cinematic Taiwanese campus mystery soundtrack, warm midday acoustic guitar harmonics and soft felt piano opening, transitioning into delicate glass marimba, sparse music box overtones, and airy wooden room ambience, subtle bittersweet nostalgia and gentle supernatural curiosity, 76 BPM, organic 35mm film score, purely instrumental, no vocals, no drums</div>
+          <p id="musicDirText" style="margin-top:0">前段以輕柔溫暖的毛氈鋼琴與木吉他泛音鋪陳午後樹下發呆的寧靜日常；第 6 鏡拾書與第 8 鏡旋風黑影出現時，悄然滑入微涼懸疑的玻璃馬林巴與低音大提琴泛音；第 9～10 鏡風停夾葉時收束回乾淨悠長的單音鋼琴餘韻。</p>
+          <div id="sunoPromptBox" class="prompt-box">Minimalist Taiwanese indie film acoustic instrumental score, solo felt piano with delicate warm acoustic guitar harmonics, gentle afternoon breeze texture, transitioning around 0:30 into a subtle eerie glass marimba and low cello harmonic swell, then resolving into quiet poetic nostalgic solo piano notes, 76 BPM, no vocals, no drums</div>
           <button id="copySunoBtn" class="copy-btn">複製 Suno 配樂提示詞</button>
         </div>
       </section>
@@ -173,7 +174,7 @@
 
   <footer>
     <span>頻率404 ／ 神木高中百物語 Google Flow 製作系統</span>
-    <span>HYAKU-001 · DISCOVERY</span>
+    <span>SHENMU HYAKUMONOGATARI · V3.0</span>
   </footer>
 
   <dialog id="lightbox">
