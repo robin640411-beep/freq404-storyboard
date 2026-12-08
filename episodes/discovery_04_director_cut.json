@@ -1,0 +1,1685 @@
+{
+  "project_id": "hyaku-001",
+  "story_number": 1,
+  "act": "discovery",
+  "aspect_ratio": "9:16",
+  "style_prompt": "台灣校園實景感，自然午光，35mm寫實電影景深，舊校舍磨石子與高中部木頭課桌生活質感，無字幕無浮水印",
+  "film_title_zh": "頻率404《神木高中百物語》SMH-001〈第三間廁所的轉學生〉",
+  "act_label_zh": "第一幕：發現篇（Discovery）",
+  "suno_bgm_prompt_en": "Indie cinematic Taiwanese campus mystery soundtrack, warm midday acoustic guitar harmonics and soft felt piano opening, transitioning into delicate glass marimba, sparse music box overtones, and airy wooden room ambience, subtle bittersweet nostalgia and gentle supernatural curiosity, 76 BPM, organic 35mm film score, purely instrumental, no vocals, no drums",
+  "music_direction_zh": "以 76 BPM 台灣獨立電影原聲帶質感鋪陳「同一正午、兩個年代」的雙重空氣感：高中部午休段落（鏡 01–02、05、09、12–13）以溫暖木吉他泛音與柔和羊毛氈鋼琴（Felt Piano）襯托真實校園日常；切入荒廢舊國小部走廊與第三間廁所時（鏡 03–04、06–08、10–11、14–15、17–19），抽離低頻、轉為透明清冷的玻璃馬林巴（Glass Marimba）與極簡音樂盒殘響，點出懸空黃書包與枯葉課桌影的詩意微寒；最後在鏡 20 安全連廊轉角回望時，以單顆未解決的羊毛氈鋼琴泛音漸弱收束，留白給永遠未響的「第三間下課鐘」。",
+  "director_self_audit": {
+    "summary_zh": "已全面升級為 v3.0 Google Flow 原生正交分欄電影級提示詞（Context / Action / Camera Angle / Lighting / Characters / Audio / Dialog / Corner Chat Bubble）：① 吸收 Flow 內定代理的正交欄位分離、自然物理因果鏈微動作、中英雙語運鏡術語、Z 軸前後景深構圖與動態情緒光影弧線；② 100% 鎖定 @秋雪、@冬月、@春花、@夏風、@轉學生 與 @場景/@道具 標籤，零服裝髮型重寫覆寫；③ 通過全 20 鏡自動衛生掃描（零急停/剎住/啪地/狂暴等音畫爆音詞、零白熊效應反向提醒詞、零括號假台詞）。",
+    "contradictions_fixed": [
+      {
+        "fix_applied_zh": "將手機微震提示音對齊冬月訊息出場的第 5.2 秒，並將秋雪讀訊抿嘴失笑、左手拉緊帆布袋背帶的動作與布料摩擦聲移至第 5.4～7.2 秒（第 6.2 秒拉緊背帶擬音），嚴格對應第 7.3 秒彈出的 m011「沒有。我今天不撿東西（背好袋子）」。",
+        "issue_zh": "初稿將秋雪拉緊帆布袋背帶的動作與摩擦聲排在第 4.2 秒，早於冬月調侃訊息 m010（「妳沒有把班牌也撿回去吧。」，第 5.2 秒出場），產生先反應後收訊的時間因果倒置。",
+        "shot_id": "06"
+      },
+      {
+        "fix_applied_zh": "統一將鏡 10 全程固定構圖與鏡 11 第 0 秒起始構圖鎖定為「走廊雙人中景（MS，對齊 selfie 構圖）」，鏡 11 於第 2.5 秒起再沿同軸緩推收近至雙人與鏡面同框中近景（MCU），確保『沿用上鏡尾幀』景別尺度 100% 無縫銜接。",
+        "issue_zh": "鏡 10 固定機位標為「中近景（MCU/MS）」，但標註『沿用上鏡尾幀』的鏡 11 第 0 秒卻標為「中景（MS）緩推至中近景（MCU）」，前後景別文字描述存在微幅落差。",
+        "shot_id": "10"
+      },
+      {
+        "fix_applied_zh": "將秋雪伸出右手食指指腹輕觸右上角枯葉的動作提前至第 3.6～5.0 秒（第 4.3 秒指腹觸碰乾脆葉脈細響），並將 m047 泡泡調整為第 5.0～7.4 秒出場、m048 調整為第 7.4～9.6 秒出場，確保『先觸碰確認葉脈、後發出回報泡泡』。",
+        "issue_zh": "初稿設定秋雪於第 5.0 秒食指才碰觸枯葉，但回報觸感的角落泡泡 m047（「可是摸起來還是葉子（輕輕碰）」）卻在第 4.8 秒提前彈出，出現 0.2 秒未碰先知的時間差矛盾。",
+        "shot_id": "15"
+      },
+      {
+        "fix_applied_zh": "修正為第 2.2 秒夏風提問後秋雪即將右手手機微抬至腰腹前，第 4.2～5.0 秒低頭敲出 m052a1，隨即抬眼看女孩隔空數完五顆扣子（第 4.6～7.5 秒），第 7.5～10.2 秒再次垂眸敲出 m053（第 7.9 秒出場）；並同步精確對齊鏡 18 兩次手機震動與說台詞秒數（第 6.6 秒冬月 m056、第 7.0～10.4 秒秋雪婉拒台詞、第 9.1 秒春花 m057）。",
+        "issue_zh": "初稿寫秋雪直到第 7.8 秒才將身側手機抬起打字，但第 5.0 秒已彈出秋雪回報泡泡 m052a1（「她指制服上面。／可是那裡沒有繡名字。」），手部持機狀態與發訊秒數不一致。",
+        "shot_id": "17"
+      }
+    ]
+  },
+  "required_characters": [
+    {
+      "existing_fullbody_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/characters/qx_fullbody.jpg",
+      "existing_halfbody_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/characters/qx_halfbody.jpg",
+      "id": "qx",
+      "name": "秋雪",
+      "wardrobe_desc_zh": "深色短髮帶暖黃內層挑染，頸戴黑色鉚釘頸鍊（Choker），白襯衫配深綠格紋領帶，外穿米色開襟針織外套（正面五顆深褐色圓鈕扣，無樂器），深綠格紋百褶短裙、白短襪、深棕色樂福皮鞋；行動時左肩背淺色帆布袋（內裝《神木學園神秘事件簿》，全程未在女孩面前取出）。",
+      "wardrobe_prompt_en": "Taiwanese high school girl, short dark hair with warm blonde inner highlights, black studded choker, white collared shirt with dark green plaid tie, beige chunky knit open-front cardigan with five dark brown round buttons, dark green plaid pleated skirt, white crew socks, dark brown leather loafers, no musical instrument",
+      "flow_tag": "@秋雪"
+    },
+    {
+      "existing_fullbody_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/characters/dy_fullbody.jpg",
+      "existing_halfbody_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/characters/dy_halfbody.jpg",
+      "id": "dy",
+      "name": "冬月",
+      "wardrobe_desc_zh": "黑色齊瀏海長直髮，戴細黑框眼鏡，白襯衫配深藏青純色領帶，外穿米白色深藍雙條紋滾邊 V 領開襟針織衫（左胸校徽刺繡、淺木色圓鈕扣，無樂器），深藍格紋百褶短裙、白邊深藍中筒襪、黑色樂福皮鞋。",
+      "wardrobe_prompt_en": "Taiwanese high school girl, long straight black hair with blunt bangs, thin black-rimmed glasses, white shirt with solid dark navy tie, cream V-neck knit cardigan with dark navy twin-stripe trim and school crest patch on left chest, light wooden buttons, dark navy plaid pleated skirt, navy mid-calf socks with white stripe, black leather loafers, no musical instrument",
+      "flow_tag": "@冬月"
+    },
+    {
+      "existing_fullbody_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/characters/ch_fullbody.jpg",
+      "existing_halfbody_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/characters/ch_halfbody.jpg",
+      "id": "ch",
+      "name": "春花",
+      "wardrobe_desc_zh": "深棕色微捲長髮齊瀏海，白襯衫配深藍格紋大蝴蝶結領結，外穿淺駝米色 V 領開襟針織衫（深褐色圓鈕扣，無樂器），深藍格紋百褶短裙、白邊深藍及膝襪、黑色樂福皮鞋。",
+      "wardrobe_prompt_en": "Taiwanese high school girl, long wavy dark brown hair with wispy bangs, white shirt with large dark navy plaid ribbon bow at collar, warm oatmeal beige V-neck knit cardigan with dark brown buttons, dark navy plaid pleated skirt, navy knee-high socks with white stripe, black leather loafers, no musical instrument",
+      "flow_tag": "@春花"
+    },
+    {
+      "existing_fullbody_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/characters/xf_fullbody.jpg",
+      "existing_halfbody_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/characters/xf_halfbody.jpg",
+      "id": "xf",
+      "name": "夏風",
+      "wardrobe_desc_zh": "淺棕色微捲雙馬尾，頭戴紫色刺繡「404」棒球帽，白襯衫配深藍領帶，外穿深丈青色袖側白雙條紋運動風立領拉鍊外套（正面銀色金屬拉鍊，無樂器），深灰格紋百褶短裙、黑色泡泡襪套、黑色厚底樂福鞋。",
+      "wardrobe_prompt_en": "Taiwanese high school girl, light brown curly twin-tails, purple baseball cap embroidered with white '404' on front, white shirt with dark navy tie, dark navy stand-collar track jacket with white double stripes down sleeves and front silver metal zipper, dark grey plaid pleated skirt, black loose slouch socks, black chunky platform loafers, no musical instrument",
+      "flow_tag": "@夏風"
+    },
+    {
+      "existing_fullbody_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/characters/girl_fullbody.jpg",
+      "existing_halfbody_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/characters/girl_halfbody.jpg",
+      "id": "girl",
+      "name": "轉學生",
+      "wardrobe_desc_zh": "約八歲台灣國小女生，黑色齊耳妹妹頭短髮齊瀏海，白色圓領短袖襯衫外搭深藏青色無袖百褶背心連身裙（左胸布料平整、無繡學號與姓名），白短襪、黑色瑪莉珍圓頭皮鞋；搭配小巧鮮黃色雙肩小學生書包。",
+      "wardrobe_prompt_en": "8-year-old Taiwanese elementary school girl, black chin-length bob haircut with straight bangs, white Peter Pan collar short-sleeve blouse under dark navy sleeveless pleated jumper dress with blank left chest and no name tag, white ankle socks, black Mary Jane shoes, holding or wearing a small bright yellow elementary school backpack, no musical instrument",
+      "flow_tag": "@轉學生"
+    }
+  ],
+  "required_empty_scenes": [
+    {
+      "camera_perspective_zh": "校園中庭平視偏廣角遠景：左後方為陽光飽滿的現代高中部新校舍大樓，中央以紅瓦有遮雨屋頂的磨石子連廊銜接至右前景爬滿藤蔓、石柱嵌有褪色「國小部」金屬牌的寂靜舊校舍",
+      "empty_scene_prompt_en": "Vertical 9:16 Taiwanese campus establishing wide shot at bright noon, modern sunlit senior high school building in left background connected via a red-tiled covered terrazzo walkway to a vine-covered abandoned old elementary wing in right foreground with a weathered metal sign reading '國小部' on stone pillar, dappled camphor tree shadows, 35mm realistic cinema photography, 100% empty no people",
+      "existing_scene_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/scenes/scene_shenmu_campus.png",
+      "id": "scene_shenmu_campus",
+      "name": "@校園交界全景（神木學園新舊校舍交界全景）",
+      "flow_tag": "@校園交界全景"
+    },
+    {
+      "camera_perspective_zh": "走廊門框斜側拍中遠景：從半牆淡綠磁磚與磨石子走廊透過敞開的深木色拉門望進陽光灑落的明亮教室課桌椅（開場午休分頭行動專屬視角）",
+      "empty_scene_prompt_en": "Vertical 9:16 Taiwanese high school hallway outside classroom at noon, open dark wooden sliding door framing sunlit wooden desks inside, half-height pale green wall tiles and terrazzo floor in corridor, warm natural midday sunlight through lush green trees, 35mm realistic cinema lens, 100% empty no people",
+      "existing_scene_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/scenes/scene_hs_classroom_C.jpg",
+      "id": "scene_hs_classroom_C",
+      "name": "@高中走廊門框（高中部教室外走廊與敞開木門）",
+      "flow_tag": "@高中走廊門框"
+    },
+    {
+      "camera_perspective_zh": "連廊縱深平視中遠景：紅瓦遮陽屋簷下的磨石子通道，左側矮欄杆外為刺眼正午綠樹陽光，前方安全轉角設有自動販賣機與佈告欄（尾聲秋雪退回安全邊界傳訊回望專屬空間）",
+      "empty_scene_prompt_en": "Vertical 9:16 Taiwanese school covered terrazzo walkway at bright noon, red-tiled roof casting cool shade on right while dappled tree shadows fall along low concrete railing on left, beverage vending machine and bulletin board at the bright safe corner ahead, 35mm realistic film look, 100% empty no people",
+      "existing_scene_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/scenes/scene_walkway_safe.png",
+      "id": "scene_walkway_safe",
+      "name": "@安全連廊轉角（連接新舊校舍的有屋頂安全磨石子連廊轉角）",
+      "flow_tag": "@安全連廊轉角"
+    },
+    {
+      "camera_perspective_zh": "舊走廊斜平視望向女廁內部：門柱釘著斑駁藍紅小人「廁所」鐵牌，內側米白地磚與三扇薄荷綠舊木門，1、2號門亮紅底白字「使用中」，3號門掛白底黑字「一年三班」木牌、門把空置無書包",
+      "empty_scene_prompt_en": "Vertical 9:16 old abandoned Taiwanese elementary school corridor looking into restroom entrance, weathered sign reading '廁所' on pillar, three vintage mint-green wooden stall doors inside on beige floor tiles, stalls 1 and 2 marked '使用中' in red, stall 3 hanging a white wooden nameplate reading '一年三班', dappled noon sunlight, 35mm cinema realism, 100% empty no people",
+      "existing_scene_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/scenes/scene_restroom_stalls_closed.jpg",
+      "id": "scene_restroom_stalls_closed",
+      "name": "@舊女廁三扇門（舊國小部女廁入口與一年三班隔間門）",
+      "flow_tag": "@舊女廁三扇門"
+    },
+    {
+      "camera_perspective_zh": "靠窗座位斜前視角中景：左側整排鋁框窗灑入飽滿正午綠意日光，溫潤木頭課桌上擺放筆記資料夾與文具，頭頂白色吊扇輕轉，前方可見綠黑板一角（冬月專屬視角）",
+      "empty_scene_prompt_en": "Vertical 9:16 sunlit Taiwanese senior high school classroom window-side desks oblique front view at noon, large aluminum-framed windows on left with lush green trees outside, wooden student desk with notebook folder and pen case, terrazzo floor, white ceiling fans and corner of green chalkboard, warm midday atmosphere, 100% empty no people",
+      "existing_scene_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/scenes/scene_hs_classroom_A.jpg",
+      "id": "scene_hs_classroom_A",
+      "name": "@高中教室靠窗（高中部明亮教室午餐桌）",
+      "flow_tag": "@高中教室靠窗"
+    },
+    {
+      "camera_perspective_zh": "由教室前方講台往後縱深平視對坐視角：左側黑板與木講桌，整排木課桌椅向後延伸至木製置物櫃、牆面時鐘與佈告欄，右側淺藍窗簾隨午風輕拂（春花專屬正反打視角，與冬月側絕不重複）",
+      "empty_scene_prompt_en": "Vertical 9:16 sunlit Taiwanese senior high school classroom looking from front podium toward back lockers and colorful bulletin board, wall clock reading noon, rows of wooden desks on terrazzo floor, light blue curtains billowing gently by right windows in warm midday breeze, 35mm film depth of field, 100% empty no people",
+      "existing_scene_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/scenes/scene_hs_classroom_B.jpg",
+      "id": "scene_hs_classroom_B",
+      "name": "@高中教室對坐（高中部明亮教室對坐視角）",
+      "flow_tag": "@高中教室對坐"
+    },
+    {
+      "camera_perspective_zh": "舊校舍走廊縱深斜視角：右側淡綠小方磚半牆上嵌著一面斑駁古舊長方形木框鏡，鏡旁為女廁入口與標示牌，左側走廊欄杆灑入午後樹影（女廁外走廊讀訊與鏡前無影書包自拍場）",
+      "empty_scene_prompt_en": "Vertical 9:16 old Taiwanese elementary school open-air corridor with terrazzo floor and pale green mosaic half-wall on right, weathered rectangular wooden-framed mirror mounted next to restroom doorway, dappled midday tree shadows across corridor, 35mm realistic cinema style, 100% empty no people and zero human reflection in mirror",
+      "existing_scene_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/scenes/scene_corridor_mirror.png",
+      "id": "scene_corridor_mirror",
+      "name": "@舊走廊木框鏡（舊國小部女廁外木框長鏡走廊）",
+      "flow_tag": "@舊走廊木框鏡"
+    },
+    {
+      "camera_perspective_zh": "半戶外明亮走廊斜視角：左側為貼滿白色小方磚的長條磨石子洗手槽與金屬水龍頭、綠肥皂盒，地面陽光充足，遠處可見對面教學樓與濃密綠樹（夏風專屬活動空間）",
+      "empty_scene_prompt_en": "Vertical 9:16 bright semi-outdoor Taiwanese high school corridor with white-tiled communal washing sink trough and metal faucets on left, green soap dish, sunny terrazzo floor, green trees and opposite school building in background, lively noon daylight, 35mm cinema realism, 100% empty no people",
+      "existing_scene_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/scenes/scene_hs_corridor_sink.jpg",
+      "id": "scene_hs_corridor_sink",
+      "name": "@高中走廊洗手槽（高中部合作社外半戶外白磁磚走廊洗手槽）",
+      "flow_tag": "@高中走廊洗手槽"
+    },
+    {
+      "camera_perspective_zh": "走廊窗台近中景斜視角：深褐色斑駁舊木框玻璃窗外綠影搖曳，下方為灰色磨石子寬窗台與淡綠小方磚半牆，正午斜陽投下細碎樹影（攤開103年入學通知與枯葉課桌影專屬視角）",
+      "empty_scene_prompt_en": "Vertical 9:16 close-medium angle of an old Taiwanese elementary school corridor windowsill, weathered dark brown wooden grid window frames looking out to sunlit green trees, grey terrazzo windowsill ledge over pale green small wall tiles, warm noon slanting sunlight and dappled leaf shadows, 35mm film texture, 100% empty no people",
+      "existing_scene_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/scenes/scene_old_windowsill.jpg",
+      "id": "scene_old_windowsill",
+      "name": "@舊走廊窗台（舊國小部斑駁木框窗與綠磁磚磨石子窗台）",
+      "flow_tag": "@舊走廊窗台"
+    }
+  ],
+  "required_props": [
+    {
+      "description_zh": "原版群聊傳照 door.png：從舊國小部走廊平視女廁內三扇薄荷綠木門，1、2號亮紅牌「使用中」，第3間掛著白底黑字「一年三班」木牌，銀色圓門把上吊著小巧鮮黃色雙肩小學生書包。",
+      "existing_prop_path": "/Users/robin/Documents/頻率404/freq404-daily/output/hyaku-001-discovery-01/door.png",
+      "id": "door",
+      "name": "傳送照片：第三間廁所「一年三班」門牌與黃書包",
+      "flow_tag": "@門牌照"
+    },
+    {
+      "description_zh": "原版群聊傳照 selfie.png：秋雪站在左前景略低角度自拍（表情微妙像被叫去搬桌子），轉學生女孩站在右後景木框鏡旁，但右側鏡面中沒有女孩倒影，僅有懸空的鮮黃色小書包。",
+      "existing_prop_path": "/Users/robin/Documents/頻率404/freq404-daily/output/hyaku-001-discovery-01/selfie.png",
+      "id": "selfie",
+      "name": "傳送照片：走廊木框鏡前自拍（鏡中僅有懸空黃書包）",
+      "flow_tag": "@鏡前合照"
+    },
+    {
+      "description_zh": "原版群聊傳照 notice.png：斜俯拍泛黃脆裂的《神木學園國小部入學通知》（印有報到日期 103年8月1日、報到地點：第三間廁所與紅色校印），右上角壓紙的枯黃落葉在紙面投射出立體木頭課桌椅陰影。",
+      "existing_prop_path": "/Users/robin/Documents/頻率404/freq404-daily/output/hyaku-001-discovery-01/notice.png",
+      "id": "notice",
+      "name": "傳送照片：103年8月1日入學通知與枯葉課桌椅影",
+      "flow_tag": "@入學通知照"
+    },
+    {
+      "description_zh": "破舊黑色硬殼封面印有神木校徽與紅色社團機密印章；於鏡 06 群聊提及昨天那本書時，由秋雪從帆布袋取出看一眼後收回袋內背好（趕在轉學生走出女廁前收妥）。",
+      "existing_prop_path": "/Users/robin/Documents/頻率404/神木高中百物語/assets/神秘事件簿_封面.png",
+      "id": "prop_casebook",
+      "name": "《神木學園神秘事件簿》古舊黑皮書",
+      "flow_tag": "@神秘事件簿"
+    },
+    {
+      "description_zh": "小巧圓弧形鮮黃色帆布雙肩小學生書包：開場掛於女廁第3間銀色圓門把上 ➔ 女孩取下背上雙肩（鏡中僅見書包懸空）➔ 尾聲女孩重新掛回第3間門把代點名。",
+      "existing_prop_path": "",
+      "id": "prop_yellow_backpack",
+      "name": "鮮黃色小學生雙肩書包"
+    },
+    {
+      "description_zh": "春花置於午餐課桌角的牛皮紙盒裝暗房銀鹽相紙，以及日式木便當盒、空餐具袋與冬月從抽屜取出的乾淨木筷。",
+      "existing_prop_path": "",
+      "id": "prop_lunch_and_photopaper",
+      "name": "牛皮紙暗房銀鹽相紙包與木便當盒備用木筷組"
+    },
+    {
+      "description_zh": "冬月午休置於靠窗課桌手邊翻閱的《神木學園沿革誌》舊剪報資料夾，呼應她對十餘年前國小部停招歷史與事件簿敘述的敏銳記憶。",
+      "existing_prop_path": "",
+      "id": "prop_school_chronicle",
+      "name": "《神木學園沿革誌》舊剪報資料夾"
+    }
+  ],
+  "shots": [
+    {
+      "axis_and_blocking_zh": "純無人空景建立全片核心空間軸線：畫面左後景為陽光充沛、充滿午休生氣的高中部現代新校舍，中景由一條紅瓦遮陽屋頂磨石子連廊跨越樟樹綠蔭，延伸至畫面右前景爬滿藤蔓、石柱嵌有褪色「國小部」金屬牌的荒廢舊校舍；確立全片「左＝溫暖明亮高中日常／右＝陰涼寂靜舊國小部異常」的地理與心理方位。",
+      "beat_no": "01",
+      "connection_zh": "開場建立：以神木學園正午新舊校舍交界大遠景揭開序幕，一鏡交代「同一正午、兩個年代」的空間關係與世界觀舞台。",
+      "duration_sec": 5,
+      "end_frame_gen_prompt_en": "Vertical 9:16 Taiwanese campus establishing wide shot pushed slightly closer at bright noon, sunlit modern senior high building in left background connected by a red-tiled covered terrazzo walkway to the vine-covered abandoned old elementary wing in right foreground with weathered metal sign '國小部' on stone pillar, swaying camphor tree shadows on empty ground, 35mm cinema realism, 100% empty no people, no text overlays",
+      "end_frame_visual_zh": "鏡頭沿連廊方向極微幅推進後停駐：左後景高中部新校舍明亮溫暖，右前景舊國小部石柱上褪色「國小部」金屬牌與爬藤在正午斜陽下更顯幽靜，樟樹葉影在空無一人的磨石子連廊地面緩緩搖曳，全程無人物登場。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "scene_shenmu_campus"
+      ],
+      "lens_and_movement_zh": "9:16 廣角大遠景（ELS），平視偏微俯建立鏡；前 1 秒穩定定格，第 1 至 5 秒沿紅瓦連廊縱深方向極緩慢微推（Micro Dolly-In），讓正午樹影自然晃動。",
+      "shot_id": "01",
+      "start_frame_gen_prompt_en": "Vertical 9:16 Taiwanese campus establishing wide shot at bright noon, modern sunlit senior high school building in left background connected via a red-tiled covered terrazzo walkway to a vine-covered abandoned old elementary wing in right foreground with weathered metal sign reading '國小部' on stone pillar, dappled camphor tree shadows, 35mm realistic cinema photography, 100% empty no people, no subtitles",
+      "start_frame_visual_zh": "正午 12 點 15 分神木學園中庭廣角全景：左後方為陽光飽滿的現代高中部新校舍大樓，中景紅瓦有屋頂磨石子連廊橫跨綠蔭，連接至右前景藤蔓攀附、石柱嵌著褪色「國小部」金屬牌的荒廢舊校舍，地面灑落斑駁樟樹光影，100% 無人純空景。",
+      "title_zh": "神木學園新舊校舍交界・正午環境建立",
+      "actor_action_and_expression_zh": "正午校園空無一人，一陣柔和微風拂過中庭老樟樹冠與舊校舍外牆攀附的綠藤，枝葉輕輕搖曳，帶動磨石子連廊地面的樹影緩慢游移，呈現寧靜卻隱約藏著時光斷層的午後空氣感。",
+      "ambient_and_foley_sfx_zh": "溫和的台灣校園午休鐘聲尾音在空氣中悠長消散，遠處隱約傳來高中部學生的模糊談笑底音，近處為微風穿過樟樹葉的沙沙聲與輕柔夏日蟬鳴。無口語對白。",
+      "bubble_corner": "無",
+      "camera_movement_zh": "平視偏微俯廣角大遠景（Eye-level Wide Establishing Shot），前段穩定定格建立左右新舊校舍空間關係，隨後沿中景紅瓦連廊縱深極緩慢平穩前推（Very Slow Push-in）；前景右側虛化掠過老樹枝葉與舊石柱邊緣，中景連廊引導視線通往左後景明亮新校舍。",
+      "flow_video_prompt_zh": "直式 9:16，5 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 於 @校園交界全景 建立《神木學園》正午世界觀舞台：同一座校園內，生氣蓬勃的高中部新校舍與荒廢靜謐的舊國小部隔著有頂連廊相望。\n**Action:** 正午校園空無一人，一陣柔和微風拂過中庭老樟樹冠與舊校舍外牆攀附的綠藤，枝葉輕輕搖曳，帶動磨石子連廊地面的樹影緩慢游移，呈現寧靜卻隱約藏著時光斷層的午後空氣感。\n**Camera Angle:** 平視偏微俯廣角大遠景（Eye-level Wide Establishing Shot），前段穩定定格建立左右新舊校舍空間關係，隨後沿中景紅瓦連廊縱深極緩慢平穩前推（Very Slow Push-in）；前景右側虛化掠過老樹枝葉與舊石柱邊緣，中景連廊引導視線通往左後景明亮新校舍。\n**Lighting:** 飽滿清透的台灣正午自然日光，左後景高中部外牆受光溫暖明亮，右前景舊國小部則籠罩在濃密樟樹冠投下的微涼半陰影中，形成「左暖日常、右涼舊時光」的明暗冷暖對比。\n**Characters:**\n- （純環境空景鏡頭，無人物出場）\n**Audio:** 溫和的台灣校園午休鐘聲尾音在空氣中悠長消散，遠處隱約傳來高中部學生的模糊談笑底音，近處為微風穿過樟樹葉的沙沙聲與輕柔夏日蟬鳴。無口語對白。",
+      "opening_shot_state_zh": "於 @校園交界全景 建立《神木學園》正午世界觀舞台：同一座校園內，生氣蓬勃的高中部新校舍與荒廢靜謐的舊國小部隔著有頂連廊相望。",
+      "recommended_assets": [
+        "scene_shenmu_campus"
+      ],
+      "spoken_dialogue_direction_zh": "無口語對白。",
+      "timed_bubbles": [],
+      "chat_bubbles": [],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "於 @校園交界全景 建立《神木學園》正午世界觀舞台：同一座校園內，生氣蓬勃的高中部新校舍與荒廢靜謐的舊國小部隔著有頂連廊相望。",
+      "action_zh": "正午校園空無一人，一陣柔和微風拂過中庭老樟樹冠與舊校舍外牆攀附的綠藤，枝葉輕輕搖曳，帶動磨石子連廊地面的樹影緩慢游移，呈現寧靜卻隱約藏著時光斷層的午後空氣感。",
+      "camera_angle_zh": "平視偏微俯廣角大遠景（Eye-level Wide Establishing Shot），前段穩定定格建立左右新舊校舍空間關係，隨後沿中景紅瓦連廊縱深極緩慢平穩前推（Very Slow Push-in）；前景右側虛化掠過老樹枝葉與舊石柱邊緣，中景連廊引導視線通往左後景明亮新校舍。",
+      "lighting_zh": "飽滿清透的台灣正午自然日光，左後景高中部外牆受光溫暖明亮，右前景舊國小部則籠罩在濃密樟樹冠投下的微涼半陰影中，形成「左暖日常、右涼舊時光」的明暗冷暖對比。",
+      "characters_zh": "- （純環境空景鏡頭，無人物出場）",
+      "audio_zh": "溫和的台灣校園午休鐘聲尾音在空氣中悠長消散，遠處隱約傳來高中部學生的模糊談笑底音，近處為微風穿過樟樹葉的沙沙聲與輕柔夏日蟬鳴。無口語對白。",
+      "dialog_zh": ""
+    },
+    {
+      "axis_and_blocking_zh": "走廊斜側視角雙人動線：秋雪站立於畫右走廊半牆柱邊（左肩背淺色帆布袋，左手拿著黑色硬殼《神秘事件簿》，右手抬起揮手道別，無樂器），夏風戴紫色「404」棒球帽、穿深丈青運動拉鍊外套手抓零錢包，從畫左敞開的教室木拉門衝出往左前景合作社方向跑並回頭朝畫右秋雪揮手；夏風跑出畫左後，秋雪低頭看了一眼手上的《神秘事件簿》，雙手將手上的《神秘事件簿》完整放進左肩的淺色帆布袋內收好，接著望向畫左操場烈日微瞇眼，雙手插進米色針織外套口袋（手機收在口袋內），轉身朝右後方陰涼有頂連廊走去。",
+      "beat_no": "02",
+      "connection_zh": "空間切接：由校園全景切入左後方明亮熱鬧的高中部教室外走廊中景，交代夏風衝合作社與秋雪怕曬改走有頂連廊的自然日常動機。",
+      "duration_sec": 8,
+      "end_frame_gen_prompt_en": "Vertical 9:16 Taiwanese senior high school sunny hallway at noon, short dark-haired girl with blonde inner highlights (Qiuxue) in beige chunky knit cardigan with five brown buttons and dark green plaid skirt walking away toward the shaded covered walkway in right background, light canvas tote bag on left shoulder, both hands tucked inside cardigan pockets, no phone in hand, 35mm realistic film look, no subtitles",
+      "end_frame_visual_zh": "夏風已跑出畫左；秋雪已將手上的《神秘事件簿》完整收回左肩的淺色帆布袋內，避開左側刺眼陽光，雙手輕鬆插在米色五扣開襟針織外套口袋裡（手中未拿手機），轉身以輕快背側面步伐邁入右後方陰涼的有屋頂連廊。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "qx",
+        "xf",
+        "scene_hs_classroom_C"
+      ],
+      "lens_and_movement_zh": "9:16 平視走廊中全景（MFS）；前 5 秒微幅橫移捕捉夏風衝出木門揮手跑離畫左，後 4 秒鏡頭輕微右搖（Subtle Pan Right）順著秋雪轉身步入有頂連廊陰影。",
+      "shot_id": "02",
+      "start_frame_gen_prompt_en": "Vertical 9:16 sunlit Taiwanese high school corridor outside open wooden classroom sliding door at noon, energetic girl in purple '404' cap and dark navy track jacket (Xiafeng) dashing out on left holding coin purse while waving back at calm short-haired girl in beige five-button knit cardigan and black choker (Qiuxue) standing on right with light canvas tote bag on left shoulder showing a corner of an old black book, 35mm cinema realism, no instruments, no text overlays",
+      "start_frame_visual_zh": "陽光燦爛的高中部教室外磨石子走廊：畫左敞開的深木色拉門前，戴紫色「404」棒球帽、穿深丈青白雙條紋運動外套的夏風抓著零錢包正風風火火衝出門框、回頭朝右笑著揮手；畫右走廊邊，穿米色五扣開襟針織外套、左肩背著淺色帆布袋的秋雪左手正拿著黑色硬殼《神秘事件簿》，抬起右手溫和輕笑揮手回應。",
+      "title_zh": "高中部教室外走廊・午休搶合作社與怕曬走有頂連廊",
+      "actor_action_and_expression_zh": "畫左敞開的教室木拉門前，@夏風 手裡抓著零錢包正準備往合作社去，邊朝左輕快小跑起步、邊回過頭向畫右的 @秋雪 燦爛揮手道別並跑出畫面左側；留在走廊邊的 @秋雪 抬起右手溫和揮手回應，目送她離開後抬眼望向左側走廊外刺眼的陽光，下意識微瞇起雙眼，隨即將雙手自然插進外套口袋裡，轉身邁開輕快步伐走入右後方陰涼的有頂連廊。",
+      "ambient_and_foley_sfx_zh": "高中部走廊溫暖熱絡的午休遠處交談底音，@夏風 由近漸遠的輕快學生皮鞋小跑聲，以及 @秋雪 轉身踏上連廊磨石子地的規律皮鞋步伐聲。",
+      "bubble_corner": "無",
+      "camera_movement_zh": "平視走廊中全景（Eye-level Medium Full Shot），前段微幅平穩橫移（Subtle Lateral Track）捕捉兩人在門框前的揮手互動，後段隨 @秋雪 轉身輕微向右平搖（Subtle Pan Right）；前景左側帶有半截深木色門框作空間遮擋，背景沿走廊縱深柔和虛化出陰涼連廊入口。",
+      "flow_video_prompt_zh": "直式 9:16，8 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 於 @高中走廊門框 捕捉午休剛打鐘的高中部日常動線，自然交代 @夏風 趕往合作社與 @秋雪 怕曬太陽改走有頂連廊的分頭原因。\n**Action:** 畫左敞開的教室木拉門前，@夏風 手裡抓著零錢包正準備往合作社去，邊朝左輕快小跑起步、邊回過頭向畫右的 @秋雪 燦爛揮手道別並跑出畫面左側；留在走廊邊的 @秋雪 抬起右手溫和揮手回應，目送她離開後抬眼望向左側走廊外刺眼的陽光，下意識微瞇起雙眼，隨即將雙手自然插進外套口袋裡，轉身邁開輕快步伐走入右後方陰涼的有頂連廊。\n**Camera Angle:** 平視走廊中全景（Eye-level Medium Full Shot），前段微幅平穩橫移（Subtle Lateral Track）捕捉兩人在門框前的揮手互動，後段隨 @秋雪 轉身輕微向右平搖（Subtle Pan Right）；前景左側帶有半截深木色門框作空間遮擋，背景沿走廊縱深柔和虛化出陰涼連廊入口。\n**Lighting:** 溫暖明亮的高中部午後斜陽灑落磨石子走廊欄杆，空氣通透充滿青春日常暖金調；右後方連廊入口則呈現柔和舒適的屋簷涼影，自然引導她的走位方向。\n**Characters:**\n- @夏風: 位於畫左教室木拉門前，手握小零錢包，神情朝氣蓬勃、笑容燦爛，邊輕快小跑邊回頭揮手後離開畫左。\n- @秋雪: 位於畫右走廊邊，左肩背著淺色帆布袋，神情溫和放鬆，揮手道別後望向烈日微瞇雙眼，雙手插進外套口袋轉身步入連廊。\n**Audio:** 高中部走廊溫暖熱絡的午休遠處交談底音，@夏風 由近漸遠的輕快學生皮鞋小跑聲，以及 @秋雪 轉身踏上連廊磨石子地的規律皮鞋步伐聲。\n**Dialog:**\n- @夏風（朝氣輕快）: \"秋雪我先衝合作社喔！晚一秒炸雞塊就沒了！\"\n- @秋雪（溫和帶笑意）: \"好啦，慢一點。\"",
+      "opening_shot_state_zh": "於 @高中走廊門框 捕捉午休剛打鐘的高中部日常動線，自然交代 @夏風 趕往合作社與 @秋雪 怕曬太陽改走有頂連廊的分頭原因。",
+      "recommended_assets": [
+        "qx",
+        "xf",
+        "scene_hs_classroom_C"
+      ],
+      "spoken_dialogue_direction_zh": "- @夏風（朝氣輕快）: \"秋雪我先衝合作社喔！晚一秒炸雞塊就沒了！\"\n- @秋雪（溫和帶笑意）: \"好啦，慢一點。\"",
+      "timed_bubbles": [],
+      "chat_bubbles": [],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "於 @高中走廊門框 捕捉午休剛打鐘的高中部日常動線，自然交代 @夏風 趕往合作社與 @秋雪 怕曬太陽改走有頂連廊的分頭原因。",
+      "action_zh": "畫左敞開的教室木拉門前，@夏風 手裡抓著零錢包正準備往合作社去，邊朝左輕快小跑起步、邊回過頭向畫右的 @秋雪 燦爛揮手道別並跑出畫面左側；留在走廊邊的 @秋雪 抬起右手溫和揮手回應，目送她離開後抬眼望向左側走廊外刺眼的陽光，下意識微瞇起雙眼，隨即將雙手自然插進外套口袋裡，轉身邁開輕快步伐走入右後方陰涼的有頂連廊。",
+      "camera_angle_zh": "平視走廊中全景（Eye-level Medium Full Shot），前段微幅平穩橫移（Subtle Lateral Track）捕捉兩人在門框前的揮手互動，後段隨 @秋雪 轉身輕微向右平搖（Subtle Pan Right）；前景左側帶有半截深木色門框作空間遮擋，背景沿走廊縱深柔和虛化出陰涼連廊入口。",
+      "lighting_zh": "溫暖明亮的高中部午後斜陽灑落磨石子走廊欄杆，空氣通透充滿青春日常暖金調；右後方連廊入口則呈現柔和舒適的屋簷涼影，自然引導她的走位方向。",
+      "characters_zh": "- @夏風: 位於畫左教室木拉門前，手握小零錢包，神情朝氣蓬勃、笑容燦爛，邊輕快小跑邊回頭揮手後離開畫左。\n- @秋雪: 位於畫右走廊邊，左肩背著淺色帆布袋，神情溫和放鬆，揮手道別後望向烈日微瞇雙眼，雙手插進外套口袋轉身步入連廊。",
+      "audio_zh": "高中部走廊溫暖熱絡的午休遠處交談底音，@夏風 由近漸遠的輕快學生皮鞋小跑聲，以及 @秋雪 轉身踏上連廊磨石子地的規律皮鞋步伐聲。",
+      "dialog_zh": "- @夏風（朝氣輕快）: \"秋雪我先衝合作社喔！晚一秒炸雞塊就沒了！\"\n- @秋雪（溫和帶笑意）: \"好啦，慢一點。\""
+    },
+    {
+      "axis_and_blocking_zh": "確立舊國小部 180 度基準軸線（秋雪在左、女廁在右）：秋雪雙手插在米色針織外套口袋內（完全未拿手機）、左肩背淺色帆布袋，神情放鬆地由畫左往畫右走過釘有斑駁藍紅小人「廁所」鐵牌的入口，毫無戒心多往前走兩步至畫右中景後猛然頓住腳步，安靜倒退兩步回到女廁門框左側（畫左），微偏頭朝畫右女廁內部探看確認（本鏡先不清晰揭示第3間門牌文字，保留懸念）。",
+      "beat_no": "03",
+      "connection_zh": "動作接剪：承接上一鏡秋雪雙手插進針織外套口袋走入連廊的步伐，順接她步入光影斑駁、喧囂驟退的舊國小部走廊。",
+      "duration_sec": 7,
+      "end_frame_gen_prompt_en": "Vertical 9:16 old abandoned Taiwanese elementary school corridor at noon, short dark-haired girl with blonde inner highlights in beige five-button knit cardigan and dark green plaid skirt (Qiuxue) standing at left edge of weathered restroom doorway beside '廁所' metal sign, both hands still inside cardigan pockets, no phone in hand, light canvas tote on left shoulder, leaning head slightly peering curiously to the right into the restroom, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "秋雪已倒退兩步停在釘著斑駁「廁所」鐵牌的女廁門框左側（畫左中近位置），雙手依然插在米色針織外套口袋裡（尚未掏出手機），左肩背著淺色帆布袋，眉心微蹙、上身微傾，視線專注朝畫面右側女廁內部探望確認。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "qx",
+        "scene_restroom_stalls_closed"
+      ],
+      "lens_and_movement_zh": "9:16 平視中全景（MFS）橫向平緩側跟（Tracking Shot）：前 3.5 秒隨秋雪放鬆步伐向右平推，在她眨眼急停瞬間鏡頭同步剎住，隨她倒退兩步微幅左修定格於女廁門框外。",
+      "shot_id": "03",
+      "start_frame_gen_prompt_en": "Vertical 9:16 dappled sunlit corridor of an old abandoned Taiwanese elementary school at noon, short dark-haired high school girl in beige knit cardigan and dark brown loafers (Qiuxue) walking casually from left toward right past a weathered restroom entrance sign reading '廁所', both hands relaxed inside cardigan pockets, light canvas tote bag on left shoulder, 35mm film photography, no subtitles",
+      "start_frame_visual_zh": "光影斑駁寂靜的舊國小部磨石子走廊：秋雪雙手插在米色開襟針織外套口袋裡、左肩背著淺色帆布袋，神情自在毫無戒心地從畫面左側邁步往右側走來，正準備經過柱上釘著斑駁藍紅小人「廁所」鐵牌的女廁入口。",
+      "title_zh": "舊國小部走廊・路過女廁走過頭倒退兩步 Double Take",
+      "actor_action_and_expression_zh": "@秋雪 雙手自在插在外套口袋裡，步伐輕鬆地從走廊左側往右側走過女廁門口；多往前走了兩步後，她像是眼角餘光剛掃到某個不合常理的畫面般眨了下眼、眉心微蹙，自然放慢腳步停下，隨即維持雙手插在口袋裡的姿勢安靜倒退兩步回到女廁門框左側，上身微傾、偏過頭朝右側女廁內部專注探看。",
+      "ambient_and_foley_sfx_zh": "空蕩舊校舍走廊的輕柔穿堂微風聲，學生皮鞋踩在磨石子地上的清脆規律腳步聲，隨她放慢停步後轉為倒退兩步的輕巧踏地聲。無口語對白。",
+      "bubble_corner": "無",
+      "camera_movement_zh": "平視中全景橫向跟拍（Eye-level Medium Full Shot, Smooth Lateral Tracking Shot），先隨 @秋雪 向右行走平緩橫移並隨她放慢停步而平穩停定，接著微幅左移（Subtle Truck Left）配合她倒退回門框邊；前景略帶舊走廊柱影層次，背景女廁門內保持半虛化暫不揭曉門牌字樣。",
+      "flow_video_prompt_zh": "直式 9:16，7 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 於 @舊女廁三扇門 外走廊，透過 @秋雪 毫無戒心路過、走過頭才察覺不對勁退回來的雙重確認（Double Take），鋪陳發現異常前的真實懸念。\n**Action:** @秋雪 雙手自在插在外套口袋裡，步伐輕鬆地從走廊左側往右側走過女廁門口；多往前走了兩步後，她像是眼角餘光剛掃到某個不合常理的畫面般眨了下眼、眉心微蹙，自然放慢腳步停下，隨即維持雙手插在口袋裡的姿勢安靜倒退兩步回到女廁門框左側，上身微傾、偏過頭朝右側女廁內部專注探看。\n**Camera Angle:** 平視中全景橫向跟拍（Eye-level Medium Full Shot, Smooth Lateral Tracking Shot），先隨 @秋雪 向右行走平緩橫移並隨她放慢停步而平穩停定，接著微幅左移（Subtle Truck Left）配合她倒退回門框邊；前景略帶舊走廊柱影層次，背景女廁門內保持半虛化暫不揭曉門牌字樣。\n**Lighting:** 高中部的喧囂暖光在此退去，轉為舊國小部走廊較幽深微涼的樹蔭散射光，磨石子地面與斑駁門柱灑落緩慢搖晃的樟樹葉暗影，靜謐中透出一絲違和感。\n**Characters:**\n- @秋雪: 左肩背著淺色帆布袋、雙手插在外套口袋中，由原本漫步時的放鬆神態，自然過渡為停步瞬間的微怔疑惑與探頭觀察的敏銳好奇。\n**Audio:** 空蕩舊校舍走廊的輕柔穿堂微風聲，學生皮鞋踩在磨石子地上的清脆規律腳步聲，隨她放慢停步後轉為倒退兩步的輕巧踏地聲。無口語對白。",
+      "opening_shot_state_zh": "於 @舊女廁三扇門 外走廊，透過 @秋雪 毫無戒心路過、走過頭才察覺不對勁退回來的雙重確認（Double Take），鋪陳發現異常前的真實懸念。",
+      "recommended_assets": [
+        "qx",
+        "scene_restroom_stalls_closed"
+      ],
+      "spoken_dialogue_direction_zh": "無口語對白。",
+      "timed_bubbles": [],
+      "chat_bubbles": [],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "於 @舊女廁三扇門 外走廊，透過 @秋雪 毫無戒心路過、走過頭才察覺不對勁退回來的雙重確認（Double Take），鋪陳發現異常前的真實懸念。",
+      "action_zh": "@秋雪 雙手自在插在外套口袋裡，步伐輕鬆地從走廊左側往右側走過女廁門口；多往前走了兩步後，她像是眼角餘光剛掃到某個不合常理的畫面般眨了下眼、眉心微蹙，自然放慢腳步停下，隨即維持雙手插在口袋裡的姿勢安靜倒退兩步回到女廁門框左側，上身微傾、偏過頭朝右側女廁內部專注探看。",
+      "camera_angle_zh": "平視中全景橫向跟拍（Eye-level Medium Full Shot, Smooth Lateral Tracking Shot），先隨 @秋雪 向右行走平緩橫移並隨她放慢停步而平穩停定，接著微幅左移（Subtle Truck Left）配合她倒退回門框邊；前景略帶舊走廊柱影層次，背景女廁門內保持半虛化暫不揭曉門牌字樣。",
+      "lighting_zh": "高中部的喧囂暖光在此退去，轉為舊國小部走廊較幽深微涼的樹蔭散射光，磨石子地面與斑駁門柱灑落緩慢搖晃的樟樹葉暗影，靜謐中透出一絲違和感。",
+      "characters_zh": "- @秋雪: 左肩背著淺色帆布袋、雙手插在外套口袋中，由原本漫步時的放鬆神態，自然過渡為停步瞬間的微怔疑惑與探頭觀察的敏銳好奇。",
+      "audio_zh": "空蕩舊校舍走廊的輕柔穿堂微風聲，學生皮鞋踩在磨石子地上的清脆規律腳步聲，隨她放慢停步後轉為倒退兩步的輕巧踏地聲。無口語對白。",
+      "dialog_zh": ""
+    },
+    {
+      "axis_and_blocking_zh": "嚴守 180 度同側軸線（秋雪在左前景、女廁三間木門在右中景）：左前景帶出門框邊秋雪的右肩與側臉輪廓，右側女廁內米白地磚上依序排列三扇薄荷綠舊木門——第1、2間亮紅底白字「使用中」，最右第3間端正掛著白底黑字木牌「一年三班」，銀色圓門把吊著小巧鮮黃色小學生雙肩書包；秋雪愣了一拍挑眉後，右手才從外套口袋掏出手機拍下 door 照片並低頭打字傳訊。",
+      "beat_no": "04",
+      "connection_zh": "視線接剪切主觀過肩：順著上一鏡尾幀秋雪站在門框左側往右探看的視線，切入過肩平視中景，讓觀眾與秋雪同步看清「一年三班」門牌與黃書包異常。",
+      "duration_sec": 11,
+      "end_frame_gen_prompt_en": "Vertical 9:16 over-the-shoulder medium shot at old Taiwanese elementary restroom doorway, Qiuxue in beige knit cardigan at left foreground looking down typing on her smartphone with right thumb, while clearly visible in right background are three mint-green wooden stall doors: stalls 1 and 2 with red '使用中' signs, stall 3 hanging white wooden sign '一年三班' and a small bright yellow elementary backpack on the silver round doorknob, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "鏡頭微推至更清晰的過肩中近景：右後方第3間薄荷綠木門上的「一年三班」白底黑字木牌與銀色門把上的鮮黃色小書包清楚醒目；左前景的秋雪已完成拍照，嘴角帶著一絲荒謬失笑，低頭用右手拇指在手機螢幕上飛快打字傳入 404 群組。",
+      "flow_mode": "frames_start",
+      "ingredient_refs": [
+        "qx",
+        "scene_restroom_stalls_closed",
+        "door"
+      ],
+      "lens_and_movement_zh": "9:16 平視過肩中景（OTS MS），前 2 秒固定機位清晰揭示門牌與黃書包，第 2 至 11 秒極緩慢微推（Slow Push-In），精準鎖定門牌字樣與秋雪掏手機拍照、低頭打字的手部與側臉反應。",
+      "shot_id": "04",
+      "start_frame_gen_prompt_en": "Vertical 9:16 over-the-shoulder medium shot looking into an old Taiwanese elementary school restroom at noon, short dark-haired girl in beige knit cardigan (Qiuxue) standing at left doorway edge with hands still in cardigan pockets peering right in surprise; inside restroom on beige floor tiles stand three mint-green wooden stall doors, stalls 1 and 2 showing red signs '使用中', stall 3 on right hanging a crisp white wooden nameplate reading '一年三班' and a small bright yellow elementary school backpack hanging from the silver round doorknob, dappled noon sunlight, 35mm realistic cinema photography, no text overlays",
+      "start_frame_visual_zh": "從秋雪左後方過肩平視女廁內部（承接上鏡站位，第 0 秒秋雪站在左前景門框邊、雙手剛要離開針織外套口袋）：老舊米白地磚灑著斜陽窗影，第1、2間薄荷綠木門中央亮著紅底白字「使用中」標牌，最右第3間木門端正掛著白底黑字木牌「一年三班」，銀色圓門把上吊著小巧鮮黃色小學生雙肩書包。",
+      "title_zh": "舊國小部女廁門口・主觀確認「一年三班」門牌並拍照傳訊",
+      "actor_action_and_expression_zh": "門框邊的 @秋雪 盯著右方第三扇薄荷綠木門上的「一年三班」班牌與門把上的黃色小書包微怔一拍，嘴角微彎、輕挑一邊眉毛露出覺得荒謬又好笑的神情；隨後她伸出右手從外套口袋取出手機舉至胸前對準第三扇門，約第 4 秒食指輕點螢幕拍下照片，接著將手機略微放低，雙唇輕合用右手拇指在螢幕上打字傳送訊息。",
+      "ambient_and_foley_sfx_zh": "安靜舊走廊的微風底音，手伸入外套口袋的輕柔衣料摩擦聲，約第 4 秒一聲輕巧的手機拍照快門聲，以及指尖輕觸手機螢幕玻璃的細微聲響。無口語對白。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "越肩平視中景起鏡（Over-the-shoulder Medium Shot），沿視線方向極緩慢平穩前推（Very Slow Push-in）收至越肩中近景；左前景為微帶景深柔化的 @秋雪 側臉與肩膀輪廓，右中後景清晰聚焦於第三扇門上的「一年三班」木牌與黃色小書包。",
+      "flow_video_prompt_zh": "直式 9:16，11 秒，以上傳圖片作為起始首幀，單一連續鏡頭不切鏡（Single continuous shot from start frame, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 延續女廁門口的視線，以越肩主觀構圖正式揭曉第三間廁所門上的「一年三班」木牌與黃色小書包，並讓 @秋雪 掏出手機拍下第一張照片傳回群組。\n**Action:** 門框邊的 @秋雪 盯著右方第三扇薄荷綠木門上的「一年三班」班牌與門把上的黃色小書包微怔一拍，嘴角微彎、輕挑一邊眉毛露出覺得荒謬又好笑的神情；隨後她伸出右手從外套口袋取出手機舉至胸前對準第三扇門，約第 4 秒食指輕點螢幕拍下照片，接著將手機略微放低，雙唇輕合用右手拇指在螢幕上打字傳送訊息。\n**Camera Angle:** 越肩平視中景起鏡（Over-the-shoulder Medium Shot），沿視線方向極緩慢平穩前推（Very Slow Push-in）收至越肩中近景；左前景為微帶景深柔化的 @秋雪 側臉與肩膀輪廓，右中後景清晰聚焦於第三扇門上的「一年三班」木牌與黃色小書包。\n**Lighting:** 走廊斜射進女廁入口的柔和自然午光剛好照亮薄荷綠舊木門與鮮黃色書包，門框內側帶著微涼半陰影，突顯荒廢廁所裡突兀鮮明的國小開學物件。\n**Characters:**\n- @秋雪: 站於左前景女廁門框旁朝右方觀察，左肩背著淺色帆布袋，由雙手空手觀察轉為右手取出手機拍照並低頭打字，神情帶著內斂的好奇與微妙笑意。\n**Audio:** 安靜舊走廊的微風底音，手伸入外套口袋的輕柔衣料摩擦聲，約第 4 秒一聲輕巧的手機拍照快門聲，以及指尖輕觸手機螢幕玻璃的細微聲響。無口語對白。\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[1.2-4.8s] 秋雪：「我只是想走有屋頂的那條路。」\n[5.0-9.5s] 秋雪：「結果廁所好像開學了。」",
+      "opening_shot_state_zh": "延續女廁門口的視線，以越肩主觀構圖正式揭曉第三間廁所門上的「一年三班」木牌與黃色小書包，並讓 @秋雪 掏出手機拍下第一張照片傳回群組。",
+      "recommended_assets": [
+        "qx",
+        "scene_restroom_stalls_closed",
+        "door"
+      ],
+      "spoken_dialogue_direction_zh": "無口語對白。",
+      "timed_bubbles": [
+        {
+          "appear_sec": 1.2,
+          "hide_sec": 4.8,
+          "speaker_zh": "秋雪",
+          "text_zh": "我只是想走有屋頂的那條路。"
+        },
+        {
+          "appear_sec": 5.0,
+          "hide_sec": 9.5,
+          "speaker_zh": "秋雪",
+          "text_zh": "結果廁所好像開學了。"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 1.2,
+          "hide_sec": 4.8,
+          "speaker_zh": "秋雪",
+          "text_zh": "我只是想走有屋頂的那條路。"
+        },
+        {
+          "appear_sec": 5.0,
+          "hide_sec": 9.5,
+          "speaker_zh": "秋雪",
+          "text_zh": "結果廁所好像開學了。"
+        }
+      ],
+      "start_frame_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/discovery/frames/shot_04_start.jpg",
+      "end_frame_path": "",
+      "context_zh": "延續女廁門口的視線，以越肩主觀構圖正式揭曉第三間廁所門上的「一年三班」木牌與黃色小書包，並讓 @秋雪 掏出手機拍下第一張照片傳回群組。",
+      "action_zh": "門框邊的 @秋雪 盯著右方第三扇薄荷綠木門上的「一年三班」班牌與門把上的黃色小書包微怔一拍，嘴角微彎、輕挑一邊眉毛露出覺得荒謬又好笑的神情；隨後她伸出右手從外套口袋取出手機舉至胸前對準第三扇門，約第 4 秒食指輕點螢幕拍下照片，接著將手機略微放低，雙唇輕合用右手拇指在螢幕上打字傳送訊息。",
+      "camera_angle_zh": "越肩平視中景起鏡（Over-the-shoulder Medium Shot），沿視線方向極緩慢平穩前推（Very Slow Push-in）收至越肩中近景；左前景為微帶景深柔化的 @秋雪 側臉與肩膀輪廓，右中後景清晰聚焦於第三扇門上的「一年三班」木牌與黃色小書包。",
+      "lighting_zh": "走廊斜射進女廁入口的柔和自然午光剛好照亮薄荷綠舊木門與鮮黃色書包，門框內側帶著微涼半陰影，突顯荒廢廁所裡突兀鮮明的國小開學物件。",
+      "characters_zh": "- @秋雪: 站於左前景女廁門框旁朝右方觀察，左肩背著淺色帆布袋，由雙手空手觀察轉為右手取出手機拍照並低頭打字，神情帶著內斂的好奇與微妙笑意。",
+      "audio_zh": "安靜舊走廊的微風底音，手伸入外套口袋的輕柔衣料摩擦聲，約第 4 秒一聲輕巧的手機拍照快門聲，以及指尖輕觸手機螢幕玻璃的細微聲響。無口語對白。",
+      "dialog_zh": ""
+    },
+    {
+      "axis_and_blocking_zh": "建立高中部教室軸線（冬月在畫右微朝左）：靠窗斜前暖光視角下，左側整排鋁框窗灑入正午綠意陽光，冬月端坐於畫右木課桌前微朝左，將手邊《神木學園沿革誌》剪報資料夾合上推至桌角，左手拿起震動的手機檢視門牌照，右手食指輕推細黑框眼鏡鼻樑後低頭打字。",
+      "beat_no": "05",
+      "connection_zh": "切高中部教室讓真實午休插進來：由陰涼寂靜的舊國小部女廁門口，空間切接回陽光飽滿、吊扇輕轉的高中部靠窗午餐桌，群聊同步接續剛傳出的門牌照。",
+      "duration_sec": 11,
+      "end_frame_gen_prompt_en": "Vertical 9:16 warm sunlit Taiwanese senior high classroom window-side desk medium close-up at noon, long straight black-haired girl with blunt bangs and thin black-rimmed glasses in cream V-neck cardigan with navy stripe trim (Dongyue) seated on right angled slightly left, looking calmly down typing on smartphone with both hands, closed vintage school chronicle folder resting on wooden desk corner, dappled green window light, 35mm film look, no subtitles",
+      "end_frame_visual_zh": "靠窗木課桌上《神木學園沿革誌》剪報資料夾已整齊合在桌角；畫右的冬月推好細黑框眼鏡，鏡片後眼神沉靜專注，雙手握著手機低頭冷靜敲字回覆群組，窗外綠樹暖陽與頭頂旋轉白吊扇構成安穩日常感。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "dy",
+        "scene_hs_classroom_A"
+      ],
+      "lens_and_movement_zh": "9:16 靠窗斜前平視中近景（MCU），固定機位配極輕微呼吸感緩推，焦點鎖定冬月合上校史剪報夾、拿起桌上手機讀圖與食指推眼鏡的細膩知性神態。",
+      "shot_id": "05",
+      "start_frame_gen_prompt_en": "Vertical 9:16 sunlit Taiwanese senior high school classroom window-side desk oblique front medium close-up at noon, girl with long straight black hair, blunt bangs, thin black-rimmed glasses, cream V-neck knit cardigan with navy twin-stripe trim (Dongyue) seated on right side of wooden desk closing a kraft folder of old school history clippings, smartphone lying on sunlit wooden desk beside pen case about to buzz, warm midday atmosphere, 35mm cinema realism, no instruments, no subtitles",
+      "start_frame_visual_zh": "陽光飽滿的高中部教室靠窗座位（靠窗斜前暖光視角）：畫右的冬月身穿米白深藍雙條紋滾邊 V 領針織衫，正雙手將桌面上翻閱的《神木學園沿革誌》舊剪報資料夾輕輕合上推往桌角，木桌前方的手機螢幕正隨短促震動亮起微光。",
+      "title_zh": "高中部教室靠窗午餐桌（冬月側）・合上校史剪報讀圖推眼鏡",
+      "actor_action_and_expression_zh": "端坐在靠窗木課桌前的 @冬月 正用雙手將翻閱完的牛皮紙剪報資料夾輕輕合上推往桌角，放在桌面的手機螢幕隨即亮起微光；她垂眸左手拿起手機直握端詳剛剛傳來的照片，鏡片後的眼神逐漸專注微凝，右手食指抬起輕輕推了一下鼻樑上的眼鏡框，接著雙唇輕合，改以雙手握住手機沉穩低頭打字回覆。",
+      "ambient_and_foley_sfx_zh": "高中部教室溫暖柔和的午休交談底音與頭頂吊扇規律輕轉聲，牛皮紙資料夾合上的紙張摩擦聲，手機在木桌面的柔和震動提示音，以及指尖輕點螢幕聲。無口語對白。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "靠窗斜前平視中近景（Oblique Front Medium Close-up），前段穩定構圖，隨她拿起手機端詳照片時極緩慢平穩微推（Subtle Slow Push-in）至近景；前景桌面可見牛皮紙資料夾一角，背景為窗外搖曳的翠綠樹冠與柔和虛化的教室黑板邊緣。",
+      "flow_video_prompt_zh": "直式 9:16，11 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 平行切回 @高中教室靠窗 的溫暖午休現場，透過 @冬月 合上校史剪報、讀圖後輕推眼鏡的沉著反應，拉開舊校舍怪談與高中部日常的空間對比。\n**Action:** 端坐在靠窗木課桌前的 @冬月 正用雙手將翻閱完的牛皮紙剪報資料夾輕輕合上推往桌角，放在桌面的手機螢幕隨即亮起微光；她垂眸左手拿起手機直握端詳剛剛傳來的照片，鏡片後的眼神逐漸專注微凝，右手食指抬起輕輕推了一下鼻樑上的眼鏡框，接著雙唇輕合，改以雙手握住手機沉穩低頭打字回覆。\n**Camera Angle:** 靠窗斜前平視中近景（Oblique Front Medium Close-up），前段穩定構圖，隨她拿起手機端詳照片時極緩慢平穩微推（Subtle Slow Push-in）至近景；前景桌面可見牛皮紙資料夾一角，背景為窗外搖曳的翠綠樹冠與柔和虛化的教室黑板邊緣。\n**Lighting:** 與舊校舍微涼樹蔭截然不同，左側整排鋁框窗灑入飽滿溫暖的淡金色正午陽光，在溫潤木頭課桌與 @冬月 鏡片邊緣映出柔和清透的自然反光。\n**Characters:**\n- @冬月: 端坐於畫右木課桌前微朝左，坐姿筆直沉靜，讀圖時眼神專注敏銳，右手食指輕推鏡框的動作克制自然，全程保持冷靜內斂的氣質。\n**Audio:** 高中部教室溫暖柔和的午休交談底音與頭頂吊扇規律輕轉聲，牛皮紙資料夾合上的紙張摩擦聲，手機在木桌面的柔和震動提示音，以及指尖輕點螢幕聲。無口語對白。\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[1.6-3.8s] 夏風：「一年三班？？\n一個班會不會有點擠」\n[3.8-6.0s] 冬月：「這是舊國小部？」\n[6.0-8.4s] 秋雪：「嗯。去合作社的連廊旁邊。\n第三間掛了班牌（指）」\n[8.4-10.5s] 春花：「旁邊兩間使用中，這間上課中。」",
+      "opening_shot_state_zh": "平行切回 @高中教室靠窗 的溫暖午休現場，透過 @冬月 合上校史剪報、讀圖後輕推眼鏡的沉著反應，拉開舊校舍怪談與高中部日常的空間對比。",
+      "recommended_assets": [
+        "dy",
+        "scene_hs_classroom_A"
+      ],
+      "spoken_dialogue_direction_zh": "無口語對白。",
+      "timed_bubbles": [
+        {
+          "appear_sec": 1.6,
+          "hide_sec": 3.8,
+          "speaker_zh": "夏風",
+          "text_zh": "一年三班？？\n一個班會不會有點擠"
+        },
+        {
+          "appear_sec": 3.8,
+          "hide_sec": 6.0,
+          "speaker_zh": "冬月",
+          "text_zh": "這是舊國小部？"
+        },
+        {
+          "appear_sec": 6.0,
+          "hide_sec": 8.4,
+          "speaker_zh": "秋雪",
+          "text_zh": "嗯。去合作社的連廊旁邊。\n第三間掛了班牌（指）"
+        },
+        {
+          "appear_sec": 8.4,
+          "hide_sec": 10.5,
+          "speaker_zh": "春花",
+          "text_zh": "旁邊兩間使用中，這間上課中。"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 1.6,
+          "hide_sec": 3.8,
+          "speaker_zh": "夏風",
+          "text_zh": "一年三班？？\n一個班會不會有點擠"
+        },
+        {
+          "appear_sec": 3.8,
+          "hide_sec": 6.0,
+          "speaker_zh": "冬月",
+          "text_zh": "這是舊國小部？"
+        },
+        {
+          "appear_sec": 6.0,
+          "hide_sec": 8.4,
+          "speaker_zh": "秋雪",
+          "text_zh": "嗯。去合作社的連廊旁邊。\n第三間掛了班牌（指）"
+        },
+        {
+          "appear_sec": 8.4,
+          "hide_sec": 10.5,
+          "speaker_zh": "春花",
+          "text_zh": "旁邊兩間使用中，這間上課中。"
+        }
+      ],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "平行切回 @高中教室靠窗 的溫暖午休現場，透過 @冬月 合上校史剪報、讀圖後輕推眼鏡的沉著反應，拉開舊校舍怪談與高中部日常的空間對比。",
+      "action_zh": "端坐在靠窗木課桌前的 @冬月 正用雙手將翻閱完的牛皮紙剪報資料夾輕輕合上推往桌角，放在桌面的手機螢幕隨即亮起微光；她垂眸左手拿起手機直握端詳剛剛傳來的照片，鏡片後的眼神逐漸專注微凝，右手食指抬起輕輕推了一下鼻樑上的眼鏡框，接著雙唇輕合，改以雙手握住手機沉穩低頭打字回覆。",
+      "camera_angle_zh": "靠窗斜前平視中近景（Oblique Front Medium Close-up），前段穩定構圖，隨她拿起手機端詳照片時極緩慢平穩微推（Subtle Slow Push-in）至近景；前景桌面可見牛皮紙資料夾一角，背景為窗外搖曳的翠綠樹冠與柔和虛化的教室黑板邊緣。",
+      "lighting_zh": "與舊校舍微涼樹蔭截然不同，左側整排鋁框窗灑入飽滿溫暖的淡金色正午陽光，在溫潤木頭課桌與 @冬月 鏡片邊緣映出柔和清透的自然反光。",
+      "characters_zh": "- @冬月: 端坐於畫右木課桌前微朝左，坐姿筆直沉靜，讀圖時眼神專注敏銳，右手食指輕推鏡框的動作克制自然，全程保持冷靜內斂的氣質。",
+      "audio_zh": "高中部教室溫暖柔和的午休交談底音與頭頂吊扇規律輕轉聲，牛皮紙資料夾合上的紙張摩擦聲，手機在木桌面的柔和震動提示音，以及指尖輕點螢幕聲。無口語對白。",
+      "dialog_zh": ""
+    },
+    {
+      "axis_and_blocking_zh": "維持舊國小部 180 度軸線（秋雪在畫左、女廁入口與木框鏡走廊在畫右）：秋雪站在女廁外走廊畫左前景（避開右側牆面木框鏡反射角度，鏡面僅映對側走廊欄杆樹影），右手直握手機低頭讀群組訊息，左手隔著左肩淺色帆布袋輕摸硬殼《神秘事件簿》輪廓並拉緊背帶（全程未取出書本）；尾段聽見右後方女廁內傳來輕巧皮鞋聲而停步轉頭朝右看。",
+      "beat_no": "06",
+      "connection_zh": "空間切接：由高中部冬月低頭發問的畫面，切回舊國小部女廁外嵌有木框長鏡的走廊中近景，接續群組對《神秘事件簿》的討論。",
+      "duration_sec": 11,
+      "end_frame_gen_prompt_en": "Vertical 9:16 old Taiwanese elementary corridor outside restroom medium shot, Qiuxue in beige five-button cardigan standing on left side of corridor holding smartphone in right hand and gripping her light canvas tote strap on left shoulder, pausing and turning her head sharply toward the restroom entrance on the right as if hearing footsteps inside, weathered wooden mirror on right mosaic half-wall reflecting only empty sunlit corridor railing, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "秋雪左手握緊左肩淺色帆布袋背帶、右手持手機微垂於胸前，原本準備往合作社方向邁出的腳步停住，微斂笑意轉過頭朝畫面右側女廁入口方向凝神望去。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "qx",
+        "scene_corridor_mirror",
+        "prop_casebook"
+      ],
+      "lens_and_movement_zh": "9:16 走廊斜平視中景（MS），固定機位微幅隨動；穩定捕捉秋雪讀訊抿嘴失笑、隔袋摸書拉緊背帶，至鏡末聽見女廁內皮鞋聲轉頭看向右方。",
+      "shot_id": "06",
+      "start_frame_gen_prompt_en": "Vertical 9:16 old Taiwanese elementary school corridor with pale green mosaic half-wall and weathered wooden mirror on right, Qiuxue in beige chunky knit cardigan and dark green plaid skirt standing in left foreground looking down at smartphone in her right hand with a faint wry smile, left hand touching the outline of a hardcover book through her light canvas shoulder tote bag without taking it out, dappled noon shadows, 35mm cinema realism, no subtitles",
+      "start_frame_visual_zh": "舊國小部女廁外走廊中景：秋雪站在畫面左側走廊斑駁樹影間，右手握著手機低頭閱讀群組訊息、嘴角微抿失笑，左手自然搭在左肩淺色帆布袋外側輕撫袋內《神秘事件簿》硬殼輪廓（未取出書本），右後方半牆木框鏡靜映無人走廊光影。",
+      "title_zh": "舊國小部女廁外走廊・從帆布袋取出神秘事件簿看一眼再收回背好",
+      "actor_action_and_expression_zh": "站在走廊樹影間低頭看手機的 @秋雪 若有所思，伸出左手從左肩淺色帆布袋裡取出黑色硬殼的 @神秘事件簿，低頭看了一眼封面；她雙唇輕合露出一絲無奈淺笑，隨即將 @神秘事件簿 完整放回淺色帆布袋內收妥，左手順勢把帆布袋背帶往肩上拉緊背好、右手拇指輕點手機回訊；後段（約第 8.5 秒）右方女廁內傳來輕巧皮鞋聲，她笑意微斂，轉過頭朝畫面右側女廁入口好奇望去。",
+      "ambient_and_foley_sfx_zh": "舊走廊微風穿過樟樹葉的沙沙聲，從帆布袋取出與收回硬殼書本的輕柔帆布摩擦聲，以及約第 8.5 秒起從右側女廁內由遠而近傳來小皮鞋輕踏地磚的清脆腳步聲。無口語對白。",
+      "bubble_corner": "右下角",
+      "camera_movement_zh": "平視中景固定機位（Eye-level Medium Shot, Static Lock-off），將 @秋雪 置於畫面偏左位置，右側留出通往女廁入口與斑駁木框鏡的走廊空間餘裕；前景樹影輕晃，背景走廊縱深自然柔焦，為下一鏡人物登場預留視覺動線。",
+      "flow_video_prompt_zh": "直式 9:16，11 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 切回 @舊走廊木框鏡 走廊，當群聊提起昨天撿到的那本書時，@秋雪 從帆布袋取出 @神秘事件簿 確認一眼再收回背穩，隨即聽見女廁內傳來腳步聲。\n**Action:** 站在走廊樹影間低頭看手機的 @秋雪 若有所思，伸出左手從左肩淺色帆布袋裡取出黑色硬殼的 @神秘事件簿，低頭看了一眼封面；她雙唇輕合露出一絲無奈淺笑，隨即將 @神秘事件簿 完整放回淺色帆布袋內收妥，左手順勢把帆布袋背帶往肩上拉緊背好、右手拇指輕點手機回訊；後段（約第 8.5 秒）右方女廁內傳來輕巧皮鞋聲，她笑意微斂，轉過頭朝畫面右側女廁入口好奇望去。\n**Camera Angle:** 平視中景固定機位（Eye-level Medium Shot, Static Lock-off），將 @秋雪 置於畫面偏左位置，右側留出通往女廁入口與斑駁木框鏡的走廊空間餘裕；前景樹影輕晃，背景走廊縱深自然柔焦，為下一鏡人物登場預留視覺動線。\n**Lighting:** 午後陽光穿過走廊外老樟樹枝葉，在磨石子地面與淡綠小方磚半牆投下搖曳的斑駁光斑；當她取出黑色硬殼 @神秘事件簿 時，一縷斜射微光剛好掠過陳舊封面紋理。\n**Characters:**\n- @秋雪: 站於畫左走廊樹影下，左肩背著淺色帆布袋、右手握著手機，左手流暢完成取出 @神秘事件簿 端詳與收回拉緊背帶的動作，鏡末聽見動靜轉頭望向右側時眼神清澈警覺。\n**Audio:** 舊走廊微風穿過樟樹葉的沙沙聲，從帆布袋取出與收回硬殼書本的輕柔帆布摩擦聲，以及約第 8.5 秒起從右側女廁內由遠而近傳來小皮鞋輕踏地磚的清脆腳步聲。無口語對白。\n**Corner Chat Bubble:** 畫面右下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[0.5-3.0s] 夏風：「等一下\n第三間不就是妳昨天那本書」\n[3.0-5.6s] 秋雪：「我剛剛也想到。\n但書還在我袋子裡。」\n[5.6-8.0s] 冬月：「妳沒有把班牌也撿回去吧。」\n[8.0-10.3s] 秋雪：「沒有。我今天不撿東西（背好袋子）」",
+      "opening_shot_state_zh": "切回 @舊走廊木框鏡 走廊，當群聊提起昨天撿到的那本書時，@秋雪 從帆布袋取出 @神秘事件簿 確認一眼再收回背穩，隨即聽見女廁內傳來腳步聲。",
+      "recommended_assets": [
+        "qx",
+        "scene_corridor_mirror",
+        "prop_casebook"
+      ],
+      "spoken_dialogue_direction_zh": "無口語對白。",
+      "timed_bubbles": [
+        {
+          "appear_sec": 0.5,
+          "hide_sec": 3.0,
+          "speaker_zh": "夏風",
+          "text_zh": "等一下\n第三間不就是妳昨天那本書"
+        },
+        {
+          "appear_sec": 3.0,
+          "hide_sec": 5.6,
+          "speaker_zh": "秋雪",
+          "text_zh": "我剛剛也想到。\n但書還在我袋子裡。"
+        },
+        {
+          "appear_sec": 5.6,
+          "hide_sec": 8.0,
+          "speaker_zh": "冬月",
+          "text_zh": "妳沒有把班牌也撿回去吧。"
+        },
+        {
+          "appear_sec": 8.0,
+          "hide_sec": 10.3,
+          "speaker_zh": "秋雪",
+          "text_zh": "沒有。我今天不撿東西（背好袋子）"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 0.5,
+          "hide_sec": 3.0,
+          "speaker_zh": "夏風",
+          "text_zh": "等一下\n第三間不就是妳昨天那本書"
+        },
+        {
+          "appear_sec": 3.0,
+          "hide_sec": 5.6,
+          "speaker_zh": "秋雪",
+          "text_zh": "我剛剛也想到。\n但書還在我袋子裡。"
+        },
+        {
+          "appear_sec": 5.6,
+          "hide_sec": 8.0,
+          "speaker_zh": "冬月",
+          "text_zh": "妳沒有把班牌也撿回去吧。"
+        },
+        {
+          "appear_sec": 8.0,
+          "hide_sec": 10.3,
+          "speaker_zh": "秋雪",
+          "text_zh": "沒有。我今天不撿東西（背好袋子）"
+        }
+      ],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "切回 @舊走廊木框鏡 走廊，當群聊提起昨天撿到的那本書時，@秋雪 從帆布袋取出 @神秘事件簿 確認一眼再收回背穩，隨即聽見女廁內傳來腳步聲。",
+      "action_zh": "站在走廊樹影間低頭看手機的 @秋雪 若有所思，伸出左手從左肩淺色帆布袋裡取出黑色硬殼的 @神秘事件簿，低頭看了一眼封面；她雙唇輕合露出一絲無奈淺笑，隨即將 @神秘事件簿 完整放回淺色帆布袋內收妥，左手順勢把帆布袋背帶往肩上拉緊背好、右手拇指輕點手機回訊；後段（約第 8.5 秒）右方女廁內傳來輕巧皮鞋聲，她笑意微斂，轉過頭朝畫面右側女廁入口好奇望去。",
+      "camera_angle_zh": "平視中景固定機位（Eye-level Medium Shot, Static Lock-off），將 @秋雪 置於畫面偏左位置，右側留出通往女廁入口與斑駁木框鏡的走廊空間餘裕；前景樹影輕晃，背景走廊縱深自然柔焦，為下一鏡人物登場預留視覺動線。",
+      "lighting_zh": "午後陽光穿過走廊外老樟樹枝葉，在磨石子地面與淡綠小方磚半牆投下搖曳的斑駁光斑；當她取出黑色硬殼 @神秘事件簿 時，一縷斜射微光剛好掠過陳舊封面紋理。",
+      "characters_zh": "- @秋雪: 站於畫左走廊樹影下，左肩背著淺色帆布袋、右手握著手機，左手流暢完成取出 @神秘事件簿 端詳與收回拉緊背帶的動作，鏡末聽見動靜轉頭望向右側時眼神清澈警覺。",
+      "audio_zh": "舊走廊微風穿過樟樹葉的沙沙聲，從帆布袋取出與收回硬殼書本的輕柔帆布摩擦聲，以及約第 8.5 秒起從右側女廁內由遠而近傳來小皮鞋輕踏地磚的清脆腳步聲。無口語對白。",
+      "dialog_zh": ""
+    },
+    {
+      "axis_and_blocking_zh": "嚴守 180 度雙人互動軸線（秋雪固定在畫左朝右，轉學生女孩固定在畫右朝左）：第 0 秒八歲轉學生女孩（穿白圓領襯衫與左胸空白無名牌的深藏青百褶背心裙、白短襪、黑瑪莉珍皮鞋）站在畫右第3間門前踮腳取下銀色圓門把上的鮮黃色小書包背上雙肩（此後第3間門把空置），左手拿著泛黃通知紙，轉身朝畫左秋雪微鞠躬問路；秋雪在畫左微彎腰伸手指第3間「一年三班」木牌，女孩搖頭舉右手食指指第3間門說是座位；後半段秋雪微怔低頭打字回報。",
+      "beat_no": "07",
+      "connection_zh": "動作與聲音接剪（J-Cut 皮鞋聲引導）：承接上一鏡秋雪聽見皮鞋聲轉頭望向女廁，切入女廁門口雙人同軸視角，轉學生女孩走到第3間門前取下黃書包。",
+      "duration_sec": 15,
+      "end_frame_gen_prompt_en": "Vertical 9:16 medium shot (knee-up two-shot) at old Taiwanese elementary restroom doorway at noon, Qiuxue on left facing right in beige five-button knit cardigan with light canvas tote on left shoulder, holding smartphone at chest-waist level with right hand looking up gently at an 8-year-old Taiwanese elementary girl on right facing left in white Peter Pan blouse and blank-chested dark navy pleated jumper dress wearing a small bright yellow backpack on both shoulders and holding yellowed paper in left hand; behind them mint-green stall 3 hangs '一年三班' sign with empty silver doorknob, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "雙人膝上中景（MS）定格構圖：畫左秋雪左肩背淺色帆布袋、右手將手機握於胸腹前剛傳完訊息抬起眼溫和望向對面；畫右八歲轉學生女孩雙肩背著鮮黃色小學生書包、左手輕握泛黃通知紙垂於裙邊，面向畫左秋雪安靜站立；後方第3間薄荷綠木門掛著「一年三班」木牌，銀色圓門把已空置無書包。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "qx",
+        "girl",
+        "scene_restroom_stalls_closed"
+      ],
+      "lens_and_movement_zh": "9:16 平視雙人中全景緩推至膝上中景（MFS to MS）：前 9 秒固定中全景完整收納女孩踮腳取下黃書包背好、鞠躬問路與雙方指認門牌手勢，第 9 至 15 秒隨秋雪低頭打字極緩推停駐於雙人膝上中景。",
+      "shot_id": "07",
+      "start_frame_gen_prompt_en": "Vertical 9:16 medium-full shot at old Taiwanese elementary restroom entrance at noon, Qiuxue in beige knit cardigan standing at left doorway holding smartphone lowered in right hand watching curiously as an 8-year-old Taiwanese girl in white Peter Pan collar blouse, blank-chested dark navy jumper dress, white ankle socks and black Mary Jane shoes stands on tiptoe at stall 3 on right unhooking a small bright yellow backpack from the silver round doorknob beneath the '一年三班' wooden sign, holding yellowed paper, 35mm cinema realism, no subtitles",
+      "start_frame_visual_zh": "舊國小部女廁門口雙人中全景：畫左門框邊秋雪右手微垂握著手機、神情微訝望向右側；畫右第3間「一年三班」薄荷綠木門前，穿白襯衫與深藏青百褶背心裙（左胸無名牌）的八歲小女孩正踮起黑色瑪莉珍皮鞋腳尖，伸手從銀色圓門把取下鮮黃色小書包。",
+      "title_zh": "舊國小部女廁門口・取下黃書包問教室與「那是我的座位」",
+      "actor_action_and_expression_zh": "右方第三扇門前的 @轉學生 背好雙肩上的黃色小書包，轉身面向走廊站定並禮貌微鞠躬發問；畫左的 @秋雪 神情轉為溫和親切，微彎下腰伸出左手指向右後方第三扇門上的木牌回應；@轉學生 認真搖了搖頭，抬起右手食指指著那扇門澄清那是自己的座位，隨即自然放下手輕扶書包背帶；後半段（約第 8 秒起）@秋雪 微怔眨眼、雙唇輕合，低頭用右手拇指在胸前手機螢幕上打字回報，鏡末再次抬眼溫柔望向女孩。",
+      "ambient_and_foley_sfx_zh": "安靜舊走廊的自然微風底音，小皮鞋輕踏地磚聲、書包背帶布料輕擦聲，以及後段指尖輕觸手機螢幕玻璃的細微聲響。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "平視雙人中全景起鏡（Eye-level Two-Shot Medium Full Shot），嚴守左 @秋雪、右 @轉學生 的 180 度對話軸線；前段固定機位穩拍兩人禮貌問答，後段隨 @秋雪 低頭打字極緩慢平穩前推（Very Slow Push-in）收至雙人膝上中景，背景保留女廁門框與第三扇門木牌景深。",
+      "flow_video_prompt_zh": "直式 9:16，15 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 於 @舊女廁三扇門 門口，@秋雪 初遇背好黃書包走出來的 @轉學生，展開「門牌是我的座位，不是教室」的超現實日常對話。\n**Action:** 右方第三扇門前的 @轉學生 背好雙肩上的黃色小書包，轉身面向走廊站定並禮貌微鞠躬發問；畫左的 @秋雪 神情轉為溫和親切，微彎下腰伸出左手指向右後方第三扇門上的木牌回應；@轉學生 認真搖了搖頭，抬起右手食指指著那扇門澄清那是自己的座位，隨即自然放下手輕扶書包背帶；後半段（約第 8 秒起）@秋雪 微怔眨眼、雙唇輕合，低頭用右手拇指在胸前手機螢幕上打字回報，鏡末再次抬眼溫柔望向女孩。\n**Camera Angle:** 平視雙人中全景起鏡（Eye-level Two-Shot Medium Full Shot），嚴守左 @秋雪、右 @轉學生 的 180 度對話軸線；前段固定機位穩拍兩人禮貌問答，後段隨 @秋雪 低頭打字極緩慢平穩前推（Very Slow Push-in）收至雙人膝上中景，背景保留女廁門框與第三扇門木牌景深。\n**Lighting:** 走廊外側斜射入內的柔和午後自然光勾勒兩人側緣髮絲與衣角，女廁深處則維持微涼半陰影，呈現溫柔日常感與舊校舍怪談交織的清透光影。\n**Characters:**\n- @秋雪: 站於畫左面向右方，左肩背著淺色帆布袋、右手握著手機，神態由親切指路轉為聽見回答後的微怔好奇與溫和包容。\n- @轉學生: 站於畫右第三扇門前面向左方，雙肩背著小巧鮮黃色書包、左手輕握一張泛黃通知紙，站姿乖巧端正，仰起清澈純真的雙眼認真說話。\n**Audio:** 安靜舊走廊的自然微風底音，小皮鞋輕踏地磚聲、書包背帶布料輕擦聲，以及後段指尖輕觸手機螢幕玻璃的細微聲響。\n**Dialog:**\n- @轉學生（禮貌輕柔童聲）: \"請問，一年三班在哪裡？\"\n- @秋雪（溫和親切）: \"門上不是寫了嗎？這裡呀。\"\n- @轉學生（認真搖頭輕聲）: \"那是我的座位，不是教室。\"\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[8.3-10.1s] 秋雪：「剛才有個女生出來拿書包。\n她問我一年三班在哪裡。」\n[10.1-11.8s] 秋雪：「我也這樣指給她。\n她說那是她的座位，不是教室。」\n[11.8-13.2s] 冬月：「單人座。附門。」\n[13.2-14.7s] 春花：「先不要替學校招生😂」",
+      "opening_shot_state_zh": "於 @舊女廁三扇門 門口，@秋雪 初遇背好黃書包走出來的 @轉學生，展開「門牌是我的座位，不是教室」的超現實日常對話。",
+      "recommended_assets": [
+        "qx",
+        "girl",
+        "scene_restroom_stalls_closed"
+      ],
+      "spoken_dialogue_direction_zh": "- @轉學生（禮貌輕柔童聲）: \"請問，一年三班在哪裡？\"\n- @秋雪（溫和親切）: \"門上不是寫了嗎？這裡呀。\"\n- @轉學生（認真搖頭輕聲）: \"那是我的座位，不是教室。\"",
+      "timed_bubbles": [
+        {
+          "appear_sec": 8.3,
+          "hide_sec": 10.1,
+          "speaker_zh": "秋雪",
+          "text_zh": "剛才有個女生出來拿書包。\n她問我一年三班在哪裡。"
+        },
+        {
+          "appear_sec": 10.1,
+          "hide_sec": 11.8,
+          "speaker_zh": "秋雪",
+          "text_zh": "我也這樣指給她。\n她說那是她的座位，不是教室。"
+        },
+        {
+          "appear_sec": 11.8,
+          "hide_sec": 13.2,
+          "speaker_zh": "冬月",
+          "text_zh": "單人座。附門。"
+        },
+        {
+          "appear_sec": 13.2,
+          "hide_sec": 14.7,
+          "speaker_zh": "春花",
+          "text_zh": "先不要替學校招生😂"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 8.3,
+          "hide_sec": 10.1,
+          "speaker_zh": "秋雪",
+          "text_zh": "剛才有個女生出來拿書包。\n她問我一年三班在哪裡。"
+        },
+        {
+          "appear_sec": 10.1,
+          "hide_sec": 11.8,
+          "speaker_zh": "秋雪",
+          "text_zh": "我也這樣指給她。\n她說那是她的座位，不是教室。"
+        },
+        {
+          "appear_sec": 11.8,
+          "hide_sec": 13.2,
+          "speaker_zh": "冬月",
+          "text_zh": "單人座。附門。"
+        },
+        {
+          "appear_sec": 13.2,
+          "hide_sec": 14.7,
+          "speaker_zh": "春花",
+          "text_zh": "先不要替學校招生😂"
+        }
+      ],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "於 @舊女廁三扇門 門口，@秋雪 初遇背好黃書包走出來的 @轉學生，展開「門牌是我的座位，不是教室」的超現實日常對話。",
+      "action_zh": "右方第三扇門前的 @轉學生 背好雙肩上的黃色小書包，轉身面向走廊站定並禮貌微鞠躬發問；畫左的 @秋雪 神情轉為溫和親切，微彎下腰伸出左手指向右後方第三扇門上的木牌回應；@轉學生 認真搖了搖頭，抬起右手食指指著那扇門澄清那是自己的座位，隨即自然放下手輕扶書包背帶；後半段（約第 8 秒起）@秋雪 微怔眨眼、雙唇輕合，低頭用右手拇指在胸前手機螢幕上打字回報，鏡末再次抬眼溫柔望向女孩。",
+      "camera_angle_zh": "平視雙人中全景起鏡（Eye-level Two-Shot Medium Full Shot），嚴守左 @秋雪、右 @轉學生 的 180 度對話軸線；前段固定機位穩拍兩人禮貌問答，後段隨 @秋雪 低頭打字極緩慢平穩前推（Very Slow Push-in）收至雙人膝上中景，背景保留女廁門框與第三扇門木牌景深。",
+      "lighting_zh": "走廊外側斜射入內的柔和午後自然光勾勒兩人側緣髮絲與衣角，女廁深處則維持微涼半陰影，呈現溫柔日常感與舊校舍怪談交織的清透光影。",
+      "characters_zh": "- @秋雪: 站於畫左面向右方，左肩背著淺色帆布袋、右手握著手機，神態由親切指路轉為聽見回答後的微怔好奇與溫和包容。\n- @轉學生: 站於畫右第三扇門前面向左方，雙肩背著小巧鮮黃色書包、左手輕握一張泛黃通知紙，站姿乖巧端正，仰起清澈純真的雙眼認真說話。",
+      "audio_zh": "安靜舊走廊的自然微風底音，小皮鞋輕踏地磚聲、書包背帶布料輕擦聲，以及後段指尖輕觸手機螢幕玻璃的細微聲響。",
+      "dialog_zh": "- @轉學生（禮貌輕柔童聲）: \"請問，一年三班在哪裡？\"\n- @秋雪（溫和親切）: \"門上不是寫了嗎？這裡呀。\"\n- @轉學生（認真搖頭輕聲）: \"那是我的座位，不是教室。\""
+    },
+    {
+      "axis_and_blocking_zh": "嚴守 180 度同側軸線（秋雪在畫左朝右、女孩在畫右朝左）：女孩雙手輕扶鮮黃書包背帶苦惱說找不到老師，聽見秋雪說自己也是一年級後，女孩視線從下往上打量秋雪並偷偷踮起腳尖比身高發問「妳是留級嗎？」；畫左秋雪嘴角微抽、背脊瞬間「啪」地站得筆直，耳根微紅憋笑低頭打字回報，讀到夏風吐槽後肩膀微垮無奈眨眼放鬆站姿。",
+      "beat_no": "08",
+      "connection_zh": "沿用上鏡尾幀：100% 承接上一鏡結束時的雙人膝上中景構圖、人物站位、手部握機高度與第3間空門把背景，無縫延續對話。",
+      "duration_sec": 13,
+      "end_frame_gen_prompt_en": "Vertical 9:16 knee-up two-shot at old Taiwanese elementary restroom doorway at noon, Qiuxue on left in beige five-button knit cardigan holding smartphone in right hand, shoulders relaxing slightly from a stiff upright posture with a helpless amused blink, facing 8-year-old girl on right in dark navy jumper dress wearing bright yellow backpack on shoulders looking innocently up at her; stall 3 '一年三班' sign with empty silver doorknob in background, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "雙人膝上中景（MS）：畫左秋雪看著手機螢幕裡夏風「不要站直了 更像留級」的訊息，原本繃得筆直的背脊與肩膀微垮下來，無奈眨了眨眼露出忍俊不禁的溫和神情；畫右背著鮮黃小書包的女孩放下腳跟，依然一臉認真無辜地仰頭望著她。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "qx",
+        "girl",
+        "scene_restroom_stalls_closed"
+      ],
+      "lens_and_movement_zh": "9:16 平視雙人膝上中景（MS），全程固定機位（Static Lock-off），讓女孩踮腳上下打量與秋雪「啪地站直→肩膀微垮放鬆」的冷面喜劇肢體反差自然跳出。",
+      "shot_id": "08",
+      "start_frame_gen_prompt_en": "Vertical 9:16 medium shot (knee-up two-shot) at old Taiwanese elementary restroom doorway at noon, Qiuxue on left facing right in beige five-button knit cardigan with light canvas tote on left shoulder, holding smartphone at chest-waist level with right hand looking up gently at an 8-year-old Taiwanese elementary girl on right facing left in white Peter Pan blouse and blank-chested dark navy pleated jumper dress wearing a small bright yellow backpack on both shoulders and holding yellowed paper in left hand; behind them mint-green stall 3 hangs '一年三班' sign with empty silver doorknob, 35mm cinema realism, no subtitles",
+      "start_frame_visual_zh": "完全沿用鏡 07 尾幀雙人膝上中景（MS）：畫左秋雪左肩背淺色帆布袋、右手將手機握於胸腹前溫和望向對面；畫右八歲轉學生女孩雙肩背著鮮黃色小學生書包、左手輕握泛黃通知紙垂於裙邊，面向畫左秋雪站立；後方第3間薄荷綠木門掛著「一年三班」木牌、銀色圓門把空置。",
+      "title_zh": "舊國小部女廁門口・踮腳懷疑留級與秋雪悄悄站直憋笑回報",
+      "actor_action_and_expression_zh": "畫右的 @轉學生 右手輕扶書包背帶、眉頭微蹙輕聲訴說找不到老師，畫左的 @秋雪 放輕聲音溫和回應自己也是一年級；@轉學生 聽完睜大雙眼上下打量她，悄悄踮起腳尖努力比了比身高，仰起小臉純真發問；後半段（約第 7 秒起）@秋雪 抿住嘴角忍住笑意，下意識悄悄把背脊挺直站好並低頭在手機打字，讀到群組吐槽後無奈眨了眨眼，挺直的肩膀才自然放鬆下來。",
+      "ambient_and_foley_sfx_zh": "舊走廊微風輕拂聲，小皮鞋踮起腳尖與落回地磚的輕微鞋底摩擦聲，悄悄挺直背脊時的柔和衣料摩擦聲，以及指尖輕點手機螢幕聲。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "平視雙人膝上中景固定機位（Eye-level Two-Shot Medium Shot, Static Frame），穩定鎖定左高右矮的最萌身高差構圖；前景兩人肢體微動作清晰分明，背景虛化的薄荷綠舊木門與走廊磚牆安靜襯托表演。",
+      "flow_video_prompt_zh": "直式 9:16，13 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 延續 @舊女廁三扇門 門口的雙人對話軸線，@轉學生 踮起腳尖懷疑同為一年級的 @秋雪 是留級生，帶出 404 特有的冷面可愛喜感。\n**Action:** 畫右的 @轉學生 右手輕扶書包背帶、眉頭微蹙輕聲訴說找不到老師，畫左的 @秋雪 放輕聲音溫和回應自己也是一年級；@轉學生 聽完睜大雙眼上下打量她，悄悄踮起腳尖努力比了比身高，仰起小臉純真發問；後半段（約第 7 秒起）@秋雪 抿住嘴角忍住笑意，下意識悄悄把背脊挺直站好並低頭在手機打字，讀到群組吐槽後無奈眨了眨眼，挺直的肩膀才自然放鬆下來。\n**Camera Angle:** 平視雙人膝上中景固定機位（Eye-level Two-Shot Medium Shot, Static Frame），穩定鎖定左高右矮的最萌身高差構圖；前景兩人肢體微動作清晰分明，背景虛化的薄荷綠舊木門與走廊磚牆安靜襯托表演。\n**Lighting:** 柔和穩定的走廊樹蔭漫射午光均勻灑在兩人臉龐，細膩照出 @轉學生 踮腳仰頭時清澈的眼神反光與 @秋雪 憋笑時柔和的嘴角線條。\n**Characters:**\n- @秋雪: 站於畫左面向右方，左肩背著淺色帆布袋、右手握著手機，被問是否留級時抿嘴憋笑、悄悄挺直背脊，隨後看螢幕無奈放鬆肩膀。\n- @轉學生: 站於畫右面向左方，雙肩背著黃色小書包、左手握著泛黃通知紙，悄悄踮起腳尖仰頭打量後放下腳跟，神情始終純真認真。\n**Audio:** 舊走廊微風輕拂聲，小皮鞋踮起腳尖與落回地磚的輕微鞋底摩擦聲，悄悄挺直背脊時的柔和衣料摩擦聲，以及指尖輕點手機螢幕聲。\n**Dialog:**\n- @轉學生（微蹙眉輕柔童聲）: \"我今天剛轉來，一直找不到老師。\"\n- @秋雪（放輕語氣溫和微笑）: \"我……也是一年級喔。\"\n- @轉學生（睜大眼踮腳純真發問）: \"妳是留級嗎？\"\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[7.0-8.9s] 秋雪：「對。她還問我是不是留級。」\n[8.9-10.8s] 秋雪：「因為我說我也是一年級。\n她看了我很久（站直）」\n[10.8-12.6s] 夏風：「不要站直了 更像留級」",
+      "opening_shot_state_zh": "延續 @舊女廁三扇門 門口的雙人對話軸線，@轉學生 踮起腳尖懷疑同為一年級的 @秋雪 是留級生，帶出 404 特有的冷面可愛喜感。",
+      "recommended_assets": [
+        "qx",
+        "girl",
+        "scene_restroom_stalls_closed"
+      ],
+      "spoken_dialogue_direction_zh": "- @轉學生（微蹙眉輕柔童聲）: \"我今天剛轉來，一直找不到老師。\"\n- @秋雪（放輕語氣溫和微笑）: \"我……也是一年級喔。\"\n- @轉學生（睜大眼踮腳純真發問）: \"妳是留級嗎？\"",
+      "timed_bubbles": [
+        {
+          "appear_sec": 7.0,
+          "hide_sec": 8.9,
+          "speaker_zh": "秋雪",
+          "text_zh": "對。她還問我是不是留級。"
+        },
+        {
+          "appear_sec": 8.9,
+          "hide_sec": 10.8,
+          "speaker_zh": "秋雪",
+          "text_zh": "因為我說我也是一年級。\n她看了我很久（站直）"
+        },
+        {
+          "appear_sec": 10.8,
+          "hide_sec": 12.6,
+          "speaker_zh": "夏風",
+          "text_zh": "不要站直了 更像留級"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 7.0,
+          "hide_sec": 8.9,
+          "speaker_zh": "秋雪",
+          "text_zh": "對。她還問我是不是留級。"
+        },
+        {
+          "appear_sec": 8.9,
+          "hide_sec": 10.8,
+          "speaker_zh": "秋雪",
+          "text_zh": "因為我說我也是一年級。\n她看了我很久（站直）"
+        },
+        {
+          "appear_sec": 10.8,
+          "hide_sec": 12.6,
+          "speaker_zh": "夏風",
+          "text_zh": "不要站直了 更像留級"
+        }
+      ],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "延續 @舊女廁三扇門 門口的雙人對話軸線，@轉學生 踮起腳尖懷疑同為一年級的 @秋雪 是留級生，帶出 404 特有的冷面可愛喜感。",
+      "action_zh": "畫右的 @轉學生 右手輕扶書包背帶、眉頭微蹙輕聲訴說找不到老師，畫左的 @秋雪 放輕聲音溫和回應自己也是一年級；@轉學生 聽完睜大雙眼上下打量她，悄悄踮起腳尖努力比了比身高，仰起小臉純真發問；後半段（約第 7 秒起）@秋雪 抿住嘴角忍住笑意，下意識悄悄把背脊挺直站好並低頭在手機打字，讀到群組吐槽後無奈眨了眨眼，挺直的肩膀才自然放鬆下來。",
+      "camera_angle_zh": "平視雙人膝上中景固定機位（Eye-level Two-Shot Medium Shot, Static Frame），穩定鎖定左高右矮的最萌身高差構圖；前景兩人肢體微動作清晰分明，背景虛化的薄荷綠舊木門與走廊磚牆安靜襯托表演。",
+      "lighting_zh": "柔和穩定的走廊樹蔭漫射午光均勻灑在兩人臉龐，細膩照出 @轉學生 踮腳仰頭時清澈的眼神反光與 @秋雪 憋笑時柔和的嘴角線條。",
+      "characters_zh": "- @秋雪: 站於畫左面向右方，左肩背著淺色帆布袋、右手握著手機，被問是否留級時抿嘴憋笑、悄悄挺直背脊，隨後看螢幕無奈放鬆肩膀。\n- @轉學生: 站於畫右面向左方，雙肩背著黃色小書包、左手握著泛黃通知紙，悄悄踮起腳尖仰頭打量後放下腳跟，神情始終純真認真。",
+      "audio_zh": "舊走廊微風輕拂聲，小皮鞋踮起腳尖與落回地磚的輕微鞋底摩擦聲，悄悄挺直背脊時的柔和衣料摩擦聲，以及指尖輕點手機螢幕聲。",
+      "dialog_zh": "- @轉學生（微蹙眉輕柔童聲）: \"我今天剛轉來，一直找不到老師。\"\n- @秋雪（放輕語氣溫和微笑）: \"我……也是一年級喔。\"\n- @轉學生（睜大眼踮腳純真發問）: \"妳是留級嗎？\""
+    },
+    {
+      "axis_and_blocking_zh": "建立並維持高中部雙人午餐桌 180 度軸線（春花在畫左朝右，冬月在畫右朝左——與鏡 05 冬月在右朝左完全連貫不跳軸！）：由教室講台往後縱深視角切入對坐木課桌，春花坐在畫左（桌角放著牛皮紙盒裝暗房銀鹽相紙）解開便當巾掀開木便當盒蓋、右手摸向空餐具袋苦笑，左手發訊後，畫右伸出冬月穿米白滾深藍雙條紋針織衫袖口的手，無聲將一雙乾淨木筷橫越桌面遞給春花。",
+      "beat_no": "09",
+      "connection_zh": "切高中部教室讓真實午休插進來：由舊國小部走廊的冷面幽默，平行切回溫暖明亮的高中部教室對坐視角（講台往後縱深），插入春花忘帶筷子與冬月橫桌遞筷的溫暖日常戲。",
+      "duration_sec": 8,
+      "end_frame_gen_prompt_en": "Vertical 9:16 warm sunlit Taiwanese senior high classroom desk oblique medium close-up looking toward back lockers and billowing light blue curtains, wavy dark-brown haired girl with navy plaid ribbon bow in oatmeal beige cardigan (Chunhua) on left smiling warmly with grateful bright eyes as she receives a pair of clean wooden chopsticks with both hands from the cream-and-navy striped cardigan sleeve of Dongyue reaching across from right edge; open wooden bento box and kraft darkroom photo paper box on desk, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "桌面俯斜中近景：溫潤木課桌上攤開日式木便當盒、桌角放著牛皮紙盒裝暗房銀鹽相紙；畫右冬月米白深藍雙條紋針織衫袖口的手橫越桌面遞出木筷，畫左春花雙手接過木筷，眉眼彎起露出溫暖感激的笑容。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "ch",
+        "dy",
+        "scene_hs_classroom_B"
+      ],
+      "lens_and_movement_zh": "9:16 講台往後縱深對坐中景微俯搖至桌面中近景（MS Tilt-Down to MCU）：前 4 秒拍春花掀開便當摸空袋苦笑打字，第 4 至 8 秒微幅俯推聚焦木筷橫越桌面交接至春花雙手與笑臉。",
+      "shot_id": "09",
+      "start_frame_gen_prompt_en": "Vertical 9:16 sunlit Taiwanese senior high classroom looking from front toward back lockers and gently billowing light blue curtains at noon, wavy dark-brown haired girl with navy plaid bow in warm oatmeal beige V-neck cardigan (Chunhua) seated at left side of wooden desk untying bento cloth and lifting wooden bento lid, kraft-paper box of darkroom photo paper resting on desk corner, empty cutlery pouch beside smartphone, 35mm film depth of field, no instruments, no subtitles",
+      "start_frame_visual_zh": "溫暖明亮的高中部教室對坐視角（由講台往後縱深，右側淺藍窗簾隨午風輕拂）：畫左春花身穿淺駝米色 V 領針織衫配深藍格紋大蝴蝶結，正坐在木課桌前解開便當布巾掀開日式木便當盒蓋，桌角擺著一包牛皮紙暗房銀鹽相紙與手機。",
+      "title_zh": "高中部教室對坐視角・春花忘帶筷子與冬月無聲橫桌遞筷",
+      "actor_action_and_expression_zh": "坐在木課桌前的 @春花 雙手掀開日式木便當盒蓋放好，伸出右手摸向旁邊扁平的布餐具袋，指尖一摸發現空空如也，眨了眨眼露出無奈淺笑，隨即左手拿起手機低頭打字；當訊息剛傳出，坐在畫右對面的 @冬月 已安靜伸出右手，將一雙乾淨木筷平穩遞過桌面中央，@春花 抬起頭彎起眉眼露出溫暖笑容，雙手輕柔接過木筷。",
+      "ambient_and_foley_sfx_zh": "高中部教室溫暖午休交談底音與吊扇輕轉聲，木便當盒蓋輕放桌面的溫潤木頭聲、手指輕摸布袋聲，以及木筷交接時的細微輕響。無口語對白。",
+      "bubble_corner": "右上角",
+      "camera_movement_zh": "平視偏微俯對坐中景（Slightly High-Angle Over-Desk Medium Shot），隨遞筷動作極緩慢平穩推進（Subtle Slow Push-in）聚焦於桌面交接木筷的雙手與 @春花 溫暖眉眼；前景桌角擺放牛皮紙暗房相紙盒，背景右側淺藍窗簾隨午風輕柔飄動。",
+      "flow_video_prompt_zh": "直式 9:16，8 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 平行切回 @高中教室對坐 的溫暖午餐桌，演出 @春花 打開便當發現忘帶筷子、對面的 @冬月 安靜橫過桌面遞出備用木筷的生活插曲。\n**Action:** 坐在木課桌前的 @春花 雙手掀開日式木便當盒蓋放好，伸出右手摸向旁邊扁平的布餐具袋，指尖一摸發現空空如也，眨了眨眼露出無奈淺笑，隨即左手拿起手機低頭打字；當訊息剛傳出，坐在畫右對面的 @冬月 已安靜伸出右手，將一雙乾淨木筷平穩遞過桌面中央，@春花 抬起頭彎起眉眼露出溫暖笑容，雙手輕柔接過木筷。\n**Camera Angle:** 平視偏微俯對坐中景（Slightly High-Angle Over-Desk Medium Shot），隨遞筷動作極緩慢平穩推進（Subtle Slow Push-in）聚焦於桌面交接木筷的雙手與 @春花 溫暖眉眼；前景桌角擺放牛皮紙暗房相紙盒，背景右側淺藍窗簾隨午風輕柔飄動。\n**Lighting:** 明亮通透的高中部正午教室自然暖光，陽光透過淺藍窗簾在木課桌面與精緻便當菜色上鋪開柔和溫馨的日常色溫，沖淡前場舊校舍的怪談涼意。\n**Characters:**\n- @春花: 坐於畫左木課桌前，動作優雅輕柔，摸到空餐具袋時微露無奈俏皮淺笑，接過木筷時眉眼彎起充滿溫暖謝意。\n- @冬月: 坐於畫右對面座位（入鏡局部側身與伸出的右手），不多話卻默契十足地平穩橫桌遞出乾淨木筷。\n**Audio:** 高中部教室溫暖午休交談底音與吊扇輕轉聲，木便當盒蓋輕放桌面的溫潤木頭聲、手指輕摸布袋聲，以及木筷交接時的細微輕響。無口語對白。\n**Corner Chat Bubble:** 畫面右上角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[1.8-4.6s] 春花：「我剛打開便當才發現沒拿筷子。」\n[4.6-7.5s] 冬月：「我抽屜有一雙。」",
+      "opening_shot_state_zh": "平行切回 @高中教室對坐 的溫暖午餐桌，演出 @春花 打開便當發現忘帶筷子、對面的 @冬月 安靜橫過桌面遞出備用木筷的生活插曲。",
+      "recommended_assets": [
+        "ch",
+        "dy",
+        "scene_hs_classroom_B"
+      ],
+      "spoken_dialogue_direction_zh": "無口語對白。",
+      "timed_bubbles": [
+        {
+          "appear_sec": 1.8,
+          "hide_sec": 4.6,
+          "speaker_zh": "春花",
+          "text_zh": "我剛打開便當才發現沒拿筷子。"
+        },
+        {
+          "appear_sec": 4.6,
+          "hide_sec": 7.5,
+          "speaker_zh": "冬月",
+          "text_zh": "我抽屜有一雙。"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 1.8,
+          "hide_sec": 4.6,
+          "speaker_zh": "春花",
+          "text_zh": "我剛打開便當才發現沒拿筷子。"
+        },
+        {
+          "appear_sec": 4.6,
+          "hide_sec": 7.5,
+          "speaker_zh": "冬月",
+          "text_zh": "我抽屜有一雙。"
+        }
+      ],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "平行切回 @高中教室對坐 的溫暖午餐桌，演出 @春花 打開便當發現忘帶筷子、對面的 @冬月 安靜橫過桌面遞出備用木筷的生活插曲。",
+      "action_zh": "坐在木課桌前的 @春花 雙手掀開日式木便當盒蓋放好，伸出右手摸向旁邊扁平的布餐具袋，指尖一摸發現空空如也，眨了眨眼露出無奈淺笑，隨即左手拿起手機低頭打字；當訊息剛傳出，坐在畫右對面的 @冬月 已安靜伸出右手，將一雙乾淨木筷平穩遞過桌面中央，@春花 抬起頭彎起眉眼露出溫暖笑容，雙手輕柔接過木筷。",
+      "camera_angle_zh": "平視偏微俯對坐中景（Slightly High-Angle Over-Desk Medium Shot），隨遞筷動作極緩慢平穩推進（Subtle Slow Push-in）聚焦於桌面交接木筷的雙手與 @春花 溫暖眉眼；前景桌角擺放牛皮紙暗房相紙盒，背景右側淺藍窗簾隨午風輕柔飄動。",
+      "lighting_zh": "明亮通透的高中部正午教室自然暖光，陽光透過淺藍窗簾在木課桌面與精緻便當菜色上鋪開柔和溫馨的日常色溫，沖淡前場舊校舍的怪談涼意。",
+      "characters_zh": "- @春花: 坐於畫左木課桌前，動作優雅輕柔，摸到空餐具袋時微露無奈俏皮淺笑，接過木筷時眉眼彎起充滿溫暖謝意。\n- @冬月: 坐於畫右對面座位（入鏡局部側身與伸出的右手），不多話卻默契十足地平穩橫桌遞出乾淨木筷。",
+      "audio_zh": "高中部教室溫暖午休交談底音與吊扇輕轉聲，木便當盒蓋輕放桌面的溫潤木頭聲、手指輕摸布袋聲，以及木筷交接時的細微輕響。無口語對白。",
+      "dialog_zh": ""
+    },
+    {
+      "axis_and_blocking_zh": "嚴格對齊原版 selfie.png 構圖與 180 度軸線（秋雪在左前景、女孩與古舊木框長鏡在右後景）：秋雪站在左前景略低角度右手舉起手機（誤切前鏡頭），背著鮮黃小書包的女孩站在右後景斑駁木框長鏡旁，先乖巧望向鏡頭答應合照，隨即側頭對著木框鏡伸手輕理白襯衫圓領——然而右側木框鏡面映出的陽光走廊裡完全沒有女孩人影，僅有那只鮮黃色小書包憑空懸浮微晃！秋雪只盯著螢幕左半邊自己微妙表情按下快門並傳入群組。",
+      "beat_no": "10",
+      "connection_zh": "空間切接：由高中部溫暖明亮的午餐桌面，切回舊國小部女廁外嵌有古舊木框長鏡的走廊，進入第二張核心異常照片（無倒影懸空書包自拍）揭示。",
+      "duration_sec": 10,
+      "end_frame_gen_prompt_en": "Vertical 9:16 medium two-shot in old Taiwanese elementary school corridor beside weathered rectangular wooden-framed mirror on pale green mosaic half-wall, Qiuxue in beige five-button cardigan in left foreground lowering smartphone slightly to chest height tapping send with thumb, while in right background the 8-year-old girl in white Peter Pan blouse and navy jumper dress wearing bright yellow backpack smiles quietly beside the mirror; inside the antique mirror glass reflection (subtle natural glass refraction) there is ZERO human reflection—only the small bright yellow backpack floating alone in mid-air in the sunlit corridor, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "左前景的秋雪剛按下快門渾然未覺鏡中異狀，正將手機略微放低至胸前用拇指點按傳送；右後景背著鮮黃小書包的女孩站在斑駁木框鏡旁露出乖巧淺笑，而她身旁木框鏡面裡依舊空無一人，只有鮮黃色小書包孤零零懸浮在鏡中走廊陽光裡（可搭配極自然微幅古舊鏡面玻璃折射質感）。",
+      "flow_mode": "frames_start_end",
+      "ingredient_refs": [
+        "qx",
+        "girl",
+        "scene_corridor_mirror",
+        "selfie"
+      ],
+      "lens_and_movement_zh": "9:16 走廊雙人前景過肩／自拍視角中近景（MCU/MS），全程穩定固定機位配極輕微手持呼吸感（Subtle Handheld），冷靜同框呈現「右後景真人女孩理領 vs. 鏡面內零人影僅黃書包懸空」的超自然視覺對比（可選配極微幅 Lucid Glass 老鏡面折射光學質感）。",
+      "shot_id": "10",
+      "start_frame_gen_prompt_en": "Vertical 9:16 medium two-shot in old Taiwanese elementary school open-air corridor at noon, Qiuxue in beige chunky knit cardigan and black choker standing in left foreground raising smartphone with right hand accidentally on front selfie camera with an awkward surprised expression (like being called by a teacher to move desks), while in right background an 8-year-old girl in white Peter Pan blouse and dark navy jumper dress wearing a small bright yellow backpack stands beside a weathered wooden-framed mirror adjusting her white collar; inside the mirror glass reflection of the sunlit corridor there is NO human reflection at all—only the bright yellow backpack floating in mid-air, 35mm realistic cinema photography, no subtitles",
+      "start_frame_visual_zh": "舊國小部女廁外木框長鏡走廊雙人構圖（精準呼應 selfie 方位）：左前景秋雪右手舉起手機誤切至自拍前鏡頭，臉上剛浮現像被叫去搬桌子般的微妙怔忪表情；右後景穿深藏青背心裙、雙肩背著鮮黃小書包的女孩站在斑駁木框長鏡旁望向手機鏡頭準備理領，而右側木框鏡面內完全沒有女孩倒影，僅映出空蕩走廊與半空中懸浮的鮮黃色小書包。",
+      "title_zh": "舊國小部木框鏡前・女孩對鏡理領無倒影與切錯鏡頭自拍",
+      "actor_action_and_expression_zh": "站在右後景斑駁木框鏡旁的 @轉學生 望向左前景 @秋雪 舉起的手機鏡頭露出乖巧淺笑並輕聲答應拍照，接著抬手輕輕整理胸前衣領後安靜站好；然而在整個過程中，她身旁那面古舊木框鏡的鏡面裡始終空無一人，只有她背上的鮮黃色小書包單獨懸浮在鏡中走廊陽光裡；左前景的 @秋雪 尚未察覺鏡中異狀，約第 4.5 秒輕點螢幕拍下照片，隨後雙唇輕合將手機略放低至胸前打字傳送。",
+      "ambient_and_foley_sfx_zh": "舊走廊輕柔穿堂微風聲，小手整理棉質領口的細微布料摩擦聲，約第 4.5 秒一聲輕巧的手機拍照快門聲，以及指尖輕觸螢幕聲。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "雙人自拍斜側中景（Two-Shot Selfie-Angle Medium Shot），帶極輕微自然手持呼吸感（Subtle Handheld Breathing），由起始構圖平滑過渡至拍完低頭傳訊尾幀；左前景為舉手機的 @秋雪 半身，右後景同時完整納入 @轉學生 本人與右側僅映出懸空黃書包的木框鏡面。",
+      "flow_video_prompt_zh": "直式 9:16，10 秒，以第一張圖作為起始首幀、第二張圖作為結束尾幀，單一連續鏡頭平滑過渡不切鏡（Smooth single-shot interpolation from start frame to end frame, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 切回舊國小部走廊木框鏡前，@秋雪 切錯前鏡頭與 @轉學生 合照，畫面揭曉右側古舊木框鏡面裡完全沒有女孩身影、只有黃書包懸空映在鏡中。\n**Action:** 站在右後景斑駁木框鏡旁的 @轉學生 望向左前景 @秋雪 舉起的手機鏡頭露出乖巧淺笑並輕聲答應拍照，接著抬手輕輕整理胸前衣領後安靜站好；然而在整個過程中，她身旁那面古舊木框鏡的鏡面裡始終空無一人，只有她背上的鮮黃色小書包單獨懸浮在鏡中走廊陽光裡；左前景的 @秋雪 尚未察覺鏡中異狀，約第 4.5 秒輕點螢幕拍下照片，隨後雙唇輕合將手機略放低至胸前打字傳送。\n**Camera Angle:** 雙人自拍斜側中景（Two-Shot Selfie-Angle Medium Shot），帶極輕微自然手持呼吸感（Subtle Handheld Breathing），由起始構圖平滑過渡至拍完低頭傳訊尾幀；左前景為舉手機的 @秋雪 半身，右後景同時完整納入 @轉學生 本人與右側僅映出懸空黃書包的木框鏡面。\n**Lighting:** 午後斜陽穿過走廊欄杆照在 @轉學生 與木框鏡面上，真實走廊的明朗日光與鏡面玻璃內幽微泛冷、只剩懸空黃書包的超現實倒影形成安靜卻毛骨悚然的視覺反差。\n**Characters:**\n- @秋雪: 位於左前景側身舉手機取景，左肩背著淺色帆布袋，神情帶一點切錯前鏡頭的微妙窘迫，拍完後低頭用拇指打字傳照。\n- @轉學生: 位於右後景木框鏡旁，雙肩背著黃色小書包、手握泛黃通知紙，輕理領口後對鏡頭露出乖巧安靜的微笑。\n**Audio:** 舊走廊輕柔穿堂微風聲，小手整理棉質領口的細微布料摩擦聲，約第 4.5 秒一聲輕巧的手機拍照快門聲，以及指尖輕觸螢幕聲。\n**Dialog:**\n- @轉學生（乖巧輕柔童聲）: \"好呀，我想寄給還沒來的同學。\"\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[5.0-9.2s] 秋雪：「她想看我拍到的班牌。\n我切錯鏡頭，先拍到這張。」",
+      "opening_shot_state_zh": "切回舊國小部走廊木框鏡前，@秋雪 切錯前鏡頭與 @轉學生 合照，畫面揭曉右側古舊木框鏡面裡完全沒有女孩身影、只有黃書包懸空映在鏡中。",
+      "recommended_assets": [
+        "qx",
+        "girl",
+        "scene_corridor_mirror",
+        "selfie"
+      ],
+      "spoken_dialogue_direction_zh": "- @轉學生（乖巧輕柔童聲）: \"好呀，我想寄給還沒來的同學。\"",
+      "timed_bubbles": [
+        {
+          "appear_sec": 5.0,
+          "hide_sec": 9.2,
+          "speaker_zh": "秋雪",
+          "text_zh": "她想看我拍到的班牌。\n我切錯鏡頭，先拍到這張。"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 5.0,
+          "hide_sec": 9.2,
+          "speaker_zh": "秋雪",
+          "text_zh": "她想看我拍到的班牌。\n我切錯鏡頭，先拍到這張。"
+        }
+      ],
+      "start_frame_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/discovery/frames/shot_10_start.jpg",
+      "end_frame_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/discovery/frames/shot_10_end.jpg",
+      "context_zh": "切回舊國小部走廊木框鏡前，@秋雪 切錯前鏡頭與 @轉學生 合照，畫面揭曉右側古舊木框鏡面裡完全沒有女孩身影、只有黃書包懸空映在鏡中。",
+      "action_zh": "站在右後景斑駁木框鏡旁的 @轉學生 望向左前景 @秋雪 舉起的手機鏡頭露出乖巧淺笑並輕聲答應拍照，接著抬手輕輕整理胸前衣領後安靜站好；然而在整個過程中，她身旁那面古舊木框鏡的鏡面裡始終空無一人，只有她背上的鮮黃色小書包單獨懸浮在鏡中走廊陽光裡；左前景的 @秋雪 尚未察覺鏡中異狀，約第 4.5 秒輕點螢幕拍下照片，隨後雙唇輕合將手機略放低至胸前打字傳送。",
+      "camera_angle_zh": "雙人自拍斜側中景（Two-Shot Selfie-Angle Medium Shot），帶極輕微自然手持呼吸感（Subtle Handheld Breathing），由起始構圖平滑過渡至拍完低頭傳訊尾幀；左前景為舉手機的 @秋雪 半身，右後景同時完整納入 @轉學生 本人與右側僅映出懸空黃書包的木框鏡面。",
+      "lighting_zh": "午後斜陽穿過走廊欄杆照在 @轉學生 與木框鏡面上，真實走廊的明朗日光與鏡面玻璃內幽微泛冷、只剩懸空黃書包的超現實倒影形成安靜卻毛骨悚然的視覺反差。",
+      "characters_zh": "- @秋雪: 位於左前景側身舉手機取景，左肩背著淺色帆布袋，神情帶一點切錯前鏡頭的微妙窘迫，拍完後低頭用拇指打字傳照。\n- @轉學生: 位於右後景木框鏡旁，雙肩背著黃色小書包、手握泛黃通知紙，輕理領口後對鏡頭露出乖巧安靜的微笑。",
+      "audio_zh": "舊走廊輕柔穿堂微風聲，小手整理棉質領口的細微布料摩擦聲，約第 4.5 秒一聲輕巧的手機拍照快門聲，以及指尖輕觸螢幕聲。",
+      "dialog_zh": "- @轉學生（乖巧輕柔童聲）: \"好呀，我想寄給還沒來的同學。\""
+    },
+    {
+      "axis_and_blocking_zh": "嚴守 180 度同側軸線（秋雪在畫左、女孩與木框鏡在畫右）：第 0 秒秋雪低頭讀見冬月「右邊。鏡子裡。」訊息，瞳孔微縮猛然抬眼看向右旁活生生站在陽光裡的女孩，視線再橫移瞥向女孩身後的木框鏡面（鏡中依然只有鮮黃小書包懸空無倒影）；秋雪屏息將手機螢幕轉向畫右給女孩看，女孩歪頭指著螢幕／鏡中黃書包平靜回答「書包比較早到」，接著仰起小臉期待詢問能不能把照片洗出來。",
+      "beat_no": "11",
+      "connection_zh": "沿用上鏡尾幀：100% 承接鏡 10 結束時的走廊木框鏡前雙人中景（MS）構圖、人物站位與鏡中懸空黃書包狀態，無縫銜接遠端冬月破案後的現場驚覺反應。",
+      "duration_sec": 13,
+      "end_frame_gen_prompt_en": "Vertical 9:16 medium close-up two-shot in old Taiwanese elementary corridor beside weathered wooden mirror, Qiuxue on left in beige cardigan holding smartphone turned slightly toward the 8-year-old girl on right with a stunned solemn expression; the girl in navy jumper dress wearing bright yellow backpack looks up earnestly and hopefully at Qiuxue asking to print the photo, while in the wooden mirror right behind her ONLY the bright yellow backpack floats in empty sunlit corridor space with zero human reflection, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "鏡頭緩推停駐於雙人與鏡面同框中近景：畫左秋雪手握微轉向對方的手機、神情震驚中帶著一絲心疼凝視；畫右背著鮮黃小書包的女孩仰起清澈雙眼期待地望著秋雪等待回覆，而女孩身後木框鏡裡依然只有鮮黃色書包靜靜懸在半空、毫無人影。",
+      "flow_mode": "frames_start",
+      "ingredient_refs": [
+        "qx",
+        "girl",
+        "scene_corridor_mirror",
+        "selfie"
+      ],
+      "lens_and_movement_zh": "9:16 走廊雙人中景緩慢推軌至中近景（Slow Dolly-In from MS to MCU）：前 3 秒固定，第 3 秒秋雪讀到「右邊。鏡子裡。」抬頭瞬間起極慢推近，放大「真人站在陽光下 vs. 鏡中僅有懸空書包」的寒意與女孩天真求洗照片的反差。",
+      "shot_id": "11",
+      "start_frame_gen_prompt_en": "Vertical 9:16 medium two-shot in old Taiwanese elementary school corridor beside weathered rectangular wooden-framed mirror on pale green mosaic half-wall, Qiuxue in beige five-button cardigan in left foreground lowering smartphone slightly to chest height looking at her screen, while in right background the 8-year-old girl in white Peter Pan blouse and navy jumper dress wearing bright yellow backpack smiles quietly beside the mirror; inside the antique mirror glass reflection there is ZERO human reflection—only the small bright yellow backpack floating alone in mid-air in the sunlit corridor, 35mm cinema realism, no subtitles",
+      "start_frame_visual_zh": "完全沿用鏡 10 尾幀構圖：左前景秋雪右手將手機握於胸前正低頭看著螢幕群組回覆；右後景背著鮮黃小書包的女孩站在斑駁木框長鏡旁帶著安靜淺笑，右側木框鏡面裡空無一人，僅映出懸浮於半空的鮮黃色小書包。",
+      "title_zh": "舊國小部木框鏡前・冬月揪出「右邊鏡子裡」與女孩求洗照片",
+      "actor_action_and_expression_zh": "低頭看著手機群組回覆的 @秋雪 神情由原本的輕鬆瞬間微怔凝固；她緩緩抬起雙眼，先看向右方明明真實站在陽光裡的 @轉學生 本人，視線再橫移落向旁邊依然只映出懸空黃色小書包的古舊木框鏡面，下意識輕輕吸了半口涼氣；接著她克制住驚訝、雙唇輕合低頭快速打字，再把手機螢幕緩緩轉向右方遞給女孩看，@轉學生 看著螢幕神情習以為常，歪了歪頭純真地詢問能否把照片洗出來。",
+      "ambient_and_foley_sfx_zh": "舊走廊微涼穿堂風聲與遠處極輕樹葉沙沙聲，@秋雪 察覺鏡中異象時極輕的吸氣聲，以及轉動手臂遞看手機時的柔和衣袖摩擦聲。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "維持左前景 @秋雪、右後景 @轉學生 與木框鏡的雙人中景起鏡，隨 @秋雪 抬眼核對本人與鏡中懸空書包時，攝影機沿走廊縱深極緩慢平穩前推（Slow Creeping Push-in）收至中近景，放大鏡內外虛實錯位的心理壓迫感。",
+      "flow_video_prompt_zh": "直式 9:16，13 秒，以上傳圖片作為起始首幀，單一連續鏡頭不切鏡（Single continuous shot from start frame, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 緊接上一鏡尾幀於木框鏡前，群組裡的 @冬月 一眼揪出「右邊鏡子裡」的異常，@秋雪 轉頭確認倒抽半口涼氣，@轉學生 卻天真請求把照片洗出來。\n**Action:** 低頭看著手機群組回覆的 @秋雪 神情由原本的輕鬆瞬間微怔凝固；她緩緩抬起雙眼，先看向右方明明真實站在陽光裡的 @轉學生 本人，視線再橫移落向旁邊依然只映出懸空黃色小書包的古舊木框鏡面，下意識輕輕吸了半口涼氣；接著她克制住驚訝、雙唇輕合低頭快速打字，再把手機螢幕緩緩轉向右方遞給女孩看，@轉學生 看著螢幕神情習以為常，歪了歪頭純真地詢問能否把照片洗出來。\n**Camera Angle:** 維持左前景 @秋雪、右後景 @轉學生 與木框鏡的雙人中景起鏡，隨 @秋雪 抬眼核對本人與鏡中懸空書包時，攝影機沿走廊縱深極緩慢平穩前推（Slow Creeping Push-in）收至中近景，放大鏡內外虛實錯位的心理壓迫感。\n**Lighting:** 走廊樹冠被微風吹動，掠過木框鏡面的光影略微轉暗偏冷，鏡面玻璃反射出幽微清冷的光澤，與站在陽光下的女孩實體形成更鮮明的超自然對比。\n**Characters:**\n- @秋雪: 站於左前景，左肩背著淺色帆布袋、手握手機，眼神在手機、女孩本人與鏡面之間來回確認，流露細膩的驚愕與極力保持溫柔的克制。\n- @轉學生: 站於右後景木框鏡旁，雙肩背著黃色小書包，看著轉過來的手機螢幕毫不訝異，歪頭仰望時眼神清澈純真、帶著一絲對實體相片的渴望。\n**Audio:** 舊走廊微涼穿堂風聲與遠處極輕樹葉沙沙聲，@秋雪 察覺鏡中異象時極輕的吸氣聲，以及轉動手臂遞看手機時的柔和衣袖摩擦聲。\n**Dialog:**\n- @轉學生（自然純真、略帶期待童聲）: \"喔，因為書包比較早到呀……姊姊，這張可以洗出來嗎？不要只放進手機裡。\"\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[0.4-2.4s] 春花：「妳這個表情好像被老師叫去搬桌子。」\n[2.4-4.4s] 冬月：「右邊。鏡子裡。」\n[4.4-6.4s] 夏風：「書包自己在上學Σ(ﾟДﾟ)」\n[6.4-8.4s] 秋雪：「咦。\n她本人明明站在我旁邊。」",
+      "opening_shot_state_zh": "緊接上一鏡尾幀於木框鏡前，群組裡的 @冬月 一眼揪出「右邊鏡子裡」的異常，@秋雪 轉頭確認倒抽半口涼氣，@轉學生 卻天真請求把照片洗出來。",
+      "recommended_assets": [
+        "qx",
+        "girl",
+        "scene_corridor_mirror",
+        "selfie"
+      ],
+      "spoken_dialogue_direction_zh": "- @轉學生（自然純真、略帶期待童聲）: \"喔，因為書包比較早到呀……姊姊，這張可以洗出來嗎？不要只放進手機裡。\"",
+      "timed_bubbles": [
+        {
+          "appear_sec": 0.4,
+          "hide_sec": 2.4,
+          "speaker_zh": "春花",
+          "text_zh": "妳這個表情好像被老師叫去搬桌子。"
+        },
+        {
+          "appear_sec": 2.4,
+          "hide_sec": 4.4,
+          "speaker_zh": "冬月",
+          "text_zh": "右邊。鏡子裡。"
+        },
+        {
+          "appear_sec": 4.4,
+          "hide_sec": 6.4,
+          "speaker_zh": "夏風",
+          "text_zh": "書包自己在上學Σ(ﾟДﾟ)"
+        },
+        {
+          "appear_sec": 6.4,
+          "hide_sec": 8.4,
+          "speaker_zh": "秋雪",
+          "text_zh": "咦。\n她本人明明站在我旁邊。"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 0.4,
+          "hide_sec": 2.4,
+          "speaker_zh": "春花",
+          "text_zh": "妳這個表情好像被老師叫去搬桌子。"
+        },
+        {
+          "appear_sec": 2.4,
+          "hide_sec": 4.4,
+          "speaker_zh": "冬月",
+          "text_zh": "右邊。鏡子裡。"
+        },
+        {
+          "appear_sec": 4.4,
+          "hide_sec": 6.4,
+          "speaker_zh": "夏風",
+          "text_zh": "書包自己在上學Σ(ﾟДﾟ)"
+        },
+        {
+          "appear_sec": 6.4,
+          "hide_sec": 8.4,
+          "speaker_zh": "秋雪",
+          "text_zh": "咦。\n她本人明明站在我旁邊。"
+        }
+      ],
+      "start_frame_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/discovery/frames/shot_11_start.jpg",
+      "end_frame_path": "",
+      "context_zh": "緊接上一鏡尾幀於木框鏡前，群組裡的 @冬月 一眼揪出「右邊鏡子裡」的異常，@秋雪 轉頭確認倒抽半口涼氣，@轉學生 卻天真請求把照片洗出來。",
+      "action_zh": "低頭看著手機群組回覆的 @秋雪 神情由原本的輕鬆瞬間微怔凝固；她緩緩抬起雙眼，先看向右方明明真實站在陽光裡的 @轉學生 本人，視線再橫移落向旁邊依然只映出懸空黃色小書包的古舊木框鏡面，下意識輕輕吸了半口涼氣；接著她克制住驚訝、雙唇輕合低頭快速打字，再把手機螢幕緩緩轉向右方遞給女孩看，@轉學生 看著螢幕神情習以為常，歪了歪頭純真地詢問能否把照片洗出來。",
+      "camera_angle_zh": "維持左前景 @秋雪、右後景 @轉學生 與木框鏡的雙人中景起鏡，隨 @秋雪 抬眼核對本人與鏡中懸空書包時，攝影機沿走廊縱深極緩慢平穩前推（Slow Creeping Push-in）收至中近景，放大鏡內外虛實錯位的心理壓迫感。",
+      "lighting_zh": "走廊樹冠被微風吹動，掠過木框鏡面的光影略微轉暗偏冷，鏡面玻璃反射出幽微清冷的光澤，與站在陽光下的女孩實體形成更鮮明的超自然對比。",
+      "characters_zh": "- @秋雪: 站於左前景，左肩背著淺色帆布袋、手握手機，眼神在手機、女孩本人與鏡面之間來回確認，流露細膩的驚愕與極力保持溫柔的克制。\n- @轉學生: 站於右後景木框鏡旁，雙肩背著黃色小書包，看著轉過來的手機螢幕毫不訝異，歪頭仰望時眼神清澈純真、帶著一絲對實體相片的渴望。",
+      "audio_zh": "舊走廊微涼穿堂風聲與遠處極輕樹葉沙沙聲，@秋雪 察覺鏡中異象時極輕的吸氣聲，以及轉動手臂遞看手機時的柔和衣袖摩擦聲。",
+      "dialog_zh": "- @轉學生（自然純真、略帶期待童聲）: \"喔，因為書包比較早到呀……姊姊，這張可以洗出來嗎？不要只放進手機裡。\""
+    },
+    {
+      "axis_and_blocking_zh": "維持高中部教室對坐視角春花軸線（春花在畫左微朝右）：講台往後縱深視角中近景，春花坐在木課桌前（桌上攤著已打開的日式木便當盒與鏡 09 冬月遞過來的那雙木筷，連戲嚴密！桌角擺著牛皮紙盒裝暗房銀鹽相紙），右手直握手機讀著女孩想洗照片的訊息，眼神轉為溫柔認真，左手指尖輕撫桌角牛皮紙相紙盒封口並微點頭，低頭打字允諾明天帶相紙。",
+      "beat_no": "12",
+      "connection_zh": "物件與意象接剪（切高中部教室讓真實午休插進來）：承接上一鏡女孩「能不能把照片洗出來」的請求，切回溫暖明亮的高中部教室春花座位與桌角那包牛皮紙暗房銀鹽相紙。",
+      "duration_sec": 10,
+      "end_frame_gen_prompt_en": "Vertical 9:16 sunlit Taiwanese senior high school classroom medium close-up looking toward back lockers and billowing light blue curtains, wavy dark-brown haired girl with navy plaid bow in oatmeal beige cardigan (Chunhua) seated at wooden desk typing gently on smartphone with both hands and a warm thoughtful expression, opened wooden bento box with wooden chopsticks resting neatly beside a kraft-paper box of silver-gelatin darkroom photo paper on desk corner, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "春花收回輕撫牛皮紙暗房相紙盒的左手，雙手握著手機低頭細心打字叮囑「先別答應她今天就有」，神情溫柔專注；木課桌上打開的便當盒、木筷與桌角牛皮紙相紙盒沐浴在午後暖陽裡，後方淺藍窗簾隨風輕晃。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "ch",
+        "scene_hs_classroom_B"
+      ],
+      "lens_and_movement_zh": "9:16 講台往後縱深平視微俯中近景（MCU），前 4 秒固定拍春花讀訊神情轉溫柔，第 4 至 7 秒焦點與鏡位極微幅下移帶出她左手指尖輕撫牛皮紙相紙盒封口，再穩住拍她打字回覆。",
+      "shot_id": "12",
+      "start_frame_gen_prompt_en": "Vertical 9:16 warm sunlit Taiwanese senior high classroom medium close-up of Chunhua (long wavy dark brown hair, navy plaid ribbon bow, oatmeal beige V-neck cardigan) seated on left side of wooden desk holding smartphone upright in right hand reading messages attentively; on the sunlit wooden desk sit her opened wooden bento box with wooden chopsticks and a kraft-paper box of darkroom photo paper at the corner, light blue curtains billowing in background, 35mm film look, no subtitles",
+      "start_frame_visual_zh": "溫暖明亮的高中部教室春花座位中近景（講台往後縱深視角）：春花右手直握手機看著螢幕訊息，原本輕鬆帶笑的眉眼漸漸轉為溫柔認真；面前木課桌上整齊放著打開的日式木便當盒與木筷，桌角靜靜擺著那盒牛皮紙包裝暗房銀鹽相紙。",
+      "title_zh": "高中部教室（春花側）・輕撫桌角牛皮紙暗房相紙包允諾洗照片",
+      "actor_action_and_expression_zh": "坐在木課桌前的 @春花 右手直握手機讀著群組訊息，起初嘴角還帶著一抹微抿的淺笑，讀到女孩希望把照片洗出來時，眉眼漸漸柔和下來轉為溫柔認真；她垂下眼簾看向放在桌角的那盒牛皮紙暗房銀鹽相紙，伸出左手指尖極輕柔地撫過牛皮紙盒面並微微點了點頭，隨後收回左手，雙唇輕合以雙手握住手機細心打字回覆。",
+      "ambient_and_foley_sfx_zh": "教室柔和午休交談底音與微風吹動布窗簾的輕響，指腹滑過牛皮紙盒表面的細微沙沙聲，以及指尖輕觸手機螢幕聲。無口語對白。",
+      "bubble_corner": "右下角",
+      "camera_movement_zh": "平視微俯中近景（Slightly High-Angle Medium Close-up），隨她視線落向桌角相紙盒時極微幅平緩下移（Subtle Tilt Down）並穩定停駐；前景桌面為打開的木便當盒與牛皮紙相紙盒，背景右側淺藍窗簾隨風輕晃並柔和虛化。",
+      "flow_video_prompt_zh": "直式 9:16，10 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 平行切回 @高中教室對坐 的溫暖座位，喜愛底片攝影的 @春花 看著女孩想洗實體照片的心願，輕撫桌角牛皮紙暗房相紙盒溫柔允諾帶相紙。\n**Action:** 坐在木課桌前的 @春花 右手直握手機讀著群組訊息，起初嘴角還帶著一抹微抿的淺笑，讀到女孩希望把照片洗出來時，眉眼漸漸柔和下來轉為溫柔認真；她垂下眼簾看向放在桌角的那盒牛皮紙暗房銀鹽相紙，伸出左手指尖極輕柔地撫過牛皮紙盒面並微微點了點頭，隨後收回左手，雙唇輕合以雙手握住手機細心打字回覆。\n**Camera Angle:** 平視微俯中近景（Slightly High-Angle Medium Close-up），隨她視線落向桌角相紙盒時極微幅平緩下移（Subtle Tilt Down）並穩定停駐；前景桌面為打開的木便當盒與牛皮紙相紙盒，背景右側淺藍窗簾隨風輕晃並柔和虛化。\n**Lighting:** 柔和飽滿的正午窗邊漫射暖光灑在 @春花 側臉與牛皮紙相紙盒上，溫暖細膩的木質與紙張色澤傳遞出學姊可靠溫柔的安定感。\n**Characters:**\n- @春花: 坐於畫左木課桌前，神情由輕鬆淺笑轉為細膩疼惜與認真承諾，左手指尖輕撫相紙盒的動作溫柔從容。\n**Audio:** 教室柔和午休交談底音與微風吹動布窗簾的輕響，指腹滑過牛皮紙盒表面的細微沙沙聲，以及指尖輕觸手機螢幕聲。無口語對白。\n**Corner Chat Bubble:** 畫面右下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[0.5-2.6s] 秋雪：「我給她看了。\n她說書包比較早到。」\n[2.6-4.5s] 冬月：「本人遲到。」\n[4.5-7.0s] 秋雪：「她還問我能不能把照片洗出來。\n不要只傳進去手機裡。」\n[7.0-9.5s] 春花：「這個我可以，明天帶相紙。\n先別答應她今天就有。」",
+      "opening_shot_state_zh": "平行切回 @高中教室對坐 的溫暖座位，喜愛底片攝影的 @春花 看著女孩想洗實體照片的心願，輕撫桌角牛皮紙暗房相紙盒溫柔允諾帶相紙。",
+      "recommended_assets": [
+        "ch",
+        "scene_hs_classroom_B"
+      ],
+      "spoken_dialogue_direction_zh": "無口語對白。",
+      "timed_bubbles": [
+        {
+          "appear_sec": 0.5,
+          "hide_sec": 2.6,
+          "speaker_zh": "秋雪",
+          "text_zh": "我給她看了。\n她說書包比較早到。"
+        },
+        {
+          "appear_sec": 2.6,
+          "hide_sec": 4.5,
+          "speaker_zh": "冬月",
+          "text_zh": "本人遲到。"
+        },
+        {
+          "appear_sec": 4.5,
+          "hide_sec": 7.0,
+          "speaker_zh": "秋雪",
+          "text_zh": "她還問我能不能把照片洗出來。\n不要只傳進去手機裡。"
+        },
+        {
+          "appear_sec": 7.0,
+          "hide_sec": 9.5,
+          "speaker_zh": "春花",
+          "text_zh": "這個我可以，明天帶相紙。\n先別答應她今天就有。"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 0.5,
+          "hide_sec": 2.6,
+          "speaker_zh": "秋雪",
+          "text_zh": "我給她看了。\n她說書包比較早到。"
+        },
+        {
+          "appear_sec": 2.6,
+          "hide_sec": 4.5,
+          "speaker_zh": "冬月",
+          "text_zh": "本人遲到。"
+        },
+        {
+          "appear_sec": 4.5,
+          "hide_sec": 7.0,
+          "speaker_zh": "秋雪",
+          "text_zh": "她還問我能不能把照片洗出來。\n不要只傳進去手機裡。"
+        },
+        {
+          "appear_sec": 7.0,
+          "hide_sec": 9.5,
+          "speaker_zh": "春花",
+          "text_zh": "這個我可以，明天帶相紙。\n先別答應她今天就有。"
+        }
+      ],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "平行切回 @高中教室對坐 的溫暖座位，喜愛底片攝影的 @春花 看著女孩想洗實體照片的心願，輕撫桌角牛皮紙暗房相紙盒溫柔允諾帶相紙。",
+      "action_zh": "坐在木課桌前的 @春花 右手直握手機讀著群組訊息，起初嘴角還帶著一抹微抿的淺笑，讀到女孩希望把照片洗出來時，眉眼漸漸柔和下來轉為溫柔認真；她垂下眼簾看向放在桌角的那盒牛皮紙暗房銀鹽相紙，伸出左手指尖極輕柔地撫過牛皮紙盒面並微微點了點頭，隨後收回左手，雙唇輕合以雙手握住手機細心打字回覆。",
+      "camera_angle_zh": "平視微俯中近景（Slightly High-Angle Medium Close-up），隨她視線落向桌角相紙盒時極微幅平緩下移（Subtle Tilt Down）並穩定停駐；前景桌面為打開的木便當盒與牛皮紙相紙盒，背景右側淺藍窗簾隨風輕晃並柔和虛化。",
+      "lighting_zh": "柔和飽滿的正午窗邊漫射暖光灑在 @春花 側臉與牛皮紙相紙盒上，溫暖細膩的木質與紙張色澤傳遞出學姊可靠溫柔的安定感。",
+      "characters_zh": "- @春花: 坐於畫左木課桌前，神情由輕鬆淺笑轉為細膩疼惜與認真承諾，左手指尖輕撫相紙盒的動作溫柔從容。",
+      "audio_zh": "教室柔和午休交談底音與微風吹動布窗簾的輕響，指腹滑過牛皮紙盒表面的細微沙沙聲，以及指尖輕觸手機螢幕聲。無口語對白。",
+      "dialog_zh": ""
+    },
+    {
+      "axis_and_blocking_zh": "獨立第三處明亮日常空間（合作社外半戶外白磁磚走廊洗手槽，夏風居中偏右朝左前景）：左側為陽光照射的白磁磚長條洗手槽與金屬水龍頭，頭戴紫色「404」棒球帽的夏風左手拿手機，右手隨手往上一拉深丈青運動外套銀色金屬拉鍊——不慎將右側一束淺棕微捲雙馬尾捲進拉鍊頭卡死！她縮肩歪脖子把下巴貼近衣領滑稽單手打字求救，讀到冬月「先別硬拉」後小心退開拉鍊救出頭髮，捏著兩根斷髮苦笑後雙手握機報平安。",
+      "beat_no": "13",
+      "connection_zh": "空間切接：由教室內春花的溫柔沉靜，平行切至陽光燦爛的合作社外半戶外白磁磚走廊洗手槽，插入夏風活潑逗趣的場外生活呼吸點調節懸疑節奏。",
+      "duration_sec": 10,
+      "end_frame_gen_prompt_en": "Vertical 9:16 bright sunny semi-outdoor Taiwanese high school corridor beside white-tiled communal washing sink trough, energetic girl with light brown curly twin-tails in purple '404' baseball cap and dark navy track jacket with slightly unzipped collar (Xiafeng) standing upright in warm noon sunlight holding smartphone with both hands and smiling wryly in relief after freeing her hair, green trees in background, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "夏風已順利將運動外套銀色拉鍊往下退開少許、救出右側雙馬尾髮絲，對著正午陽光看了一眼指尖犧牲的兩根斷髮無奈苦笑後，恢復直立站姿雙手握著手機微笑打字回報平安。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "xf",
+        "scene_hs_corridor_sink"
+      ],
+      "lens_and_movement_zh": "9:16 半戶外走廊平視中近景（MCU），固定機位微帶自然呼吸感；清晰捕捉銀色拉鍊向上卡住捲髮、歪頭縮脖子單手打字、再小心退拉鍊撥髮的連貫喜劇肢體。",
+      "shot_id": "13",
+      "start_frame_gen_prompt_en": "Vertical 9:16 sunny semi-outdoor Taiwanese high school corridor beside white-tiled communal sink trough and metal faucets at noon, girl with light brown curly twin-tails wearing purple embroidered '404' baseball cap and dark navy stand-collar track jacket with white sleeve stripes (Xiafeng) holding smartphone in left hand while casually pulling up the front silver metal zipper with her right hand right beside a lock of her right twin-tail, bright noon daylight, 35mm cinema realism, no instruments, no subtitles",
+      "start_frame_visual_zh": "陽光充足的高中部合作社外半戶外白磁磚走廊洗手槽旁：頭戴紫色「404」棒球帽、穿深丈青白雙條紋運動外套的夏風站在白磁磚洗手槽前，左手握著手機看群組訊息，右手正隨手捏住胸前銀色金屬拉鍊頭往衣領上方拉起，右側一束淺棕微捲雙馬尾剛好垂在拉鍊軌道旁。",
+      "title_zh": "高中部半戶外白磁磚走廊洗手槽・夏風運動外套拉鍊夾髮自救記",
+      "actor_action_and_expression_zh": "站在白磁磚洗手槽旁的 @夏風 左手握著手機，右手捏著運動外套胸前拉鍊頭往衣領上方一拉，拉鍊頭剛好勾住了右側垂落的一縷髮絲，她頓時睜圓雙眼、皺起眉頭縮住右肩；為了不扯痛頭髮，她歪著脖子讓下巴貼近衣領保持姿勢不動，右手扶在拉鍊旁，低頭用左手拇指單手在手機上打字；讀到冬月回覆後，她才小心翼翼將拉鍊往下退開一點、輕手輕腳撥出髮絲，看著指尖露出扁嘴無奈苦笑，恢復輕鬆站姿雙手打字回報。",
+      "ambient_and_foley_sfx_zh": "半戶外走廊明亮的遠處學生午休人聲與鳥鳴，外套金屬拉鍊輕微滑動聲、尼龍衣領摩擦聲，以及救出頭髮後輕柔的鬆氣鼻息聲。無口語對白。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "平視中近景固定機位（Eye-level Medium Close-up, Static Frame），聚焦於她衣領拉鍊與臉部生動表情；左前景為貼滿白色小方磚的洗手槽邊緣，右後景為陽光燦爛的校園綠樹與遠處教學樓景深虛化。",
+      "flow_video_prompt_zh": "直式 9:16，10 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 平行切至 @高中走廊洗手槽，插入 @夏風 買完東西路過半戶外走廊時，運動外套拉鍊不小心夾住頭髮、歪著脖子單手打字求救的日常喜劇呼吸點。\n**Action:** 站在白磁磚洗手槽旁的 @夏風 左手握著手機，右手捏著運動外套胸前拉鍊頭往衣領上方一拉，拉鍊頭剛好勾住了右側垂落的一縷髮絲，她頓時睜圓雙眼、皺起眉頭縮住右肩；為了不扯痛頭髮，她歪著脖子讓下巴貼近衣領保持姿勢不動，右手扶在拉鍊旁，低頭用左手拇指單手在手機上打字；讀到冬月回覆後，她才小心翼翼將拉鍊往下退開一點、輕手輕腳撥出髮絲，看著指尖露出扁嘴無奈苦笑，恢復輕鬆站姿雙手打字回報。\n**Camera Angle:** 平視中近景固定機位（Eye-level Medium Close-up, Static Frame），聚焦於她衣領拉鍊與臉部生動表情；左前景為貼滿白色小方磚的洗手槽邊緣，右後景為陽光燦爛的校園綠樹與遠處教學樓景深虛化。\n**Lighting:** 半戶外走廊明亮通透的正午直射與反光日光，白磁磚牆面反射出清爽乾淨的高明度光線，把這段生活小插曲襯托得格外鮮活明快。\n**Characters:**\n- @夏風: 站於白磁磚洗手槽旁，左手持手機、右手操作胸前拉鍊，從夾住頭髮瞬間的睜眼縮肩、歪脖單手打字，到救出髮絲後的扁嘴苦笑與恢復活力，表情生動自然毫不浮誇。\n**Audio:** 半戶外走廊明亮的遠處學生午休人聲與鳥鳴，外套金屬拉鍊輕微滑動聲、尼龍衣領摩擦聲，以及救出頭髮後輕柔的鬆氣鼻息聲。無口語對白。\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[1.6-4.8s] 夏風：「岔一下 我外套拉鍊夾住頭髮了\n現在低頭才能打字」\n[4.8-6.8s] 冬月：「先別硬拉。」\n[6.8-9.5s] 夏風：「好了 救出來了\n犧牲兩根(´･ω･`)」",
+      "opening_shot_state_zh": "平行切至 @高中走廊洗手槽，插入 @夏風 買完東西路過半戶外走廊時，運動外套拉鍊不小心夾住頭髮、歪著脖子單手打字求救的日常喜劇呼吸點。",
+      "recommended_assets": [
+        "xf",
+        "scene_hs_corridor_sink"
+      ],
+      "spoken_dialogue_direction_zh": "無口語對白。",
+      "timed_bubbles": [
+        {
+          "appear_sec": 1.6,
+          "hide_sec": 4.8,
+          "speaker_zh": "夏風",
+          "text_zh": "岔一下 我外套拉鍊夾住頭髮了\n現在低頭才能打字"
+        },
+        {
+          "appear_sec": 4.8,
+          "hide_sec": 6.8,
+          "speaker_zh": "冬月",
+          "text_zh": "先別硬拉。"
+        },
+        {
+          "appear_sec": 6.8,
+          "hide_sec": 9.5,
+          "speaker_zh": "夏風",
+          "text_zh": "好了 救出來了\n犧牲兩根(´･ω･`)"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 1.6,
+          "hide_sec": 4.8,
+          "speaker_zh": "夏風",
+          "text_zh": "岔一下 我外套拉鍊夾住頭髮了\n現在低頭才能打字"
+        },
+        {
+          "appear_sec": 4.8,
+          "hide_sec": 6.8,
+          "speaker_zh": "冬月",
+          "text_zh": "先別硬拉。"
+        },
+        {
+          "appear_sec": 6.8,
+          "hide_sec": 9.5,
+          "speaker_zh": "夏風",
+          "text_zh": "好了 救出來了\n犧牲兩根(´･ω･`)"
+        }
+      ],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "平行切至 @高中走廊洗手槽，插入 @夏風 買完東西路過半戶外走廊時，運動外套拉鍊不小心夾住頭髮、歪著脖子單手打字求救的日常喜劇呼吸點。",
+      "action_zh": "站在白磁磚洗手槽旁的 @夏風 左手握著手機，右手捏著運動外套胸前拉鍊頭往衣領上方一拉，拉鍊頭剛好勾住了右側垂落的一縷髮絲，她頓時睜圓雙眼、皺起眉頭縮住右肩；為了不扯痛頭髮，她歪著脖子讓下巴貼近衣領保持姿勢不動，右手扶在拉鍊旁，低頭用左手拇指單手在手機上打字；讀到冬月回覆後，她才小心翼翼將拉鍊往下退開一點、輕手輕腳撥出髮絲，看著指尖露出扁嘴無奈苦笑，恢復輕鬆站姿雙手打字回報。",
+      "camera_angle_zh": "平視中近景固定機位（Eye-level Medium Close-up, Static Frame），聚焦於她衣領拉鍊與臉部生動表情；左前景為貼滿白色小方磚的洗手槽邊緣，右後景為陽光燦爛的校園綠樹與遠處教學樓景深虛化。",
+      "lighting_zh": "半戶外走廊明亮通透的正午直射與反光日光，白磁磚牆面反射出清爽乾淨的高明度光線，把這段生活小插曲襯托得格外鮮活明快。",
+      "characters_zh": "- @夏風: 站於白磁磚洗手槽旁，左手持手機、右手操作胸前拉鍊，從夾住頭髮瞬間的睜眼縮肩、歪脖單手打字，到救出髮絲後的扁嘴苦笑與恢復活力，表情生動自然毫不浮誇。",
+      "audio_zh": "半戶外走廊明亮的遠處學生午休人聲與鳥鳴，外套金屬拉鍊輕微滑動聲、尼龍衣領摩擦聲，以及救出頭髮後輕柔的鬆氣鼻息聲。無口語對白。",
+      "dialog_zh": ""
+    },
+    {
+      "axis_and_blocking_zh": "嚴守舊國小部 180 度軸線（秋雪在左前景越肩、女孩與磨石子窗台在畫右）：斑駁深褐木框窗與灰磨石子寬窗台邊（緊鄰女廁入口半牆），背著鮮黃小書包的女孩在畫右雙手將邊緣泛黃脆裂的《神木學園國小部入學通知》平攤於斜陽窗台上，拾起窗台一片乾枯金黃落葉輕壓在通知單右上角當鎮紙；正午斜陽照在印有「報到日期：103年8月1日｜報到地點：第三間廁所」的紙面上，右上角薄枯葉竟在紙面投射出一整組立體清晰的木頭課桌與單人椅背陰影！左前景秋雪念出「第三間廁所」後屏息舉手機俯拍 notice 照片傳入群組。",
+      "beat_no": "14",
+      "connection_zh": "空間與氣氛對比切接：由夏風陽光下輕鬆苦笑的半戶外走廊，切回幽靜斑駁的舊國小部綠磁磚磨石子窗台，進入第三張核心異常照片（103年入學通知與枯葉課桌椅影）揭示。",
+      "duration_sec": 10,
+      "end_frame_gen_prompt_en": "Vertical 9:16 oblique high-angle over-the-shoulder close-up onto a sunlit grey terrazzo windowsill of an old Taiwanese elementary school, yellowed brittle paper admission notice clearly printed in traditional Chinese '神木學園國小部入學通知', '報到日期：103年8月1日', '報到地點：第三間廁所' with red seal lying flat on sill; a single thin dry golden fallen leaf resting on the top-right corner of the paper casting a crisp surreal three-dimensional shadow of a wooden school student desk and chair back across the paper; in left foreground Qiuxue's left hand in beige knit cardigan cuff holds her smartphone having just snapped the photo while her right hand hovers near sill edge, sliver of the girl's dark navy pleated jumper dress at right edge, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "斜俯過肩近景特寫（精準鎖定 notice 構圖）：灰磨石子窗台正午斜陽下，泛黃脆裂的《神木學園國小部入學通知》清楚印著「報到日期：103年8月1日」與「報到地點：第三間廁所」及紅色校印，右上角那片薄薄乾枯金黃落葉在紙面投射出立體清晰的木頭課桌與單人椅背陰影；畫左前景秋雪米色針織袖口的左手握著剛拍完照傳出的手機、右手微懸於窗台邊緣，畫右邊緣可見女孩深藏青百褶裙一角安靜站立。",
+      "flow_mode": "frames_start_end",
+      "ingredient_refs": [
+        "qx",
+        "girl",
+        "scene_old_windowsill",
+        "notice"
+      ],
+      "lens_and_movement_zh": "9:16 越肩中近景緩慢俯推至窗台紙面特寫（OTS MCU Slow Tilt & Dolly-In to CU）：前 4 秒拍女孩攤開通知單、微風掀角並拾起枯葉壓住右上角，第 4 至 10 秒隨斜陽照出立體課桌椅葉影與秋雪舉機俯拍緩推鎖定紙面特寫。",
+      "shot_id": "14",
+      "start_frame_gen_prompt_en": "Vertical 9:16 over-the-shoulder medium-close shot at an old Taiwanese elementary school corridor grey terrazzo windowsill over pale green small wall tiles at noon, Qiuxue's beige chunky knit cardigan shoulder in left foreground watching an 8-year-old girl in white Peter Pan blouse and navy jumper dress wearing bright yellow backpack on right laying a yellowed brittle paper admission notice flat on the sunlit windowsill as breeze lifts its corner, her small hand picking up a dry golden fallen leaf on the sill to weight the corner, dappled camphor shadows outside weathered dark wooden window, 35mm cinema realism, no subtitles",
+      "start_frame_visual_zh": "舊國小部斑駁木框窗與灰磨石子寬窗台越肩中近景：左前景帶出秋雪米色開襟針織外套右肩與側影，右方背著鮮黃小書包的八歲女孩正雙手將邊緣泛黃脆裂的《入學通知》平攤在斜陽灑落的磨石子窗台上，微風輕掀紙角，女孩伸右手拾起窗台上一片乾枯金黃落葉準備壓住右上角。",
+      "title_zh": "舊國小部綠磁磚窗台・攤開103年入學通知與枯葉壓出課桌椅影",
+      "actor_action_and_expression_zh": "磨石子窗台前，畫右的 @轉學生 將那張邊緣脆裂泛黃的《入學通知》攤平在窗台上，拿起一片乾枯金黃落葉輕輕放在通知單右上角壓穩紙邊，陽光斜照下，那片薄薄枯葉竟在紙面上投出清晰的立體木頭課桌椅黑影；女孩仰起小臉認真請 @秋雪 幫忙唸出報到地點，左前景的 @秋雪 看著紙上字樣放輕聲音低聲唸出，隨後左手舉起手機對準窗台紙面，約第 7 秒輕點螢幕拍下這張入學通知與課桌椅葉影並傳送出去。",
+      "ambient_and_foley_sfx_zh": "窗外老樟樹葉輕柔微風沙沙聲，乾燥枯葉輕放在泛黃舊紙面上的細微沙沙聲，以及約第 7 秒一聲輕巧的手機拍照快門聲。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "越肩中近景起鏡（Over-the-shoulder Medium Close-up），隨兩人視線落向紙面，攝影機平緩俯搖並推進（Smooth Tilt Down and Slow Push-in）平滑過渡收近至窗台《入學通知》與右上角課桌椅葉影的斜俯特寫；左前景保留 @秋雪 持手機與輕懸窗台邊的手部層次。",
+      "flow_video_prompt_zh": "直式 9:16，10 秒，以第一張圖作為起始首幀、第二張圖作為結束尾幀，單一連續鏡頭平滑過渡不切鏡（Smooth single-shot interpolation from start frame to end frame, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 切回舊國小部走廊綠磁磚磨石子窗台，@轉學生 攤開民國 103 年泛黃《入學通知》並撿起一片枯黃落葉壓住紙角，斜陽下枯葉竟在紙面投射出立體木頭課桌椅的陰影。\n**Action:** 磨石子窗台前，畫右的 @轉學生 將那張邊緣脆裂泛黃的《入學通知》攤平在窗台上，拿起一片乾枯金黃落葉輕輕放在通知單右上角壓穩紙邊，陽光斜照下，那片薄薄枯葉竟在紙面上投出清晰的立體木頭課桌椅黑影；女孩仰起小臉認真請 @秋雪 幫忙唸出報到地點，左前景的 @秋雪 看著紙上字樣放輕聲音低聲唸出，隨後左手舉起手機對準窗台紙面，約第 7 秒輕點螢幕拍下這張入學通知與課桌椅葉影並傳送出去。\n**Camera Angle:** 越肩中近景起鏡（Over-the-shoulder Medium Close-up），隨兩人視線落向紙面，攝影機平緩俯搖並推進（Smooth Tilt Down and Slow Push-in）平滑過渡收近至窗台《入學通知》與右上角課桌椅葉影的斜俯特寫；左前景保留 @秋雪 持手機與輕懸窗台邊的手部層次。\n**Lighting:** 正午偏斜的一束清晰暖陽穿過舊木框窗格斜射在灰色磨石子窗台上，照亮泛黃脆裂的舊紙纖維，同時將右上角枯葉投射出的超現實「立體課桌椅陰影」勾勒得銳利分明。\n**Characters:**\n- @轉學生: 站於畫右窗台邊，動作輕柔珍惜地將枯葉壓在泛黃通知單右上角，仰頭請託時眼神純真專注。\n- @秋雪: 位於左前景越肩位置，低聲唸出紙上報到地點時語氣輕柔微帶遲疑，隨後沉著舉起左手手機拍下紙面。\n**Audio:** 窗外老樟樹葉輕柔微風沙沙聲，乾燥枯葉輕放在泛黃舊紙面上的細微沙沙聲，以及約第 7 秒一聲輕巧的手機拍照快門聲。\n**Dialog:**\n- @轉學生（輕柔認真童聲）: \"這樣就不會被風吹走了……姊姊，妳幫我念報到的地方。\"\n- @秋雪（放輕聲音低緩唸出）: \"第三間廁所。\"\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[6.0-9.4s] 秋雪：「她給我看入學通知。\n叫我幫她念報到的地方。」",
+      "opening_shot_state_zh": "切回舊國小部走廊綠磁磚磨石子窗台，@轉學生 攤開民國 103 年泛黃《入學通知》並撿起一片枯黃落葉壓住紙角，斜陽下枯葉竟在紙面投射出立體木頭課桌椅的陰影。",
+      "recommended_assets": [
+        "qx",
+        "girl",
+        "scene_old_windowsill",
+        "notice"
+      ],
+      "spoken_dialogue_direction_zh": "- @轉學生（輕柔認真童聲）: \"這樣就不會被風吹走了……姊姊，妳幫我念報到的地方。\"\n- @秋雪（放輕聲音低緩唸出）: \"第三間廁所。\"",
+      "timed_bubbles": [
+        {
+          "appear_sec": 6.0,
+          "hide_sec": 9.4,
+          "speaker_zh": "秋雪",
+          "text_zh": "她給我看入學通知。\n叫我幫她念報到的地方。"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 6.0,
+          "hide_sec": 9.4,
+          "speaker_zh": "秋雪",
+          "text_zh": "她給我看入學通知。\n叫我幫她念報到的地方。"
+        }
+      ],
+      "start_frame_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/discovery/frames/shot_14_start.jpg",
+      "end_frame_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/discovery/frames/shot_14_end.jpg",
+      "context_zh": "切回舊國小部走廊綠磁磚磨石子窗台，@轉學生 攤開民國 103 年泛黃《入學通知》並撿起一片枯黃落葉壓住紙角，斜陽下枯葉竟在紙面投射出立體木頭課桌椅的陰影。",
+      "action_zh": "磨石子窗台前，畫右的 @轉學生 將那張邊緣脆裂泛黃的《入學通知》攤平在窗台上，拿起一片乾枯金黃落葉輕輕放在通知單右上角壓穩紙邊，陽光斜照下，那片薄薄枯葉竟在紙面上投出清晰的立體木頭課桌椅黑影；女孩仰起小臉認真請 @秋雪 幫忙唸出報到地點，左前景的 @秋雪 看著紙上字樣放輕聲音低聲唸出，隨後左手舉起手機對準窗台紙面，約第 7 秒輕點螢幕拍下這張入學通知與課桌椅葉影並傳送出去。",
+      "camera_angle_zh": "越肩中近景起鏡（Over-the-shoulder Medium Close-up），隨兩人視線落向紙面，攝影機平緩俯搖並推進（Smooth Tilt Down and Slow Push-in）平滑過渡收近至窗台《入學通知》與右上角課桌椅葉影的斜俯特寫；左前景保留 @秋雪 持手機與輕懸窗台邊的手部層次。",
+      "lighting_zh": "正午偏斜的一束清晰暖陽穿過舊木框窗格斜射在灰色磨石子窗台上，照亮泛黃脆裂的舊紙纖維，同時將右上角枯葉投射出的超現實「立體課桌椅陰影」勾勒得銳利分明。",
+      "characters_zh": "- @轉學生: 站於畫右窗台邊，動作輕柔珍惜地將枯葉壓在泛黃通知單右上角，仰頭請託時眼神純真專注。\n- @秋雪: 位於左前景越肩位置，低聲唸出紙上報到地點時語氣輕柔微帶遲疑，隨後沉著舉起左手手機拍下紙面。",
+      "audio_zh": "窗外老樟樹葉輕柔微風沙沙聲，乾燥枯葉輕放在泛黃舊紙面上的細微沙沙聲，以及約第 7 秒一聲輕巧的手機拍照快門聲。",
+      "dialog_zh": "- @轉學生（輕柔認真童聲）: \"這樣就不會被風吹走了……姊姊，妳幫我念報到的地方。\"\n- @秋雪（放輕聲音低緩唸出）: \"第三間廁所。\""
+    },
+    {
+      "axis_and_blocking_zh": "維持窗台同軸特寫方位（畫左為秋雪米色針織袖口雙手與手機、畫右窗台紙面為枯葉與立體課桌椅陰影、最右邊緣帶女孩深藏青裙擺）：秋雪看著群組跳出冬月「壓紙的是一張課桌。」，屏息從畫左緩緩伸出右手食指指腹，極輕碰觸通知單右上角枯葉——葉片微顫仍是乾脆植物觸感，紙面課桌椅陰影卻紋絲不動；讀到春花提醒別夾回書裡，秋雪眼神微凜克制收回右手食指，不帶走枯葉。",
+      "beat_no": "15",
+      "connection_zh": "沿用上鏡尾幀：100% 承接鏡 14 結束時的磨石子窗台斜俯近景特寫、紙面文字、枯葉位置、立體課桌椅陰影與秋雪左右手位置，零跳切進入指腹試探。",
+      "duration_sec": 10,
+      "end_frame_gen_prompt_en": "Vertical 9:16 oblique high-angle close-up onto sunlit grey terrazzo windowsill of old Taiwanese elementary school, yellowed brittle admission notice ('103年8月1日', '第三間廁所') weighted at top-right by the untouched dry golden leaf still casting a crisp 3D wooden desk-and-chair shadow across the paper; at left foreground Qiuxue in beige knit cardigan cuffs has carefully withdrawn her right index finger back beside her smartphone held in left hand, sliver of girl's navy jumper dress at right edge, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "窗台斜俯特寫維持冷靜定格：通知單右上角的乾枯金黃落葉完好留在原處，立體清晰的木頭課桌與椅背陰影依然投射在泛黃紙面上；畫左前景秋雪已克制地將右手食指完全收回至左手握著的手機旁，沒有取走或移動那片枯葉。",
+      "flow_mode": "frames_start",
+      "ingredient_refs": [
+        "qx",
+        "girl",
+        "scene_old_windowsill",
+        "notice"
+      ],
+      "lens_and_movement_zh": "9:16 窗台斜俯近景特寫（High-Angle CU），全程冷靜固定機位（Static Lock-off）——攝影機越靜止不動，食指輕觸真實枯葉而立體課桌椅陰影凝聚不散的超自然張力越強烈。",
+      "shot_id": "15",
+      "start_frame_gen_prompt_en": "Vertical 9:16 oblique high-angle over-the-shoulder close-up onto a sunlit grey terrazzo windowsill of an old Taiwanese elementary school, yellowed brittle paper admission notice clearly printed in traditional Chinese '神木學園國小部入學通知', '報到日期：103年8月1日', '報到地點：第三間廁所' with red seal lying flat on sill; a single thin dry golden fallen leaf resting on the top-right corner of the paper casting a crisp surreal three-dimensional shadow of a wooden school student desk and chair back across the paper; in left foreground Qiuxue's left hand in beige knit cardigan cuff holds her smartphone while her right hand hovers near sill edge, sliver of the girl's dark navy pleated jumper dress at right edge, 35mm cinema realism, no subtitles",
+      "start_frame_visual_zh": "完全沿用鏡 14 尾幀窗台斜俯近景特寫：灰磨石子窗台斜陽下，泛黃脆裂的《神木學園國小部入學通知》印著「報到日期：103年8月1日」與「報到地點：第三間廁所」，右上角薄枯葉投射出立體木頭課桌與單人椅背陰影；畫左前景秋雪左手握著手機、右手微懸於窗台邊，畫右邊緣可見女孩深藏青百褶裙一角。",
+      "title_zh": "舊國小部綠磁磚窗台・壓紙的是一張課桌與秋雪指腹輕觸枯葉",
+      "actor_action_and_expression_zh": "灰色磨石子窗台上，泛黃《入學通知》右上角的乾枯黃葉依然穩穩投射著立體木頭課桌椅陰影；左前景握著手機的 @秋雪 手指微頓，從畫左極慢、極小心地伸出右手食指指腹，約第 4 秒輕輕碰觸了一下紙角那片枯葉——葉片隨指尖輕微顫動，觸感仍是乾燥脆弱的真實樹葉，但紙面上的課桌椅影子卻紋絲不動；她隨即以左手拇指在手機螢幕輕點回報，讀到春花提醒別夾回書裡後，右手指尖微頓，謹慎克制地將右手慢慢收回。",
+      "ambient_and_foley_sfx_zh": "窗外樟樹葉輕柔微風沙沙聲，約第 4 秒指腹輕觸乾燥枯葉表面的細微脆響，以及左手拇指輕點手機螢幕聲。無口語對白。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "窗台斜俯近距離特寫全程固定鎖定（High-Angle Close-up, Static Lock-off）——越是冷靜紋絲不動的攝影機位，越能突顯指尖碰觸真實枯葉與底下凝固課桌椅黑影之間的超自然張力；背景磨石子窗台邊緣與淡綠磁磚柔和失焦。",
+      "flow_video_prompt_zh": "直式 9:16，10 秒，以上傳圖片作為起始首幀，單一連續鏡頭不切鏡（Single continuous shot from start frame, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 緊接上一鏡尾幀鎖定窗台通知單特寫，當群組看出「壓紙的是一張課桌」時，@秋雪 忍不住伸出指腹極輕地觸碰那片枯葉確認觸感，同時扣回昨天《序章》夾枯葉當書籤的伏筆。\n**Action:** 灰色磨石子窗台上，泛黃《入學通知》右上角的乾枯黃葉依然穩穩投射著立體木頭課桌椅陰影；左前景握著手機的 @秋雪 手指微頓，從畫左極慢、極小心地伸出右手食指指腹，約第 4 秒輕輕碰觸了一下紙角那片枯葉——葉片隨指尖輕微顫動，觸感仍是乾燥脆弱的真實樹葉，但紙面上的課桌椅影子卻紋絲不動；她隨即以左手拇指在手機螢幕輕點回報，讀到春花提醒別夾回書裡後，右手指尖微頓，謹慎克制地將右手慢慢收回。\n**Camera Angle:** 窗台斜俯近距離特寫全程固定鎖定（High-Angle Close-up, Static Lock-off）——越是冷靜紋絲不動的攝影機位，越能突顯指尖碰觸真實枯葉與底下凝固課桌椅黑影之間的超自然張力；背景磨石子窗台邊緣與淡綠磁磚柔和失焦。\n**Lighting:** 斜射窗光穩定凝結在泛黃通知單與乾燥半透明的枯葉脈絡上，葉片下方的課桌椅陰影深邃清晰，空氣中偶爾飄過一兩粒微細浮塵。\n**Characters:**\n- @秋雪: 僅左前景雙手入鏡（左手穩握手機打字，右手食指伸出以指腹極輕試探觸碰枯葉後謹慎收回），光憑克制遲疑的指尖微動作傳遞內心的驚奇與敬畏。\n**Audio:** 窗外樟樹葉輕柔微風沙沙聲，約第 4 秒指腹輕觸乾燥枯葉表面的細微脆響，以及左手拇指輕點手機螢幕聲。無口語對白。\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[0.5-2.6s] 夏風：「那片葉子的影子怎麼有椅背」\n[2.6-5.0s] 冬月：「壓紙的是一張課桌。」\n[5.0-7.4s] 秋雪：「可是摸起來還是葉子（輕輕碰）」\n[7.4-9.5s] 春花：「先不要把它夾回書裡。\n妳昨天已經夾一片了。」",
+      "opening_shot_state_zh": "緊接上一鏡尾幀鎖定窗台通知單特寫，當群組看出「壓紙的是一張課桌」時，@秋雪 忍不住伸出指腹極輕地觸碰那片枯葉確認觸感，同時扣回昨天《序章》夾枯葉當書籤的伏筆。",
+      "recommended_assets": [
+        "qx",
+        "girl",
+        "scene_old_windowsill",
+        "notice"
+      ],
+      "spoken_dialogue_direction_zh": "無口語對白。",
+      "timed_bubbles": [
+        {
+          "appear_sec": 0.5,
+          "hide_sec": 2.6,
+          "speaker_zh": "夏風",
+          "text_zh": "那片葉子的影子怎麼有椅背"
+        },
+        {
+          "appear_sec": 2.6,
+          "hide_sec": 5.0,
+          "speaker_zh": "冬月",
+          "text_zh": "壓紙的是一張課桌。"
+        },
+        {
+          "appear_sec": 5.0,
+          "hide_sec": 7.4,
+          "speaker_zh": "秋雪",
+          "text_zh": "可是摸起來還是葉子（輕輕碰）"
+        },
+        {
+          "appear_sec": 7.4,
+          "hide_sec": 9.5,
+          "speaker_zh": "春花",
+          "text_zh": "先不要把它夾回書裡。\n妳昨天已經夾一片了。"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 0.5,
+          "hide_sec": 2.6,
+          "speaker_zh": "夏風",
+          "text_zh": "那片葉子的影子怎麼有椅背"
+        },
+        {
+          "appear_sec": 2.6,
+          "hide_sec": 5.0,
+          "speaker_zh": "冬月",
+          "text_zh": "壓紙的是一張課桌。"
+        },
+        {
+          "appear_sec": 5.0,
+          "hide_sec": 7.4,
+          "speaker_zh": "秋雪",
+          "text_zh": "可是摸起來還是葉子（輕輕碰）"
+        },
+        {
+          "appear_sec": 7.4,
+          "hide_sec": 9.5,
+          "speaker_zh": "春花",
+          "text_zh": "先不要把它夾回書裡。\n妳昨天已經夾一片了。"
+        }
+      ],
+      "start_frame_path": "/Users/robin/Documents/頻率404/freq404-video-studio/projects/hyaku-001/discovery/frames/shot_15_start.jpg",
+      "end_frame_path": "",
+      "context_zh": "緊接上一鏡尾幀鎖定窗台通知單特寫，當群組看出「壓紙的是一張課桌」時，@秋雪 忍不住伸出指腹極輕地觸碰那片枯葉確認觸感，同時扣回昨天《序章》夾枯葉當書籤的伏筆。",
+      "action_zh": "灰色磨石子窗台上，泛黃《入學通知》右上角的乾枯黃葉依然穩穩投射著立體木頭課桌椅陰影；左前景握著手機的 @秋雪 手指微頓，從畫左極慢、極小心地伸出右手食指指腹，約第 4 秒輕輕碰觸了一下紙角那片枯葉——葉片隨指尖輕微顫動，觸感仍是乾燥脆弱的真實樹葉，但紙面上的課桌椅影子卻紋絲不動；她隨即以左手拇指在手機螢幕輕點回報，讀到春花提醒別夾回書裡後，右手指尖微頓，謹慎克制地將右手慢慢收回。",
+      "camera_angle_zh": "窗台斜俯近距離特寫全程固定鎖定（High-Angle Close-up, Static Lock-off）——越是冷靜紋絲不動的攝影機位，越能突顯指尖碰觸真實枯葉與底下凝固課桌椅黑影之間的超自然張力；背景磨石子窗台邊緣與淡綠磁磚柔和失焦。",
+      "lighting_zh": "斜射窗光穩定凝結在泛黃通知單與乾燥半透明的枯葉脈絡上，葉片下方的課桌椅陰影深邃清晰，空氣中偶爾飄過一兩粒微細浮塵。",
+      "characters_zh": "- @秋雪: 僅左前景雙手入鏡（左手穩握手機打字，右手食指伸出以指腹極輕試探觸碰枯葉後謹慎收回），光憑克制遲疑的指尖微動作傳遞內心的驚奇與敬畏。",
+      "audio_zh": "窗外樟樹葉輕柔微風沙沙聲，約第 4 秒指腹輕觸乾燥枯葉表面的細微脆響，以及左手拇指輕點手機螢幕聲。無口語對白。",
+      "dialog_zh": ""
+    },
+    {
+      "axis_and_blocking_zh": "維持高中部冬月靠窗軸線（冬月在畫右微朝左）：靠窗斜前暖光近景下，冬月左手持手機放大檢視通知單照片上脆裂的「103年8月1日」字樣，右手指尖輕搭並輕叩桌角合著的《神木學園沿革誌》剪報資料夾封面（與鏡 05 桌角位置 100% 連戲），細黑框眼鏡後的眼神由凝思轉為篤定，低頭敲出「書裡有寫，日期是停止招生那天。」。",
+      "beat_no": "16",
+      "connection_zh": "線索接剪（切高中部教室）：由窗台泛黃通知單上的「103年8月1日」，切回高中部靠窗午餐桌冬月放大檢視照片並輕叩桌角《神木學園沿革誌》剪報夾的近景。",
+      "duration_sec": 10,
+      "end_frame_gen_prompt_en": "Vertical 9:16 sunlit Taiwanese senior high classroom window-side desk close-up at noon, Dongyue (long straight black hair, blunt bangs, thin black-rimmed glasses, cream V-neck cardigan with navy twin-stripe trim) on right angled slightly left, looking with calm certainty behind her glasses as she types on her smartphone, vintage school chronicle folder resting cleanly on sunlit wooden desk corner, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "靠窗暖光近景：冬月收回輕搭在《神木學園沿革誌》剪報資料夾上的右手，細黑框眼鏡後的目光篤定清明，雙手握著手機穩健敲完關鍵校史線索，窗外正午綠意光影柔和灑在她的肩頭與木桌面。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "dy",
+        "scene_hs_classroom_A"
+      ],
+      "lens_and_movement_zh": "9:16 靠窗斜前平視近景（CU/MCU），極緩慢微推（Subtle Slow Push-In），聚焦冬月鏡片後的眼神變化與右手指尖輕叩校史剪報資料夾封面的推理節奏。",
+      "shot_id": "16",
+      "start_frame_gen_prompt_en": "Vertical 9:16 warm sunlit Taiwanese senior high classroom window-side desk close-up at noon, Dongyue (long straight black hair, blunt bangs, thin black-rimmed glasses, cream V-neck knit cardigan with navy stripe trim) seated on right holding smartphone in left hand zooming in on the photo while her right fingertips rest lightly on the closed kraft folder of old school history clippings at the wooden desk corner, thoughtful focused gaze, 35mm cinema realism, no subtitles",
+      "start_frame_visual_zh": "高中部教室靠窗午餐桌近景（靠窗斜前暖光視角）：畫右冬月左手持手機微湊近端詳螢幕上的入學通知照片，右手指尖輕搭在木桌角那份合起的《神木學園沿革誌》剪報資料夾封面上，鏡片後眼神專注凝思。",
+      "title_zh": "高中部教室靠窗午餐桌（冬月側）・對照校史指出「停止招生那天」",
+      "actor_action_and_expression_zh": "坐在靠窗課桌前的 @冬月 左手直握手機專注凝視螢幕上泛黃的通知單照片、眉心微斂，搭在桌角牛皮紙資料夾封面上的右手指尖輕輕點了兩下進行記憶核對；隨即她鏡片後的眼神轉為篤定清明，收回右手改以雙手握住手機、雙唇輕合沉穩低頭打字回覆，發出訊息後看著螢幕極輕地點了下頭，神情安靜陷入深思。",
+      "ambient_and_foley_sfx_zh": "教室頭頂吊扇規律輕轉聲與柔和的午休遠處人聲，指尖輕叩牛皮紙封面的兩聲細微紙響，以及指尖輕觸手機螢幕聲。無口語對白。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "靠窗斜前近景（Oblique Front Close-up），隨她凝神思索極緩慢平穩微推（Subtle Slow Push-in）聚焦於鏡片後的眼神變化與桌角輕點的指尖；前景虛化帶過桌角資料夾邊緣，背景為明亮窗光與柔和失焦的教室空間。",
+      "flow_video_prompt_zh": "直式 9:16，10 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 平行切回 @高中教室靠窗，@冬月 將手機裡的民國 103 年入學通知與手邊校史剪報及昨天事件簿的文字交叉比對，冷靜指出那正是國小部停止招生的日子。\n**Action:** 坐在靠窗課桌前的 @冬月 左手直握手機專注凝視螢幕上泛黃的通知單照片、眉心微斂，搭在桌角牛皮紙資料夾封面上的右手指尖輕輕點了兩下進行記憶核對；隨即她鏡片後的眼神轉為篤定清明，收回右手改以雙手握住手機、雙唇輕合沉穩低頭打字回覆，發出訊息後看著螢幕極輕地點了下頭，神情安靜陷入深思。\n**Camera Angle:** 靠窗斜前近景（Oblique Front Close-up），隨她凝神思索極緩慢平穩微推（Subtle Slow Push-in）聚焦於鏡片後的眼神變化與桌角輕點的指尖；前景虛化帶過桌角資料夾邊緣，背景為明亮窗光與柔和失焦的教室空間。\n**Lighting:** 午後靠窗自然日光依舊溫暖明亮，但一朵薄雲掠過使窗邊光線略微柔和沉靜下來，恰如其分地烘托她解開時間線索時的冷靜凝重。\n**Characters:**\n- @冬月: 端坐於畫右木課桌前微朝左，左手持手機、右手指尖於牛皮紙資料夾上輕點兩下思考，眼神由審視轉為清明篤定，氣場沉穩可靠。\n**Audio:** 教室頭頂吊扇規律輕轉聲與柔和的午休遠處人聲，指尖輕叩牛皮紙封面的兩聲細微紙響，以及指尖輕觸手機螢幕聲。無口語對白。\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[0.5-2.6s] 夏風：「103年欸\n這張通知放多久了」\n[2.6-5.0s] 秋雪：「她說是今天早上拿到的。\n紙的邊邊都快碎了。」\n[5.0-7.4s] 冬月：「書裡有寫，日期是停止招生那天。」\n[7.4-9.5s] 春花：「是不是同一天還不知道。\n但這張真的不像今天剛印的。」",
+      "opening_shot_state_zh": "平行切回 @高中教室靠窗，@冬月 將手機裡的民國 103 年入學通知與手邊校史剪報及昨天事件簿的文字交叉比對，冷靜指出那正是國小部停止招生的日子。",
+      "recommended_assets": [
+        "dy",
+        "scene_hs_classroom_A"
+      ],
+      "spoken_dialogue_direction_zh": "無口語對白。",
+      "timed_bubbles": [
+        {
+          "appear_sec": 0.5,
+          "hide_sec": 2.6,
+          "speaker_zh": "夏風",
+          "text_zh": "103年欸\n這張通知放多久了"
+        },
+        {
+          "appear_sec": 2.6,
+          "hide_sec": 5.0,
+          "speaker_zh": "秋雪",
+          "text_zh": "她說是今天早上拿到的。\n紙的邊邊都快碎了。"
+        },
+        {
+          "appear_sec": 5.0,
+          "hide_sec": 7.4,
+          "speaker_zh": "冬月",
+          "text_zh": "書裡有寫，日期是停止招生那天。"
+        },
+        {
+          "appear_sec": 7.4,
+          "hide_sec": 9.5,
+          "speaker_zh": "春花",
+          "text_zh": "是不是同一天還不知道。\n但這張真的不像今天剛印的。"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 0.5,
+          "hide_sec": 2.6,
+          "speaker_zh": "夏風",
+          "text_zh": "103年欸\n這張通知放多久了"
+        },
+        {
+          "appear_sec": 2.6,
+          "hide_sec": 5.0,
+          "speaker_zh": "秋雪",
+          "text_zh": "她說是今天早上拿到的。\n紙的邊邊都快碎了。"
+        },
+        {
+          "appear_sec": 5.0,
+          "hide_sec": 7.4,
+          "speaker_zh": "冬月",
+          "text_zh": "書裡有寫，日期是停止招生那天。"
+        },
+        {
+          "appear_sec": 7.4,
+          "hide_sec": 9.5,
+          "speaker_zh": "春花",
+          "text_zh": "是不是同一天還不知道。\n但這張真的不像今天剛印的。"
+        }
+      ],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "平行切回 @高中教室靠窗，@冬月 將手機裡的民國 103 年入學通知與手邊校史剪報及昨天事件簿的文字交叉比對，冷靜指出那正是國小部停止招生的日子。",
+      "action_zh": "坐在靠窗課桌前的 @冬月 左手直握手機專注凝視螢幕上泛黃的通知單照片、眉心微斂，搭在桌角牛皮紙資料夾封面上的右手指尖輕輕點了兩下進行記憶核對；隨即她鏡片後的眼神轉為篤定清明，收回右手改以雙手握住手機、雙唇輕合沉穩低頭打字回覆，發出訊息後看著螢幕極輕地點了下頭，神情安靜陷入深思。",
+      "camera_angle_zh": "靠窗斜前近景（Oblique Front Close-up），隨她凝神思索極緩慢平穩微推（Subtle Slow Push-in）聚焦於鏡片後的眼神變化與桌角輕點的指尖；前景虛化帶過桌角資料夾邊緣，背景為明亮窗光與柔和失焦的教室空間。",
+      "lighting_zh": "午後靠窗自然日光依舊溫暖明亮，但一朵薄雲掠過使窗邊光線略微柔和沉靜下來，恰如其分地烘托她解開時間線索時的冷靜凝重。",
+      "characters_zh": "- @冬月: 端坐於畫右木課桌前微朝左，左手持手機、右手指尖於牛皮紙資料夾上輕點兩下思考，眼神由審視轉為清明篤定，氣場沉穩可靠。",
+      "audio_zh": "教室頭頂吊扇規律輕轉聲與柔和的午休遠處人聲，指尖輕叩牛皮紙封面的兩聲細微紙響，以及指尖輕觸手機螢幕聲。無口語對白。",
+      "dialog_zh": ""
+    },
+    {
+      "axis_and_blocking_zh": "嚴守舊國小部 180 度同側軸線（秋雪在畫左朝右、女孩在畫右朝左，站於女廁入口外緊鄰窗台的走廊半牆邊，枯葉壓著的通知單仍靜置於一旁窗台邊緣）：秋雪右手握著手機自然垂於身側溫和詢問名字，畫右背著鮮黃小書包的女孩低頭用右手食指指了指自己深藏青百褶背心裙左胸——平整布料空無一物、無繡學號與姓名；接著女孩抬眼盯住秋雪米色開襟針織外套正面的五顆深褐色圓鈕扣，往前湊小半步舉起小食指隔空從上往下認真默數「一、二、三、四、五」，秋雪微怔將手機抬至胸腹前低頭打字回報。",
+      "beat_no": "17",
+      "connection_zh": "空間切接：由高中部冬月指出停招日期的凝重餘韻，切回舊國小部女廁外走廊半牆邊雙人中近景，推進名字與外套五顆扣子的現場細節戲。",
+      "duration_sec": 11,
+      "end_frame_gen_prompt_en": "Vertical 9:16 medium close-up two-shot in old Taiwanese elementary corridor right outside restroom entrance beside half-wall windowsill, Qiuxue on left facing right in beige chunky knit cardigan clearly showing five dark brown round buttons down front, light canvas tote on left shoulder, holding smartphone at chest-abdomen level looking gently startled at the 8-year-old girl on right facing left in white Peter Pan blouse and blank-chested dark navy jumper dress wearing bright yellow backpack, who has just lowered her counting right hand to chest-side and looks up earnestly with clear eyes at Qiuxue; yellowed notice paper weighted by dry leaf visible resting on adjacent windowsill edge, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "雙人中近景（MCU）定格構圖：畫左秋雪穿正面五顆深褐色圓鈕扣的米色開襟針織外套、左肩背淺色帆布袋，右手將手機握於胸腹前剛打完字抬眼溫和微怔望向對面；畫右背著鮮黃小書包的女孩（深藏青背心裙左胸空白無名牌）剛放下隔空數完扣子的右手至胸側，仰起清澈認真的小臉望著秋雪；一旁半牆窗台邊緣仍靜置著枯葉壓角的泛黃通知單。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "qx",
+        "girl",
+        "scene_restroom_stalls_closed"
+      ],
+      "lens_and_movement_zh": "9:16 平視雙人中近景（MCU），固定機位微幅呼吸穩拍，清晰呈現女孩深藏青制服左胸的空白無繡線細節、秋雪針織外套正面的五顆深褐圓鈕扣與女孩小食指由上而下隔空點數的純真詭異感。",
+      "shot_id": "17",
+      "start_frame_gen_prompt_en": "Vertical 9:16 medium close-up two-shot in old Taiwanese elementary corridor outside restroom entrance beside terrazzo windowsill, Qiuxue on left facing right in beige five-button open-front knit cardigan with light canvas tote on left shoulder and smartphone lowered in right hand asking gently, while 8-year-old girl on right facing left in white Peter Pan blouse and dark navy jumper dress (smooth blank left chest with zero name tag) wearing bright yellow backpack looks down pointing her right index finger at her blank left chest; yellowed paper weighted by dry leaf resting on adjacent sill edge, 35mm cinema realism, no subtitles",
+      "start_frame_visual_zh": "舊國小部女廁外走廊半牆邊雙人中近景：畫左秋雪穿米色五扣開襟針織外套、右手握手機微垂於身側溫和詢問，畫右背著鮮黃小書包的女孩正低頭抬起右手食指，指著自己深藏青百褶背心裙左胸平整空白、沒有任何名牌與學號繡線的布料；一旁半牆窗台邊緣靜放著枯葉壓住的泛黃通知單。",
+      "title_zh": "舊國小部女廁外走廊・空白名牌位與隔空默數五顆鈕扣",
+      "actor_action_and_expression_zh": "畫左的 @秋雪 放柔眼神低頭詢問名字，畫右的 @轉學生 垂下眼簾，抬起右手食指指了指自己制服左胸那塊平整空白的位置；@秋雪 看了一眼低頭在手機上簡短回報，這時 @轉學生 抬起頭望向 @秋雪 外套正面的鈕扣，好奇地往前靠近小半步，舉起右手食指隔著空氣由上往下輕柔認真地逐一默數到五，數完放下小手，仰起清澈雙眼充滿期待地望著她；@秋雪 微怔眨了眨眼，雙唇輕合低頭打字後再度溫和抬眼。",
+      "ambient_and_foley_sfx_zh": "舊走廊安靜的午後空氣感與遠處輕微蟬鳴，女孩上前小半步的皮鞋輕踏聲與衣袖輕擦聲，以及後段指尖輕點手機螢幕聲。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "平視雙人中近景固定機位（Eye-level Two-Shot Medium Close-up, Static Frame），穩定維持左 @秋雪、右 @轉學生 的親近對話距離；前景聚焦於女孩隔空點數鈕扣的稚嫩食指軌跡，背景走廊牆面與門框柔和虛化。",
+      "flow_video_prompt_zh": "直式 9:16，11 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 切回 @舊女廁三扇門 外走廊，@秋雪 溫和詢問女孩名字卻只見空白名牌位，而 @轉學生 看見她外套成排的鈕扣，竟上前一步隔空認真默數五顆扣子。\n**Action:** 畫左的 @秋雪 放柔眼神低頭詢問名字，畫右的 @轉學生 垂下眼簾，抬起右手食指指了指自己制服左胸那塊平整空白的位置；@秋雪 看了一眼低頭在手機上簡短回報，這時 @轉學生 抬起頭望向 @秋雪 外套正面的鈕扣，好奇地往前靠近小半步，舉起右手食指隔著空氣由上往下輕柔認真地逐一默數到五，數完放下小手，仰起清澈雙眼充滿期待地望著她；@秋雪 微怔眨了眨眼，雙唇輕合低頭打字後再度溫和抬眼。\n**Camera Angle:** 平視雙人中近景固定機位（Eye-level Two-Shot Medium Close-up, Static Frame），穩定維持左 @秋雪、右 @轉學生 的親近對話距離；前景聚焦於女孩隔空點數鈕扣的稚嫩食指軌跡，背景走廊牆面與門框柔和虛化。\n**Lighting:** 走廊樹蔭下的柔和午後散射光均勻包裹兩人，斜陽餘暉在女孩舉起的小手食指與 @秋雪 衣襟邊緣鍍上一層溫暖細膩的輪廓光，氛圍安靜卻略帶一絲心酸奇異感。\n**Characters:**\n- @秋雪: 站於畫左面向右方，左肩背著淺色帆布袋、右手握著手機，看著空白名牌位與被數扣子時神情微怔卻溫柔耐心，毫無懼色。\n- @轉學生: 站於畫右面向左方，雙肩背著黃色小書包，先低頭指了指自己空白無名牌的左胸，接著上前小半步隔空認真點數五下，眼神純真專注。\n**Audio:** 舊走廊安靜的午後空氣感與遠處輕微蟬鳴，女孩上前小半步的皮鞋輕踏聲與衣袖輕擦聲，以及後段指尖輕點手機螢幕聲。\n**Dialog:**\n- @秋雪（溫和輕聲）: \"同學，妳叫什麼名字？\"\n- @轉學生（隔空指著鈕扣由上往下輕柔童聲細數）: \"一、二、三、四、五……\"\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[2.2-5.0s] 夏風：「她有說自己叫什麼嗎」\n[5.0-7.9s] 秋雪：「她指制服上面。\n可是那裡沒有繡名字。」\n[7.9-10.5s] 秋雪：「我沒跟她提事件簿。\n她現在在數我的扣子。」",
+      "opening_shot_state_zh": "切回 @舊女廁三扇門 外走廊，@秋雪 溫和詢問女孩名字卻只見空白名牌位，而 @轉學生 看見她外套成排的鈕扣，竟上前一步隔空認真默數五顆扣子。",
+      "recommended_assets": [
+        "qx",
+        "girl",
+        "scene_restroom_stalls_closed"
+      ],
+      "spoken_dialogue_direction_zh": "- @秋雪（溫和輕聲）: \"同學，妳叫什麼名字？\"\n- @轉學生（隔空指著鈕扣由上往下輕柔童聲細數）: \"一、二、三、四、五……\"",
+      "timed_bubbles": [
+        {
+          "appear_sec": 2.2,
+          "hide_sec": 5.0,
+          "speaker_zh": "夏風",
+          "text_zh": "她有說自己叫什麼嗎"
+        },
+        {
+          "appear_sec": 5.0,
+          "hide_sec": 7.9,
+          "speaker_zh": "秋雪",
+          "text_zh": "她指制服上面。\n可是那裡沒有繡名字。"
+        },
+        {
+          "appear_sec": 7.9,
+          "hide_sec": 10.5,
+          "speaker_zh": "秋雪",
+          "text_zh": "我沒跟她提事件簿。\n她現在在數我的扣子。"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 2.2,
+          "hide_sec": 5.0,
+          "speaker_zh": "夏風",
+          "text_zh": "她有說自己叫什麼嗎"
+        },
+        {
+          "appear_sec": 5.0,
+          "hide_sec": 7.9,
+          "speaker_zh": "秋雪",
+          "text_zh": "她指制服上面。\n可是那裡沒有繡名字。"
+        },
+        {
+          "appear_sec": 7.9,
+          "hide_sec": 10.5,
+          "speaker_zh": "秋雪",
+          "text_zh": "我沒跟她提事件簿。\n她現在在數我的扣子。"
+        }
+      ],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "切回 @舊女廁三扇門 外走廊，@秋雪 溫和詢問女孩名字卻只見空白名牌位，而 @轉學生 看見她外套成排的鈕扣，竟上前一步隔空認真默數五顆扣子。",
+      "action_zh": "畫左的 @秋雪 放柔眼神低頭詢問名字，畫右的 @轉學生 垂下眼簾，抬起右手食指指了指自己制服左胸那塊平整空白的位置；@秋雪 看了一眼低頭在手機上簡短回報，這時 @轉學生 抬起頭望向 @秋雪 外套正面的鈕扣，好奇地往前靠近小半步，舉起右手食指隔著空氣由上往下輕柔認真地逐一默數到五，數完放下小手，仰起清澈雙眼充滿期待地望著她；@秋雪 微怔眨了眨眼，雙唇輕合低頭打字後再度溫和抬眼。",
+      "camera_angle_zh": "平視雙人中近景固定機位（Eye-level Two-Shot Medium Close-up, Static Frame），穩定維持左 @秋雪、右 @轉學生 的親近對話距離；前景聚焦於女孩隔空點數鈕扣的稚嫩食指軌跡，背景走廊牆面與門框柔和虛化。",
+      "lighting_zh": "走廊樹蔭下的柔和午後散射光均勻包裹兩人，斜陽餘暉在女孩舉起的小手食指與 @秋雪 衣襟邊緣鍍上一層溫暖細膩的輪廓光，氛圍安靜卻略帶一絲心酸奇異感。",
+      "characters_zh": "- @秋雪: 站於畫左面向右方，左肩背著淺色帆布袋、右手握著手機，看著空白名牌位與被數扣子時神情微怔卻溫柔耐心，毫無懼色。\n- @轉學生: 站於畫右面向左方，雙肩背著黃色小書包，先低頭指了指自己空白無名牌的左胸，接著上前小半步隔空認真點數五下，眼神純真專注。",
+      "audio_zh": "舊走廊安靜的午後空氣感與遠處輕微蟬鳴，女孩上前小半步的皮鞋輕踏聲與衣袖輕擦聲，以及後段指尖輕點手機螢幕聲。",
+      "dialog_zh": "- @秋雪（溫和輕聲）: \"同學，妳叫什麼名字？\"\n- @轉學生（隔空指著鈕扣由上往下輕柔童聲細數）: \"一、二、三、四、五……\""
+    },
+    {
+      "axis_and_blocking_zh": "嚴守 180 度同側軸線（秋雪在畫左朝右、女孩在畫右朝左）：女孩仰臉認真說老師外套都很多扣子、詢問能不能先代課；秋雪微愣低頭打字傳出，隨即瞄見手中手機震動跳出冬月與春花提醒別答應的訊息，看著女孩期待眼神心頭微酸仍保持克制，溫和搖頭、左手輕拍左肩淺色帆布袋說明自己只是路過的高中生、下午還有課；女孩乖巧理解點頭。",
+      "beat_no": "18",
+      "connection_zh": "沿用上鏡尾幀：100% 承接鏡 17 結束時的走廊半牆邊雙人中近景構圖、五扣針織衫與空白左胸細節、握機高度及一旁窗台通知單位置，無縫接續代課請求。",
+      "duration_sec": 12,
+      "end_frame_gen_prompt_en": "Vertical 9:16 medium close-up two-shot in old Taiwanese elementary corridor outside restroom entrance beside half-wall windowsill, Qiuxue on left facing right in beige five-button knit cardigan gently patting her light canvas shoulder tote with left hand while holding smartphone in right hand, shaking head softly with warm empathetic eyes; 8-year-old girl on right facing left in blank-chested dark navy jumper dress and bright yellow backpack nodding obediently and calmly without fuss, yellowed notice weighted by dry leaf resting on adjacent sill edge, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "雙人中近景（MCU）：畫左秋雪右手持手機、左手輕拍左肩淺色帆布袋（袋內《神秘事件簿》未取出），神情溫和帶一絲不忍地輕輕搖頭婉拒；畫右背著鮮黃小書包的女孩沒有吵鬧，聽懂後乖巧安靜地點了點頭，準備收拾窗台上的入學通知單。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "qx",
+        "girl",
+        "scene_restroom_stalls_closed"
+      ],
+      "lens_and_movement_zh": "9:16 平視雙人中近景（MCU），固定機位微幅緩慢呼吸感；細膩捕捉女孩清澈期待的仰視與秋雪低頭看訊、心軟微酸卻溫柔搖頭輕拍帆布袋婉拒的情緒層次。",
+      "shot_id": "18",
+      "start_frame_gen_prompt_en": "Vertical 9:16 medium close-up two-shot in old Taiwanese elementary corridor right outside restroom entrance beside half-wall windowsill, Qiuxue on left facing right in beige chunky knit cardigan clearly showing five dark brown round buttons down front, light canvas tote on left shoulder, holding smartphone at chest-abdomen level looking gently startled at the 8-year-old girl on right facing left in white Peter Pan blouse and blank-chested dark navy jumper dress wearing bright yellow backpack, who has just lowered her counting right hand to chest-side and looks up earnestly with clear eyes at Qiuxue; yellowed notice paper weighted by dry leaf visible resting on adjacent windowsill edge, 35mm cinema realism, no subtitles",
+      "start_frame_visual_zh": "完全沿用鏡 17 尾幀雙人中近景（MCU）：畫左秋雪穿正面五顆深褐圓鈕扣米色針織外套、左肩背淺色帆布袋，右手握手機於胸腹前溫和望向對面；畫右背著鮮黃小書包的女孩放下右手仰起清澈認真的雙眼望著秋雪，一旁半牆窗台邊緣靜置著枯葉壓角的泛黃通知單。",
+      "title_zh": "舊國小部女廁外走廊・女孩求代課與秋雪溫和婉拒",
+      "actor_action_and_expression_zh": "數完扣子的 @轉學生 仰著小臉充滿期待地詢問能不能先幫她們代課；畫左的 @秋雪 微愣一拍，雙唇輕合低頭在胸前手機上打字並看了一眼冬月與春花的回覆，隨後抬起眼凝視女孩，眼神裡掠過一絲不捨仍保持溫柔堅定的分寸，輕輕搖了搖頭、抬起左手輕拍左肩帆布袋溫和婉拒，@轉學生 聽完神情安靜懂事，乖巧地點了點頭。",
+      "ambient_and_foley_sfx_zh": "舊走廊輕柔微風拂過樹梢聲，指尖輕觸手機螢幕聲，以及手掌輕拍帆布袋時的柔和棉布摩擦聲。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "平視雙人中近景（Eye-level Two-Shot Medium Close-up），全鏡保持沉穩靜定（Static Frame with Gentle Depth Focus），將視覺重心放在兩人細膩的眼神交流與情緒收放，背景斑駁舊校舍走廊柔和失焦。",
+      "flow_video_prompt_zh": "直式 9:16，12 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 延續 @舊女廁三扇門 外走廊近距離對話，把多扣子外套誤認成老師象徵的 @轉學生 期待請求代課，@秋雪 在群組提醒下溫柔克制地搖頭婉拒，守住活人與怪談的分際。\n**Action:** 數完扣子的 @轉學生 仰著小臉充滿期待地詢問能不能先幫她們代課；畫左的 @秋雪 微愣一拍，雙唇輕合低頭在胸前手機上打字並看了一眼冬月與春花的回覆，隨後抬起眼凝視女孩，眼神裡掠過一絲不捨仍保持溫柔堅定的分寸，輕輕搖了搖頭、抬起左手輕拍左肩帆布袋溫和婉拒，@轉學生 聽完神情安靜懂事，乖巧地點了點頭。\n**Camera Angle:** 平視雙人中近景（Eye-level Two-Shot Medium Close-up），全鏡保持沉穩靜定（Static Frame with Gentle Depth Focus），將視覺重心放在兩人細膩的眼神交流與情緒收放，背景斑駁舊校舍走廊柔和失焦。\n**Lighting:** 午後樹蔭散射光柔和靜謐，暖調斜陽退至走廊欄杆外側，兩人身處清涼柔和的半陰影中，烘托出溫柔卻不越界的淡淡惆悵氛圍。\n**Characters:**\n- @秋雪: 站於畫左面向右方，左肩背著淺色帆布袋、右手握著手機，婉拒代課時眼神柔軟微帶不捨，輕輕搖頭並輕拍肩上帆布袋的動作自然誠懇。\n- @轉學生: 站於畫右面向左方，雙肩背著黃色小書包，從仰頭期待發問到聽見婉拒後安靜懂事地點頭，乖巧得令人憐惜。\n**Audio:** 舊走廊輕柔微風拂過樹梢聲，指尖輕觸手機螢幕聲，以及手掌輕拍帆布袋時的柔和棉布摩擦聲。\n**Dialog:**\n- @轉學生（仰臉期待輕柔童聲）: \"老師的外套都很多扣子。妳可不可以先幫我們代課？\"\n- @秋雪（溫柔克制、帶一絲不捨輕聲）: \"我不是老師，我只是路過的高中生……下午還有課呢。\"\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[3.8-6.6s] 秋雪：「她說老師的外套都很多扣子。\n問我可不可以先代課。」\n[6.6-9.1s] 冬月：「不要答應。妳還有課。」\n[9.1-11.5s] 春花：「學妹，妳走個連廊快走成班導了。」",
+      "opening_shot_state_zh": "延續 @舊女廁三扇門 外走廊近距離對話，把多扣子外套誤認成老師象徵的 @轉學生 期待請求代課，@秋雪 在群組提醒下溫柔克制地搖頭婉拒，守住活人與怪談的分際。",
+      "recommended_assets": [
+        "qx",
+        "girl",
+        "scene_restroom_stalls_closed"
+      ],
+      "spoken_dialogue_direction_zh": "- @轉學生（仰臉期待輕柔童聲）: \"老師的外套都很多扣子。妳可不可以先幫我們代課？\"\n- @秋雪（溫柔克制、帶一絲不捨輕聲）: \"我不是老師，我只是路過的高中生……下午還有課呢。\"",
+      "timed_bubbles": [
+        {
+          "appear_sec": 3.8,
+          "hide_sec": 6.6,
+          "speaker_zh": "秋雪",
+          "text_zh": "她說老師的外套都很多扣子。\n問我可不可以先代課。"
+        },
+        {
+          "appear_sec": 6.6,
+          "hide_sec": 9.1,
+          "speaker_zh": "冬月",
+          "text_zh": "不要答應。妳還有課。"
+        },
+        {
+          "appear_sec": 9.1,
+          "hide_sec": 11.5,
+          "speaker_zh": "春花",
+          "text_zh": "學妹，妳走個連廊快走成班導了。"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 3.8,
+          "hide_sec": 6.6,
+          "speaker_zh": "秋雪",
+          "text_zh": "她說老師的外套都很多扣子。\n問我可不可以先代課。"
+        },
+        {
+          "appear_sec": 6.6,
+          "hide_sec": 9.1,
+          "speaker_zh": "冬月",
+          "text_zh": "不要答應。妳還有課。"
+        },
+        {
+          "appear_sec": 9.1,
+          "hide_sec": 11.5,
+          "speaker_zh": "春花",
+          "text_zh": "學妹，妳走個連廊快走成班導了。"
+        }
+      ],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "延續 @舊女廁三扇門 外走廊近距離對話，把多扣子外套誤認成老師象徵的 @轉學生 期待請求代課，@秋雪 在群組提醒下溫柔克制地搖頭婉拒，守住活人與怪談的分際。",
+      "action_zh": "數完扣子的 @轉學生 仰著小臉充滿期待地詢問能不能先幫她們代課；畫左的 @秋雪 微愣一拍，雙唇輕合低頭在胸前手機上打字並看了一眼冬月與春花的回覆，隨後抬起眼凝視女孩，眼神裡掠過一絲不捨仍保持溫柔堅定的分寸，輕輕搖了搖頭、抬起左手輕拍左肩帆布袋溫和婉拒，@轉學生 聽完神情安靜懂事，乖巧地點了點頭。",
+      "camera_angle_zh": "平視雙人中近景（Eye-level Two-Shot Medium Close-up），全鏡保持沉穩靜定（Static Frame with Gentle Depth Focus），將視覺重心放在兩人細膩的眼神交流與情緒收放，背景斑駁舊校舍走廊柔和失焦。",
+      "lighting_zh": "午後樹蔭散射光柔和靜謐，暖調斜陽退至走廊欄杆外側，兩人身處清涼柔和的半陰影中，烘托出溫柔卻不越界的淡淡惆悵氛圍。",
+      "characters_zh": "- @秋雪: 站於畫左面向右方，左肩背著淺色帆布袋、右手握著手機，婉拒代課時眼神柔軟微帶不捨，輕輕搖頭並輕拍肩上帆布袋的動作自然誠懇。\n- @轉學生: 站於畫右面向左方，雙肩背著黃色小書包，從仰頭期待發問到聽見婉拒後安靜懂事地點頭，乖巧得令人憐惜。",
+      "audio_zh": "舊走廊輕柔微風拂過樹梢聲，指尖輕觸手機螢幕聲，以及手掌輕拍帆布袋時的柔和棉布摩擦聲。",
+      "dialog_zh": "- @轉學生（仰臉期待輕柔童聲）: \"老師的外套都很多扣子。妳可不可以先幫我們代課？\"\n- @秋雪（溫柔克制、帶一絲不捨輕聲）: \"我不是老師，我只是路過的高中生……下午還有課呢。\""
+    },
+    {
+      "axis_and_blocking_zh": "嚴守 180 度同側軸線並完成完美首尾道具閉環（秋雪在畫左門框邊、女孩走回畫右女廁第3間門前）：第 0 秒女孩在走廊半牆窗台邊輕輕移開枯葉（枯葉留在窗台上）、將泛黃《入學通知》整齊對摺收進裙袋，接著轉身走進畫右女廁第3間「一年三班」薄荷綠木門前，卸下雙肩的鮮黃色小書包，再次踮起腳尖雙手將黃書包穩穩掛回銀色圓門把上（讓第3間門 100% 恢復鏡 04 最初狀態！）；女孩退開半步轉頭對畫左秋雪輕聲說等下課大家出來就知道教室在哪，隨即面向第3間門雙手交疊裙前安靜等待，秋雪在畫左低頭打字回報。",
+      "beat_no": "19",
+      "connection_zh": "動作接剪保持同側軸線（景別由雙人中近景拉開至女廁門口中全景）：順著女孩點頭收拾窗台通知單的動作拉開景別，完整收納她走回第3間門把黃書包掛回銀色門把的儀式感走位。",
+      "duration_sec": 14,
+      "end_frame_gen_prompt_en": "Vertical 9:16 medium-full shot looking into old Taiwanese elementary school restroom doorway at noon, Qiuxue in beige knit cardigan with light canvas tote on left shoulder standing quietly at left doorway typing on her smartphone; inside restroom on right before mint-green stall 3 hanging the white wooden sign '一年三班' and the small bright yellow backpack freshly hung back on the silver round doorknob (stalls 1 and 2 showing red '使用中'), the 8-year-old girl in dark navy jumper dress and black Mary Jane shoes stands quietly facing stall 3 door with hands neatly folded in front of her skirt waiting for recess, dappled sunlight, 35mm cinema realism, no subtitles",
+      "end_frame_visual_zh": "女廁門口中全景（形成與鏡 04 呼應卻多了一抹孤寂身影的構圖）：右後方第3間薄荷綠木門掛著「一年三班」木牌，鮮黃色小書包已重新端正吊在銀色圓門把上；卸下書包的八歲小女孩面向第3間木門、雙手交疊在深藏青百褶裙前安靜筆直站立等待下課；左前景門框邊的秋雪未打擾她，握著手機低頭輕輕打字。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "qx",
+        "girl",
+        "scene_restroom_stalls_closed"
+      ],
+      "lens_and_movement_zh": "9:16 平視女廁門口中全景（MFS），隨女孩由走廊窗台邊走入第3間門前微幅橫搖跟鏡（Gentle Pan Right）後完全靜止定格，冷靜凝視女孩掛回書包並面向木門安靜等待的背影。",
+      "shot_id": "19",
+      "start_frame_gen_prompt_en": "Vertical 9:16 medium-full shot outside old Taiwanese elementary restroom entrance beside terrazzo half-wall windowsill at noon, Qiuxue in beige knit cardigan standing on left watching gently while the 8-year-old girl in dark navy jumper dress wearing bright yellow backpack stands by the windowsill edge on right brushing aside the dry golden leaf and neatly folding the yellowed admission notice in half; behind them restroom entrance reveals mint-green stalls 1-3 with '一年三班' sign and empty doorknob, 35mm cinema realism, no subtitles",
+      "start_frame_visual_zh": "舊國小部女廁門口與走廊半牆窗台交界中全景：畫左秋雪手握手機安靜注視，畫右背著鮮黃小書包的女孩正站在半牆窗台邊輕輕移開乾枯落葉，雙手將泛黃的《入學通知》整齊對摺收好，右後方可見女廁內三扇薄荷綠木門與第3間「一年三班」木牌及暫時空置的門把。",
+      "title_zh": "舊國小部女廁第三間門前・摺好通知單並將黃書包掛回門把代點名",
+      "actor_action_and_expression_zh": "畫右的 @轉學生 安靜地將泛黃通知單仔細對摺收進裙袋，轉身走回右後方第三扇掛著「一年三班」木牌的薄荷綠木門前，卸下雙肩上的黃色小書包，踮起腳尖用雙手把書包提把穩穩掛回銀色圓門把上；她退開半步回過頭望向畫左門框邊的 @秋雪，輕柔認真地解釋這樣老師點名才看得到、自己先在這裡等下課，說完便轉回身面向緊閉的第三扇門、雙手乖巧交疊在裙前安靜等待；門框邊的 @秋雪 眼神溫柔微酸，雙唇輕合低頭在手機上打字。",
+      "ambient_and_foley_sfx_zh": "安靜舊走廊環境底音，泛黃舊紙張輕柔對摺聲、小皮鞋輕踏地磚聲、書包提把掛上金屬圓門把的細微摩擦聲，以及指尖輕觸手機螢幕聲。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "平視中全景（Eye-level Medium Full Shot），隨 @轉學生 走回第三扇門掛書包時極平緩向右微幅橫搖（Subtle Slow Pan Right）並平穩停定；左前景女廁門框邊立著安靜注視的 @秋雪，右中後景完整呈現女孩面向「一年三班」木門與黃書包靜立等待的孤單小身影。",
+      "flow_video_prompt_zh": "直式 9:16，14 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 於 @舊女廁三扇門 門口，未被代課的 @轉學生 乖巧把通知單摺好收起，走回第三扇「一年三班」門前將黃色小書包重新掛回門把上等下課，完成首尾呼應的物件閉環。\n**Action:** 畫右的 @轉學生 安靜地將泛黃通知單仔細對摺收進裙袋，轉身走回右後方第三扇掛著「一年三班」木牌的薄荷綠木門前，卸下雙肩上的黃色小書包，踮起腳尖用雙手把書包提把穩穩掛回銀色圓門把上；她退開半步回過頭望向畫左門框邊的 @秋雪，輕柔認真地解釋這樣老師點名才看得到、自己先在這裡等下課，說完便轉回身面向緊閉的第三扇門、雙手乖巧交疊在裙前安靜等待；門框邊的 @秋雪 眼神溫柔微酸，雙唇輕合低頭在手機上打字。\n**Camera Angle:** 平視中全景（Eye-level Medium Full Shot），隨 @轉學生 走回第三扇門掛書包時極平緩向右微幅橫搖（Subtle Slow Pan Right）並平穩停定；左前景女廁門框邊立著安靜注視的 @秋雪，右中後景完整呈現女孩面向「一年三班」木門與黃書包靜立等待的孤單小身影。\n**Lighting:** 一縷正午偏斜陽光穿過入口斜照在第三扇門的「一年三班」白木牌與鮮黃色書包上，周圍走廊樹影顯得幽靜深長，強化時間停滯在十多年前開學日的宿命感。\n**Characters:**\n- @轉學生: 由畫右中景走回第三扇門前，細心收好通知單、踮腳將黃色小書包掛回圓門把，回頭說話時神情恬靜認真，最後面向木門雙手交疊乖巧站立。\n- @秋雪: 站於畫左門框邊安靜目送，左肩背著淺色帆布袋、手握手機，神情溫柔專注且帶著淡淡的心疼與悵然，鏡末低頭打字回報。\n**Audio:** 安靜舊走廊環境底音，泛黃舊紙張輕柔對摺聲、小皮鞋輕踏地磚聲、書包提把掛上金屬圓門把的細微摩擦聲，以及指尖輕觸手機螢幕聲。\n**Dialog:**\n- @轉學生（恬靜認真輕柔童聲）: \"掛在這裡，老師點名才看得到。沒關係，我先等下課，大家出來就知道教室在哪裡了。\"\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[10.0-12.0s] 秋雪：「她把書包重新掛回門把了。\n說這樣老師點名才看得到。」\n[12.0-13.6s] 夏風：「那她找到教室了嗎」",
+      "opening_shot_state_zh": "於 @舊女廁三扇門 門口，未被代課的 @轉學生 乖巧把通知單摺好收起，走回第三扇「一年三班」門前將黃色小書包重新掛回門把上等下課，完成首尾呼應的物件閉環。",
+      "recommended_assets": [
+        "qx",
+        "girl",
+        "scene_restroom_stalls_closed"
+      ],
+      "spoken_dialogue_direction_zh": "- @轉學生（恬靜認真輕柔童聲）: \"掛在這裡，老師點名才看得到。沒關係，我先等下課，大家出來就知道教室在哪裡了。\"",
+      "timed_bubbles": [
+        {
+          "appear_sec": 10.0,
+          "hide_sec": 12.0,
+          "speaker_zh": "秋雪",
+          "text_zh": "她把書包重新掛回門把了。\n說這樣老師點名才看得到。"
+        },
+        {
+          "appear_sec": 12.0,
+          "hide_sec": 13.6,
+          "speaker_zh": "夏風",
+          "text_zh": "那她找到教室了嗎"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 10.0,
+          "hide_sec": 12.0,
+          "speaker_zh": "秋雪",
+          "text_zh": "她把書包重新掛回門把了。\n說這樣老師點名才看得到。"
+        },
+        {
+          "appear_sec": 12.0,
+          "hide_sec": 13.6,
+          "speaker_zh": "夏風",
+          "text_zh": "那她找到教室了嗎"
+        }
+      ],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "於 @舊女廁三扇門 門口，未被代課的 @轉學生 乖巧把通知單摺好收起，走回第三扇「一年三班」門前將黃色小書包重新掛回門把上等下課，完成首尾呼應的物件閉環。",
+      "action_zh": "畫右的 @轉學生 安靜地將泛黃通知單仔細對摺收進裙袋，轉身走回右後方第三扇掛著「一年三班」木牌的薄荷綠木門前，卸下雙肩上的黃色小書包，踮起腳尖用雙手把書包提把穩穩掛回銀色圓門把上；她退開半步回過頭望向畫左門框邊的 @秋雪，輕柔認真地解釋這樣老師點名才看得到、自己先在這裡等下課，說完便轉回身面向緊閉的第三扇門、雙手乖巧交疊在裙前安靜等待；門框邊的 @秋雪 眼神溫柔微酸，雙唇輕合低頭在手機上打字。",
+      "camera_angle_zh": "平視中全景（Eye-level Medium Full Shot），隨 @轉學生 走回第三扇門掛書包時極平緩向右微幅橫搖（Subtle Slow Pan Right）並平穩停定；左前景女廁門框邊立著安靜注視的 @秋雪，右中後景完整呈現女孩面向「一年三班」木門與黃書包靜立等待的孤單小身影。",
+      "lighting_zh": "一縷正午偏斜陽光穿過入口斜照在第三扇門的「一年三班」白木牌與鮮黃色書包上，周圍走廊樹影顯得幽靜深長，強化時間停滯在十多年前開學日的宿命感。",
+      "characters_zh": "- @轉學生: 由畫右中景走回第三扇門前，細心收好通知單、踮腳將黃色小書包掛回圓門把，回頭說話時神情恬靜認真，最後面向木門雙手交疊乖巧站立。\n- @秋雪: 站於畫左門框邊安靜目送，左肩背著淺色帆布袋、手握手機，神情溫柔專注且帶著淡淡的心疼與悵然，鏡末低頭打字回報。",
+      "audio_zh": "安靜舊走廊環境底音，泛黃舊紙張輕柔對摺聲、小皮鞋輕踏地磚聲、書包提把掛上金屬圓門把的細微摩擦聲，以及指尖輕觸手機螢幕聲。",
+      "dialog_zh": "- @轉學生（恬靜認真輕柔童聲）: \"掛在這裡，老師點名才看得到。沒關係，我先等下課，大家出來就知道教室在哪裡了。\""
+    },
+    {
+      "axis_and_blocking_zh": "首尾呼應全片雙時空軸線（左前方為明亮溫暖高中部日常／右後方縱深為幽靜舊國小部走廊）：秋雪已安靜退離舊國小部，停步在正午陽光與紅瓦遮陽屋簷交界的「有屋頂安全磨石子連廊轉角」（前方可見飲料自動販賣機與佈告欄，左肩背淺色帆布袋），站在光影分界線上低頭打完最後三則訊息；敲完「可是她在等第三間的下課鐘。」後，她緩緩垂下握手機的右手，側身轉頭越過右肩遠遠回望後方斑駁寂靜的舊國小部走廊深處。",
+      "beat_no": "20",
+      "connection_zh": "空間與光影對比切接（L-Cut 風聲延續）：不驚動第3間門前等待的女孩，由幽涼舊國小部女廁門口切回正午陽光與紅瓦屋簷交界的有屋頂安全連廊轉角，完成第一幕發現篇收束。",
+      "duration_sec": 11,
+      "end_frame_gen_prompt_en": "Vertical 9:16 cinematic medium-full shot on a Taiwanese school red-tiled covered terrazzo walkway corner at the bright noon sunlight boundary, short dark-haired girl with blonde inner highlights in beige five-button knit cardigan and dark green plaid skirt (Qiuxue) standing at the light-and-shadow line with light canvas tote on left shoulder, right hand holding smartphone lowered calmly by her skirt, turning her head back over her shoulder to gaze quietly toward the shadowy vine-draped old elementary corridor in the deep background while sunlit camphor leaves sway gently, lingering poetic atmosphere, 35mm film photography, no subtitles",
+      "end_frame_visual_zh": "鏡頭微幅拉遠停駐於光影交界中全景：秋雪站在紅瓦屋簷涼影與正午燦爛日光的分界處，右手握著暗下螢幕的手機自然垂在深綠格紋百褶裙側，側身回頭靜靜凝望遠方樹影斑駁、寂靜無聲的舊國小部走廊深處，微風拂動髮絲與樟樹葉影，留下悠長電影懸念。",
+      "flow_mode": "ingredients",
+      "ingredient_refs": [
+        "qx",
+        "scene_walkway_safe"
+      ],
+      "lens_and_movement_zh": "9:16 連廊平視中近景極緩慢拉遠至中全景（MCU Very Slow Pull-Back / Dolly-Out to MFS）：前 6.5 秒穩拍秋雪在陽光邊界低頭打字，第 6.5 至 11 秒隨她垂下手機回頭遠望舊國小部方向極慢拉開景別，將人物融入新舊時空交界光影中。",
+      "shot_id": "20",
+      "start_frame_gen_prompt_en": "Vertical 9:16 medium close-up at a Taiwanese school covered terrazzo walkway safe corner at bright noon where warm sunlight meets cool red-tiled roof shade, beverage vending machine softly visible ahead, Qiuxue in beige chunky knit cardigan and black choker with light canvas tote on left shoulder stopping her steps and looking down typing final replies on her smartphone in dappled camphor tree light, 35mm cinema realism, no subtitles",
+      "start_frame_visual_zh": "連接新舊校舍的有屋頂安全磨石子連廊轉角中近景（左側欄杆外正午陽光燦爛，前方轉角可見自動販賣機與佈告欄日常景致）：秋雪左肩背著淺色帆布袋停步在屋簷光影交界處，低頭專注在手中的手機螢幕上敲打最後幾句群組回覆。",
+      "title_zh": "有屋頂的安全連廊轉角・退回陽光邊界與「等第三間的下課鐘」餘韻",
+      "actor_action_and_expression_zh": "停步在有頂連廊屋簷涼影與正午燦爛陽光交界處的 @秋雪，雙唇輕合、神情沉靜微帶悵然地低頭在手機螢幕上打出最後兩句回覆；傳送完成後，她慢慢將握著手機的右手自然垂落身側，緩緩側過身、越過右肩轉頭望向後方光影斑駁的舊國小部走廊深處，微風輕輕拂動她的髮梢與衣角，目光安靜悠遠。",
+      "ambient_and_foley_sfx_zh": "前段遠處高中部隱約傳來柔和的午休學生談笑聲與指尖輕觸螢幕聲，隨鏡頭緩慢拉遠，遠處人聲漸漸淡去，只留下微風吹過老樟樹葉的悠長沙沙聲。無口語對白。",
+      "bubble_corner": "左下角",
+      "camera_movement_zh": "平視中近景起鏡（Eye-level Medium Close-up），前半段穩定凝視她低頭打字的沉靜側顏，後半段隨她放下手機回望舊校舍時，攝影機沿連廊極緩慢平穩向後拉遠（Slow Pull-back / Dolly Out）展開至中全景；前景地面橫亙著清晰的屋簷明暗交界線，背景舊國小部走廊在搖曳樹影中漸顯深邃。",
+      "flow_video_prompt_zh": "直式 9:16，11 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。\n**Context:** 於 @安全連廊轉角 收束第一幕餘韻：@秋雪 退回新舊校舍交界的陽光邊界傳送最後一則訊息，回首望向舊國小部深處，留下「她在等第三間的下課鐘」的懸疑詩意鉤子。\n**Action:** 停步在有頂連廊屋簷涼影與正午燦爛陽光交界處的 @秋雪，雙唇輕合、神情沉靜微帶悵然地低頭在手機螢幕上打出最後兩句回覆；傳送完成後，她慢慢將握著手機的右手自然垂落身側，緩緩側過身、越過右肩轉頭望向後方光影斑駁的舊國小部走廊深處，微風輕輕拂動她的髮梢與衣角，目光安靜悠遠。\n**Camera Angle:** 平視中近景起鏡（Eye-level Medium Close-up），前半段穩定凝視她低頭打字的沉靜側顏，後半段隨她放下手機回望舊校舍時，攝影機沿連廊極緩慢平穩向後拉遠（Slow Pull-back / Dolly Out）展開至中全景；前景地面橫亙著清晰的屋簷明暗交界線，背景舊國小部走廊在搖曳樹影中漸顯深邃。\n**Lighting:** 極具戲劇象徵的「陰陽明暗分界用光」：畫面一側是高中部連廊外燦爛溫暖的正午金黃陽光，另一側是通往舊國小部微涼幽靜的屋簷長影，@秋雪 恰好佇立在光與影的交界線上回望。\n**Characters:**\n- @秋雪: 佇立於連廊光影交界處，左肩背著淺色帆布袋，右手由胸前打字緩緩放下至身側，越肩回望時眼神清澈安靜，帶著對那個獨自等下課鐘女孩的懸念與牽掛。\n**Audio:** 前段遠處高中部隱約傳來柔和的午休學生談笑聲與指尖輕觸螢幕聲，隨鏡頭緩慢拉遠，遠處人聲漸漸淡去，只留下微風吹過老樟樹葉的悠長沙沙聲。無口語對白。\n**Corner Chat Bubble:** 畫面左下角顯示單枚白色圓角文字泡泡（寬度不超過畫面六成，留出邊距），第一行小字印發言者名字，第二行深色字印訊息內容，依時間輕彈切換：\n[0.5-3.5s] 秋雪：「沒有。\n她說先等下課，大家出來就知道了。」\n[3.5-5.8s] 冬月：「現在就是下課。」\n[5.8-10.2s] 秋雪：「我知道。\n可是她在等第三間的下課鐘。」",
+      "opening_shot_state_zh": "於 @安全連廊轉角 收束第一幕餘韻：@秋雪 退回新舊校舍交界的陽光邊界傳送最後一則訊息，回首望向舊國小部深處，留下「她在等第三間的下課鐘」的懸疑詩意鉤子。",
+      "recommended_assets": [
+        "qx",
+        "scene_walkway_safe"
+      ],
+      "spoken_dialogue_direction_zh": "無口語對白。",
+      "timed_bubbles": [
+        {
+          "appear_sec": 0.5,
+          "hide_sec": 3.5,
+          "speaker_zh": "秋雪",
+          "text_zh": "沒有。\n她說先等下課，大家出來就知道了。"
+        },
+        {
+          "appear_sec": 3.5,
+          "hide_sec": 5.8,
+          "speaker_zh": "冬月",
+          "text_zh": "現在就是下課。"
+        },
+        {
+          "appear_sec": 5.8,
+          "hide_sec": 10.2,
+          "speaker_zh": "秋雪",
+          "text_zh": "我知道。\n可是她在等第三間的下課鐘。"
+        }
+      ],
+      "chat_bubbles": [
+        {
+          "appear_sec": 0.5,
+          "hide_sec": 3.5,
+          "speaker_zh": "秋雪",
+          "text_zh": "沒有。\n她說先等下課，大家出來就知道了。"
+        },
+        {
+          "appear_sec": 3.5,
+          "hide_sec": 5.8,
+          "speaker_zh": "冬月",
+          "text_zh": "現在就是下課。"
+        },
+        {
+          "appear_sec": 5.8,
+          "hide_sec": 10.2,
+          "speaker_zh": "秋雪",
+          "text_zh": "我知道。\n可是她在等第三間的下課鐘。"
+        }
+      ],
+      "start_frame_path": "",
+      "end_frame_path": "",
+      "context_zh": "於 @安全連廊轉角 收束第一幕餘韻：@秋雪 退回新舊校舍交界的陽光邊界傳送最後一則訊息，回首望向舊國小部深處，留下「她在等第三間的下課鐘」的懸疑詩意鉤子。",
+      "action_zh": "停步在有頂連廊屋簷涼影與正午燦爛陽光交界處的 @秋雪，雙唇輕合、神情沉靜微帶悵然地低頭在手機螢幕上打出最後兩句回覆；傳送完成後，她慢慢將握著手機的右手自然垂落身側，緩緩側過身、越過右肩轉頭望向後方光影斑駁的舊國小部走廊深處，微風輕輕拂動她的髮梢與衣角，目光安靜悠遠。",
+      "camera_angle_zh": "平視中近景起鏡（Eye-level Medium Close-up），前半段穩定凝視她低頭打字的沉靜側顏，後半段隨她放下手機回望舊校舍時，攝影機沿連廊極緩慢平穩向後拉遠（Slow Pull-back / Dolly Out）展開至中全景；前景地面橫亙著清晰的屋簷明暗交界線，背景舊國小部走廊在搖曳樹影中漸顯深邃。",
+      "lighting_zh": "極具戲劇象徵的「陰陽明暗分界用光」：畫面一側是高中部連廊外燦爛溫暖的正午金黃陽光，另一側是通往舊國小部微涼幽靜的屋簷長影，@秋雪 恰好佇立在光與影的交界線上回望。",
+      "characters_zh": "- @秋雪: 佇立於連廊光影交界處，左肩背著淺色帆布袋，右手由胸前打字緩緩放下至身側，越肩回望時眼神清澈安靜，帶著對那個獨自等下課鐘女孩的懸念與牽掛。",
+      "audio_zh": "前段遠處高中部隱約傳來柔和的午休學生談笑聲與指尖輕觸螢幕聲，隨鏡頭緩慢拉遠，遠處人聲漸漸淡去，只留下微風吹過老樟樹葉的悠長沙沙聲。無口語對白。",
+      "dialog_zh": ""
+    }
+  ]
+}

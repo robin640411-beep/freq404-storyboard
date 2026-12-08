@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.0",
+  "last_verified_date": "2026-12-07",
+  "product": "Google Flow (flow.google / labs.google/fx/tools/flow)",
+  "baseline_video_engine": "Gemini Omni 1.2 Flash (gemini-omni-1.2-flash) + Veo 3.1 / Veo 3.1 Lite + Nano Banana 2 / 2.1 / Pro Unified Workspace",
+  "acknowledged_capabilities": [
+    "Gemini Omni 1.2 Flash (released 2026-11-05) & Veo 3.1 / 3.1 Lite (2026-03-31) dual-engine Flow workspace supporting native 9:16 portrait and 16:9 landscape at 360p, 720p, 1080p, and 4K.",
+    "Duration & Granularity Rules: Reference-to-Video / Ingredients (`ingredients`) and Single First-Frame (`frames_start`) support 3 to 15 integer seconds (1-second increments, default 10s on Omni 1.2 Flash; 3-10s on standard/free tier; 4/6/8s on Veo 3.1). Two-frame First+Last transition (`frames_start_end`) is strictly capped at 3 to 10 integer seconds.",
+    "Expanded Reference Slots & Multi-Turn Editing: Omni 1.2 Flash supports up to 6-10 reference images (plus up to 3s short motion/video references), Multi-Turn Conversational Video Editing for localized light/angle/detail tweaks without full re-rolls, and Omni Extend (3-10s per turn up to 30s cumulative).",
+    "Image Backbone Upgrade: Nano Banana 2 (default zero-credit model) and Nano Banana 2.1 (`gemini-nano-banana-2.1`, model card 2026-10-06) with cross-turn subject consistency, sketch/mask inpainting, and 4K SynthID output alongside Nano Banana Pro.",
+    "Google Labs Flow Creator Tools (2026-11-12): Pixel Machine (CRT/bitmap/ASCII/glitch aesthetics), Lucid Glass (prism/refraction/lens flare optics), Character Arc (cross-age/stage facial continuity), Character Poster, and Pocket Studio (single-phone live capture to multi-angle coverage).",
+    "Native Audio & Dialogue Hygiene: Synchronized ambient sound effects, Foley, and spoken dialogue; prompts must describe positive diegetic audio and lock closed mouths on silent shots rather than negative 'NO background music' phrasing."
+  ],
+  "workflow_assumptions": {
+    "primary_modes": [
+      "ingredients",
+      "frames_start",
+      "frames_start_end",
+      "omni_multi_turn_edit",
+      "omni_extend"
+    ],
+    "default_aspect_ratio": "9:16",
+    "clip_duration_rules": {
+      "ingredients_and_first_frame_sec": [3, 15],
+      "first_and_last_frame_sec": [3, 10],
+      "integer_second_increments": true
+    },
+    "max_reference_images_per_shot": 6,
+    "optional_flow_fx_tools": [
+      "Pixel Machine",
+      "Lucid Glass",
+      "Character Arc"
+    ],
+    "character_asset_rule": "每個登場角色提供 1 張半身照 (3:4, 中近景鎖臉) 與 1 張全身照 (9:16, 全身鎖穿搭鞋襪)，嚴禁手持樂器或非本集道具。",
+    "scene_asset_rule": "所有場景底圖必須為 9:16 100% 無人純空景；多人平行切鏡時提供不同教室／空間與不同攝影機視角。",
+    "r2v_prompt_anchoring_rule": "配合 Gemini Omni 1.2 Flash R2V 機制，提示詞開頭須以自然語言明確指派參考圖與角色／空景／道具的對應關係。",
+    "audio_prompt_rule": "正向描述具體材質摩擦聲、環境音與自然台灣國語現場對白；無台詞鏡強制註明演員全程閉口不說話；切勿寫『嚴禁背景音樂 / NO background music』以免引發 Flow 音訊生成報錯。"
+  }
+}
