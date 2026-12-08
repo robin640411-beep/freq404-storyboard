@@ -2,14 +2,14 @@
 
 - **📱 線上分鏡與全素材檢視室（支援手機與電腦瀏覽，頂部可一鍵切換《序章》⇄《001 發現篇》）**：
   - 主入口（預設開啟《序章》）：https://robin640411-beep.github.io/freq404-storyboard/
-  - 直達《序章：樹下附一本書》（9 鏡・46 秒全鎖幀版）：https://robin640411-beep.github.io/freq404-storyboard/?ep=prologue
+  - 直達《序章：樹下附一本書》（13 段・69 秒｜枯葉引路一鏡到底接力鏈＋結尾三切鏡）：https://robin640411-beep.github.io/freq404-storyboard/?ep=prologue
   - 直達《001 發現篇：第三間廁所的轉學生》（20 鏡・210 秒）：https://robin640411-beep.github.io/freq404-storyboard/?ep=discovery
 
 ---
 
 ## 一、收錄篇章與提示詞檔案
 
-1. **《序章：樹下附一本書》**（9 鏡・46 秒｜100% 首尾幀鎖定防翻車版 ＋ 繞大樹背面動線 ＋ 第 100 篇平行時空殘影伏筆）
+1. **《序章：樹下附一本書》**（13 段・69 秒｜節拍 1～23「枯葉引路 53 秒零切鏡一鏡到底首尾幀無縫接力鏈 `K01➔K11`」＋ 節拍 24～26「結尾三切鏡 `C11～C13`」＋ 第 100 篇平行時空轉身離開伏筆）
    - 純文字 Google Flow 提示詞：[`prompts-prologue.txt`](prompts-prologue.txt)
    - 導演定稿審核表：[`04_prologue_review_sheet.md`](04_prologue_review_sheet.md)
    - 結構化導演 JSON：[`episodes/prologue_04_director_cut.json`](episodes/prologue_04_director_cut.json)
@@ -26,9 +26,9 @@
 
 ---
 
-## 二、製作影片完整圖片目錄（`media/`，共 64 張）
+## 二、製作影片完整圖片目錄（`media/`，共 73 個圖檔）
 
-- `media/prologue_frames/`：**《序章》100% 鎖定 9:16 首幀與尾幀**（鏡 01～09，共 **14 張**，含大樹正背面繞樹連戲與旋風飛葉中的過去時空暗影）
+- `media/prologue_frames/`：**《序章》100% 鎖定 9:16 首幀與尾幀**（鏡 01～10 首尾無縫接力鏈 ＋ 鏡 11～13 三切鏡首幀，共 **14 張獨立關鍵節點／23 個插槽圖檔**，含大樹正背面繞樹連戲與螺旋飛葉中轉身離開的過去時空暗影）
 - `media/frames/`：**《001 發現篇》Frames 模式專用 9:16 關鍵首尾幀**（鏡 04、10、11、14、15，共 **7 張**）
 - `media/characters/`：登場 5 位角色（`@秋雪`、`@冬月`、`@春花`、`@夏風`、`@轉學生`）之無樂器「肖像（3:4 半身）」與「身體（9:16 全身）」固定母版設定圖（共 **10 張**）
 - `media/avatars/`：群聊視窗用 `512x512` 透明圓形大頭貼 PNG（共 **5 張**）
