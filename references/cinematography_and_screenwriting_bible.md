@@ -118,10 +118,9 @@ Google Flow 不是只能餵「首幀圖」，它把素材分成**兩大模式**�
 
 綜合 Google 官方 `omni.md`、`veo.md` 與 **Google Flow 內定代理（Flow Agent）原生分鏡架構**，所有最終影片提示詞一律放棄「單段大雜燴電報體」，改採**維度正交分離（Orthogonal Schema）**與**電影攝影層次描寫**：
 
-1. **開頭單行規格與連續鏡頭宣告（`omni.md#single-scene`）**：
-   - `ingredients`：`直式 9:16，{N} 秒，單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。`
-   - `frames_start`：`直式 9:16，{N} 秒，以上傳圖片作為起始首幀，單一連續鏡頭不切鏡（Single continuous shot from start frame, no cuts），台灣校園 35mm 寫實電影景深。`
-   - `frames_start_end`：`直式 9:16，{N} 秒，以第一張圖作為起始首幀、第二張圖作為結束尾幀，單一連續鏡頭平滑過渡不切鏡（Smooth single-shot interpolation from start frame to end frame, no cuts），台灣校園 35mm 寫實電影景深。`
+1. **開頭單行連續鏡頭與攝影質感宣告（`omni.md#single-scene`，不重複寫比例與秒數）**：
+   - Google Flow 介面設定選單已有「比例（9:16）」與「秒數」硬體控制項（Frames 插槽亦已綁定首尾幀），**嚴禁在提示詞內重寫 `直式 9:16` 或 `5 秒` 等參數文字**，避免與介面滑桿微調衝突或浪費權重。
+   - 開頭統一簡潔寫介面沒有開關的核心控制：**`單一連續鏡頭不切鏡（Single continuous shot, no cuts），台灣校園 35mm 寫實電影景深。`**
 
 2. **固定英文欄位標籤（對齊 Flow Agent 底層解析結構，按維度拆開不混寫）**：
    - `**Context:**`：直接掛載 `@場景名`，用一句話定錨本鏡的空間位置與戲劇目的（省略空景已有的靜態裝潢贅詞）。

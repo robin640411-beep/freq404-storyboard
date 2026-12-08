@@ -163,9 +163,23 @@ function selectShot(i) {
   el('name').textContent = s.title;
   el('connection').textContent = s.connection;
 
+  const qLabel = `📋 複製鏡 ${s.id} Flow 提示詞`;
   const qBtn = el('quickCopyPromptBtn');
-  qBtn.textContent = `📋 複製鏡 ${s.id} Flow 提示詞`;
-  qBtn.onclick = () => copyText(s.prompt, qBtn, `📋 複製鏡 ${s.id} Flow 提示詞`);
+  qBtn.textContent = qLabel;
+  qBtn.onclick = () => copyText(s.prompt, qBtn, qLabel);
+
+  const topBtn = el('topCopyShotBtn');
+  if (topBtn) {
+    const tLabel = `📋 複製鏡 ${s.id} 提示詞`;
+    topBtn.textContent = tLabel;
+    topBtn.onclick = () => copyText(s.prompt, topBtn, tLabel);
+  }
+  const mCopy = el('mCopyBtn');
+  if (mCopy) {
+    const mLabel = `📋 鏡${s.id}`;
+    mCopy.textContent = mLabel;
+    mCopy.onclick = () => copyText(s.prompt, mCopy, mLabel);
+  }
 
   const strip = el('ingStrip');
   strip.replaceChildren();
@@ -273,7 +287,6 @@ el('chatenabled').onchange = drawViewer;
 document.querySelectorAll('[data-tab]').forEach(b => {
   b.onclick = () => { activeTab = b.dataset.tab; renderPanel(); };
 });
-el('copyAllPromptsBtn').onclick = () => copyText(CUR_EP.all_prompts_text, el('copyAllPromptsBtn'), '複製整幕提示詞');
 if (el('copySunoBtn')) {
   el('copySunoBtn').onclick = () => copyText(CUR_EP.suno_bgm_prompt_en, el('copySunoBtn'), '複製 Suno 配樂提示詞');
 }
